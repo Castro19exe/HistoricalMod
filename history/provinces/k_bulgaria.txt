@@ -1,0 +1,3972 @@
+
+##Religious note
+#Khan Boris I sought conversion to monotheism in 863, finally converting to Orthodoxy in 864 (BYZ pressure)
+#Before that, his land was still pagan, but some of his people had already converted
+#So, we set as orthodox from the get go the southern parts of k_bulgaria (Bulgaria & Philippopolis) due to their closeness to BYZ
+#Additionnally, Moesia will also start as orthodox, as it's the ruler's "capital territory"
+#Dobrudja & Vidin will stay as slavic_pagan from start, and convert in 893 (after Boris' son, Vladimir,'s defeat when he tried a pagan uprising)
+#Then, in the 1st half of the Xth century, Bogomilism appeared in south-western Bulgaria, until the end of the 2nd Bulgarian Empire
+
+#k_bulgaria
+##d_vidin
+###c_vidin
+####b_vidin
+506 = { #VIDIN
+	culture = vlach
+	rite = byzantine_rite
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = grain_district
+				level = 2
+			}
+		}
+	}
+
+	893.1.1 = {
+		rite = roman_rite
+		#Defeat of Vladimir's pagan uprising
+		rite = slavic_rite	#Council of Preslav; Old Church Slavonic liturgy
+	}
+	950.1.1 = {
+		holding = castle_holding
+		# the construction of the Baba Vida Castle started in the 10th century
+	}
+	1054.7.16 = {
+		rite = byzantine_rite
+		rite = slavic_rite	#Great Schism; still valid under orthodox
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = grain_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 1
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = grain_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = villages_district
+				level = 1
+			}
+		}
+	}
+
+}
+####b_kladovo
+3667 = { #KLADOVO
+	holding = none
+	#Unsure when it actually became a proper settlement
+	#Fortifications & settled during roman times
+	#City founded in the middle age (unsure when)
+}
+####b_zajecar
+3668 = { #ZAJECAR
+	holding = none
+	holding = tribal_holding
+	#Likely settled by slavs in th VIIth
+
+	1066.1.1 = {
+		holding = city_holding
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+	
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+				buildings = {
+					city_local_shrine_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+}
+####b_petrus
+3669 = { #PETRUS
+	holding = none
+}
+####b_belogradchik
+3670 = { #BELOGRADCHIK
+	holding = none
+	#Fortress built by romans and BYZ
+
+	1066.1.1 = {
+		holding = castle_holding
+		districts = {
+			district = {
+				type = villages_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+	}
+
+}
+###c_branicevo
+####b_branicevo
+3664 = { #BRANICEVO
+	culture = vlach
+	rite = byzantine_rite
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = cattle_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				buildings = {
+				}
+			}
+		}
+	}
+	
+	893.1.1 = {
+		rite = roman_rite
+		#Defeat of Vladimir's pagan uprising
+		rite = slavic_rite	#Council of Preslav; Old Church Slavonic liturgy
+	}
+	1050.1.1 = {
+		holding = castle_holding
+		#By the early 12th century it was the fortified center of a BYZ doukaton
+	}
+	1054.7.16 = {
+		rite = byzantine_rite
+		rite = slavic_rite	#Great Schism; still valid under orthodox
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = cattle_district
+				level = 2
+			}
+			district = {
+				type = military_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = cattle_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = military_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+	}
+
+}
+####b_kucevo
+3665 = { #KUCEVO
+	holding = none
+}
+####b_ravno
+3666 = { #RAVNO
+	holding = none
+}
+##d_turnovo
+###c_turnovo
+####b_turnovo
+499 = { #TURNOVO (Tarnovgrad)
+	culture = bulgarian
+	rite = byzantine_rite
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = grain_district
+				level = 2
+			}
+			district = {
+				type = urban_housing_district
+			}
+			district = {
+				type = entertainment_district
+				level = 1
+			}
+		}
+	}
+
+	893.1.1 = {
+		rite = slavic_rite	#Council of Preslav; Old Church Slavonic liturgy
+	}
+	1054.7.16 = {
+		rite = byzantine_rite
+		rite = slavic_rite	#Great Schism; still valid under orthodox
+	}
+
+	1066.1.1 = {
+		province_size = 3
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = grain_district
+				level = 2
+			}
+			district = {
+				type = walls_district
+				level = 2
+				buildings = {
+					ramparts_1
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 2
+				buildings = {
+					noble_townhouses_2
+				}
+			}
+		}
+
+	}
+	1178.1.1 = {
+		province_size = 4
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_garrison_2
+					castle_court_2
+				}
+			}
+			district = {
+				type = grain_district
+				level = 6
+				buildings = {
+					beer_brewery_2
+				}
+			}
+			district = {
+				type = walls_district
+				level = 3
+				buildings = {
+					city_watch_2
+					gatehouses_2
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 3
+				buildings = {
+					travellers_inns_2
+				}
+			}
+		}
+
+	}
+}
+####b_cherven
+3682 = { #CHERVEN
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				buildings = {
+					meadowlands_pastures_1
+				}
+			}
+		}
+	}
+
+	1050.1.1 = {
+		holding = castle_holding
+		#1st chronicled mention in XIth
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					meadowlands_pastures_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_great_hall_2
+					castle_court_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					roadside_inns_1
+					local_bailiffs_1
+				}
+			}
+		}
+	}
+
+}
+####b_elena
+3683 = { #ELENA
+	holding = none
+	#Known since 1430
+}
+####b_gabrovo
+3684 = { #GABROVO
+	holding = church_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		holding = city_holding
+		#Started growing in the XIIth, during the 2nd Bulgarian Empire
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_town_market_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					village_granaries_1
+					farming_fields_1
+				}
+			}
+		}
+	}
+
+}
+###c_sredets
+####b_sredets
+500 = { #SREDETS (Serdica, modern day Sofia)
+	culture = bulgarian
+	rite = byzantine_rite
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = wool_district
+				level = 2
+				buildings = {
+					textiles_wool_building_2
+				}
+			}
+			district = {
+				type = villages_district
+				buildings = {
+					meadowlands_pastures_1
+				}
+			}
+		}
+	}
+
+	893.1.1 = {
+		rite = slavic_rite	#Council of Preslav; Old Church Slavonic liturgy
+	}
+	1054.7.16 = {
+		rite = byzantine_rite
+		rite = slavic_rite	#Great Schism; still valid under orthodox
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = wool_district
+				level = 2
+				buildings = {
+					textiles_wool_building_2
+				}
+			}
+			district = {
+				type = military_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_training_grounds_2
+					castle_court_2
+				}
+			}
+			district = {
+				type = wool_district
+				level = 4
+				buildings = {
+					wool_cheesemaker_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					village_butcher_1
+					meadowlands_pastures_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+}
+####b_meldi
+3671 = { #MELDI
+	holding = none
+}
+####b_pernik
+3672 = { #PERNIK
+	holding = castle_holding
+	#rich roman town with fortifications
+	#bulgarians fortified even further and made it a stronghold
+	
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_garrison_2
+					castle_court_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_stipon
+3673 = { #STIPON (linked to Gate of Trajan, near Ihtiman)
+	holding = castle_holding
+	
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					meadowlands_pastures_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_citadel_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_rila
+3674 = { #RILA
+	holding = none
+	1000.1.1 = {
+		holding = church_holding	#Rila monastery
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_hostels_2
+				}
+			}
+		}
+	}
+}
+###c_nikopolis
+####b_nikopolis
+507 = { #NIKOPOLIS
+	culture = bulgarian
+	rite = byzantine_rite
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = grain_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				buildings = {
+				}
+			}
+			district = {
+				type = religious_community_district
+				level = 1
+			}
+		}
+	}
+
+	893.1.1 = {
+		rite = slavic_rite	#Council of Preslav; Old Church Slavonic liturgy
+	}
+	1054.7.16 = {
+		rite = byzantine_rite
+		rite = slavic_rite	#Great Schism; still valid under orthodox
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = grain_district
+				level = 3
+				buildings = {
+					beer_brewery_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					village_butcher_1
+				}
+			}
+			district = {
+				type = religious_community_district
+				level = 1
+			}
+		}
+	
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_court_2
+					castle_citadel_2
+				}
+			}
+			district = {
+				type = grain_district
+				level = 6
+				buildings = {
+					seasonal_labor_shared_1
+					beer_brewery_2
+				}
+			}
+			district = {
+				type = military_district
+				level = 3
+				buildings = {
+					mustering_grounds_1
+					archery_ranges_1
+				}
+		}
+	}
+}
+
+}
+####b_pliven
+3679 = { #PLIVEN (Pleven)
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_court_2
+					castle_larder_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					village_butcher_1
+					local_bailiffs_1
+				}
+			}
+		}
+	}
+
+}
+####b_lovech
+3680 = { #LOVECH
+	holding = city_holding
+	#One of the most ancient bulgarian cities
+	
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				buildings = {
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					market_fairs_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_local_shrine_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					village_butcher_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+}
+####b_samundzhievo
+3681 = { #SAMUNDZHIEVO
+	holding = none
+	#Town status in XIXth
+}
+###c_dorostorum
+####b_preslav
+3689 = { #PRESLAV
+	culture = bulgarian
+	rite = byzantine_rite
+	holding = castle_holding
+	#1st Bulgarian Empire capital
+	#Plundered and ravaged in the 960, but still existed
+	867.1.1 = {
+		province_size = 5
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = grain_district
+				level = 2
+			}
+			district = {
+				type = walls_district
+				level = 1
+				buildings = {
+				}
+			}
+			district = {
+				type = market_district
+				level = 1
+				buildings = {
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 2
+				buildings = {
+					communal_wells_1
+				}
+			}
+		}
+
+	}
+
+	893.1.1 = {
+		rite = slavic_rite	#Council of Preslav; Old Church Slavonic liturgy
+	}
+	1054.7.16 = {
+		rite = byzantine_rite
+		rite = slavic_rite	#Great Schism; still valid under orthodox
+	}
+	1066.1.1 = {
+		province_size = 3
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = grain_district
+				level = 3
+				buildings = {
+					beer_brewery_2
+				}
+			}
+			district = {
+				type = walls_district
+				level = 2
+				buildings = {
+					ramparts_1
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 2
+				buildings = {
+					suburb_2
+					communal_wells_1
+				}
+			}
+		}
+
+	}
+	1178.1.1 = {
+		province_size = 3
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_garrison_2
+					castle_citadel_2
+				}
+			}
+			district = {
+				type = grain_district
+				level = 6
+				buildings = {
+					beer_brewery_2
+				}
+			}
+			district = {
+				type = walls_district
+				level = 3
+				buildings = {
+					ramparts_2
+					moats_2
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 3
+				buildings = {
+					burgage_plots_2
+					communal_wells_1
+				}
+			}
+		}
+
+	}
+
+}
+####b_dorostorum
+508 = { #DOROSTORUM
+	holding = castle_holding
+	
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+			district = {
+				type = religious_community_district
+				level = 1
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					village_butcher_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_training_grounds_2
+					castle_larder_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					village_butcher_1
+					local_bailiffs_1
+				}
+			}
+		}
+	}
+
+}
+####b_tutrakan
+3685 = { #TUTRAKAN
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					roadside_inns_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_local_shrine_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_shumen
+3686 = { #SHUMEN
+	holding = castle_holding
+	#Heavily fortified in the Iron Age, then by the romans, then the bulgarians
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					village_butcher_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_training_grounds_2
+					castle_court_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					village_butcher_1
+				}
+			}
+		}
+	}
+
+}
+####b_hrazgrad
+3687 = { #HRAZGRAD
+	holding = none
+	#Seem to have started existing in the XIIIth
+}
+####b_sborishte
+3688 = { #SBORISHTE
+	holding = none
+}
+###c_vratsa
+####b_vratsa
+3678 = { #VRATSA
+	culture = bulgarian
+	rite = byzantine_rite
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = wool_district
+			}
+			district = {
+				type = villages_district
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	893.1.1 = {
+		rite = slavic_rite	#Council of Preslav; Old Church Slavonic liturgy
+	}
+	1054.7.16 = {
+		rite = byzantine_rite
+		rite = slavic_rite	#Great Schism; still valid under orthodox
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = wool_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					roadside_inns_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_great_hall_2
+					castle_citadel_2
+				}
+			}
+			district = {
+				type = wool_district
+				level = 6
+				buildings = {
+					textiles_wool_building_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					roadside_inns_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+}
+####b_lom
+3675 = { #LOM
+	holding = none
+	#Doesn't seem to have been important before Ottoman rule
+}
+####b_orehovo
+3676 = { #OREHOVO
+	holding = none
+}
+####b_kutlovitsa
+3677 = { #KUTLOVITSA
+	holding = church_holding
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_hostels_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+###c_aytos
+####b_aytos
+3691 = { #AYTOS
+	culture = bulgarian
+	rite = byzantine_rite
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = stone_district
+			}
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	893.1.1 = {
+		rite = slavic_rite	#Council of Preslav; Old Church Slavonic liturgy
+	}
+	1054.7.16 = {
+		rite = byzantine_rite
+		rite = slavic_rite	#Great Schism; still valid under orthodox
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = stone_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_garrison_2
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = stone_district
+				level = 6
+				buildings = {
+					beehives_1
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_provadiya
+3690 = { #PROVADIYA
+	holding = church_holding
+	#important monastery during the 1st Bulgarian Empire
+
+867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					village_butcher_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_religious_fairs_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					village_butcher_1
+				}
+			}
+		}
+	}
+
+}
+####b_ktenia
+3692 = { #KTENIA
+	holding = castle_holding
+	#important fortified point
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					roadside_inns_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_training_grounds_2
+					castle_garrison_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					roadside_inns_1
+					local_bailiffs_1
+				}
+			}
+		}
+	}
+
+}
+##d_dobrudja
+###c_constanta
+####b_constanta
+510 = { #CONSTANTA (Constantia)
+	culture = bolghar
+	rite = slavic_pagan
+	holding = castle_holding
+
+	867.1.1 = {
+
+		districts = {
+			district = {
+				type = horses_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = villages_district
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+
+	}
+	893.1.1 = {
+		culture = bulgarian
+		rite = roman_rite
+		#Defeat of Vladimir's pagan uprising
+		rite = slavic_rite	#Council of Preslav; Old Church Slavonic liturgy
+	}
+	1054.7.16 = {
+		rite = byzantine_rite
+		rite = slavic_rite	#Great Schism; still valid under orthodox
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = horses_district
+				level = 3
+				buildings = {
+					warhorse_training_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					roadside_inns_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_great_hall_2
+					castle_citadel_2
+				}
+			}
+			district = {
+				type = horses_district
+				level = 6
+				buildings = {
+					warhorse_training_2
+					horse_studfarm_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					roadside_inns_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+}
+####b_tulcha
+3694 = { #TULCHA
+	holding = none
+	#built, destroyed and rebuilt a few times during medieval times
+}
+####b_sulina
+5010 = { #SULINA
+	holding = church_holding
+		
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_reliquary_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_reliquary_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_mangalia
+3695 = { #MANGALIA
+	holding = city_holding
+	
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				buildings = {
+					communal_woodland_1
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					communal_woodland_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_magistrate_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					communal_woodland_1
+				}
+			}
+		}
+	}
+
+}
+###c_mesembria
+####b_mesembria
+498 = { #MESEMBRIA
+	culture = bulgarian
+	rite = slavic_pagan
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = millet_district
+			}
+			district = {
+				type = villages_district
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	893.1.1 = {
+		rite = roman_rite
+		#Defeat of Vladimir's pagan uprising
+		rite = slavic_rite	#Council of Preslav; Old Church Slavonic liturgy
+	}
+	1054.7.16 = {
+		rite = byzantine_rite
+		rite = slavic_rite	#Great Schism; still valid under orthodox
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = millet_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_great_hall_2
+					castle_citadel_2
+				}
+			}
+			district = {
+				type = millet_district
+				level = 6
+				buildings = {
+					minor_grazing_1
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+}
+####b_varna
+3693 = { #VARNA
+	holding = church_holding
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_religious_fairs_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_karvuna
+509 = { #KARVUNA
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					village_butcher_1
+				}
+			}
+			district = {
+				type = religious_community_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_magistrate_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					village_butcher_1
+				}
+			}
+			district = {
+				type = religious_community_district
+				level = 1
+			}
+		}
+	}
+
+}
+##d_bulgaria
+###c_naissus
+####b_naissos
+501 = { #NAISSOS
+	culture = bulgarian
+	rite = byzantine_rite
+	holding = tribal_holding
+	867.1.1 = {
+		province_size = 2
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = honey_district
+				level = 2
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+
+	}
+
+	893.1.1 = {
+		rite = slavic_rite	#Council of Preslav; Old Church Slavonic liturgy
+	}
+	1054.7.16 = {
+		rite = byzantine_rite
+		rite = slavic_rite	#Great Schism; still valid under orthodox
+	}
+	1066.1.1 = {
+		holding = castle_holding
+		# Not many traces of fortifications before the 12th century, but since the town fell back into Byzantine hands during the 11th century we can at least assume it was not tribal anymore
+	
+		province_size = 4
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = honey_district
+				level = 2
+			}
+			district = {
+				type = walls_district
+				level = 2
+				buildings = {
+					city_watch_2
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 2
+				buildings = {
+					communal_wells_2
+				}
+			}
+		}
+
+	}
+	1178.1.1 = {
+		province_size = 4
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_citadel_2
+				}
+			}
+			district = {
+				type = honey_district
+				level = 4
+				buildings = {
+					mead_brewery_2
+				}
+			}
+			district = {
+				type = walls_district
+				level = 3
+				buildings = {
+					city_watch_2
+					gatehouses_2
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 3
+				buildings = {
+					burgage_plots_2
+				}
+			}
+		}
+
+	}
+}
+####b_svrljig
+3661 = { #SVRLJIG
+	holding = none
+
+	1020.1.1 = {
+		holding = city_holding
+		#1st mention
+	}
+1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					village_butcher_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_town_watch_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					market_fairs_1
+					local_bailiffs_1
+				}
+			}
+		}
+	}
+
+}
+####b_pirot
+3662 = { #PIROT
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					market_fairs_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_local_shrine_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+}
+####b_breznik
+3663 = { #BREZNIK
+	holding = none
+
+	1050.1.1 = {
+		holding = church_holding
+		#1st mention in XIth
+		#could have been a city, but set as church to have all 3 holding types
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					village_butcher_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_hospices_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					village_butcher_1
+				}
+			}
+		}
+	}
+	
+}
+###c_pomoravlje
+####b_vranje
+3658 = { #VRANJE
+	culture = bulgarian
+	rite = byzantine_rite
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = mine_district
+			}
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	893.1.1 = {
+		rite = slavic_rite	#Council of Preslav; Old Church Slavonic liturgy
+	}
+	1054.7.16 = {
+		rite = byzantine_rite
+		rite = slavic_rite	#Great Schism; still valid under orthodox
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = mine_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					roadside_inns_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_court_2
+				}
+			}
+			district = {
+				type = mine_district
+				level = 6
+				buildings = {
+					mint_1
+					jewellers_workshop_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					roadside_inns_1
+				}
+			}
+		}
+	}
+
+}
+####b_glubocica
+3657 = { #GLUBOCICA
+	holding = none
+}
+####b_novobrdo
+3659 = { #NOVOBRDO
+	holding = none
+	#1st mention in XIVth
+}
+####b_morava
+3660 = { #MORAVA
+	holding = none
+}
+###c_velbazhd
+####b_velbazhd
+3656 = { #VELBAZHD
+	culture = bulgarian
+	rite = byzantine_rite
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = stone_district
+			}
+			district = {
+				type = villages_district
+				buildings = {
+					meadowlands_pastures_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	950.1.1 = {
+		rite = bogomilist_rite
+		#Appeared in the region in the Xth century
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = stone_district
+				level = 2
+			}
+			district = {
+				type = military_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_garrison_2
+					castle_great_hall_2
+				}
+			}
+			district = {
+				type = stone_district
+				level = 6
+				buildings = {
+					stone_masons_2
+					stone_statue_workshop_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					meadowlands_pastures_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+}
+####b_bosilegrad
+3654 = { #BOSILEGRAD
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_town_watch_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_kratovo
+3655 = { #KRATOVO
+	holding = none
+}
+###c_pirin
+####b_melnikpirin
+3653 = { #MELNIKPIRIN (Melnik)
+	culture = bulgarian
+	rite = byzantine_rite
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = wine_district
+			}
+			district = {
+				type = military_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	950.1.1 = {
+		rite = bogomilist_rite
+		#Appeared in the region in the Xth century
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = wine_district
+				level = 2
+			}
+			district = {
+				type = military_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_great_hall_2
+					castle_court_2
+				}
+			}
+			district = {
+				type = wine_district
+				level = 6
+				buildings = {
+					beam_press_2
+				}
+			}
+			district = {
+				type = military_district
+				level = 3
+				buildings = {
+					armorer_1
+					militia_camps_1
+				}
+			}
+		}
+	}
+
+}
+####b_scaptopara
+3652 = { #SCAPTOPARA (modern Blagoevgrad)
+	holding = none
+}
+###c_strumica
+####b_strumica
+3650 = { #STRUMICA
+	culture = bulgarian
+	rite = byzantine_rite
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = cattle_district
+			}
+			district = {
+				type = military_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	950.1.1 = {
+		rite = bogomilist_rite
+		#Appeared in the region in the Xth century
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = cattle_district
+				level = 2
+				buildings = {}
+			}
+			district = {
+				type = military_district
+				level = 2
+				buildings = {
+					mustering_grounds_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_court_2
+					castle_garrison_2
+				}
+			}
+			district = {
+				type = cattle_district
+				level = 6
+				buildings = {
+					cattle_tannery_2
+				}
+			}
+			district = {
+				type = military_district
+				level = 3
+				buildings = {
+					armorer_1
+					militia_camps_1
+				}
+			}
+		}
+	}
+
+}
+####b_shtip
+3648 = { #SHTIP
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					village_butcher_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_town_watch_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					village_granaries_1
+					village_weaver_1
+				}
+			}
+		}
+	}
+
+}
+####b_maleshevo
+3649 = { #MALESHEVO
+	holding = none
+}
+####b_prosek
+3651 = { #PROSEK
+	holding = none
+}
+###c_skopje
+####b_skopje
+3643 = { #SKOPJE
+	culture = bulgarian
+	rite = byzantine_rite
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+			}
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	950.1.1 = {
+		rite = bogomilist_rite
+		#Appeared in the region in the Xth century
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = forestry_district
+				level = 2
+			}
+			district = {
+				type = military_district
+				level = 2
+				buildings = {
+					mustering_grounds_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_great_hall_2
+					castle_garrison_2
+				}
+			}
+			district = {
+				type = forestry_district
+				level = 6
+				buildings = {
+					charcoal_production_2
+					forest_glass_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					roadside_inns_1
+				}
+			}
+		}
+	}
+
+}
+####b_zegligovo
+3642 = { #ZEGLIGOVO
+	holding = none
+	#1st mention in XIVth
+}
+####b_tetovo
+3644 = { #TETOVO
+	holding = city_holding
+	#Fortresses destroyed by barbarians, area re-occupied in mid-IXth
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_local_shrine_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_veles
+3645 = { #VELES
+	holding = none
+	#Possibly linked to a Saint who lived in the IXth
+}
+####b_kicevo
+3646 = { #KICEVO
+	holding = church_holding
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1000.1.1 = {
+		holding = city_holding
+		#1st mention in 1018
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_town_watch_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					blacksmiths_forge_1
+					village_granaries_1
+				}
+			}
+		}
+	}
+
+}
+####b_prilep
+3647 = { #PRILEP
+	holding = none
+
+	1014.1.1 = {
+		holding = church_holding
+		#Ancient site, probably somewhat inhabited between then and Middle Ages
+		#Mentionned in 1014
+		#Set as church_holding to have all 3 holding types
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_religious_fairs_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+}
+###c_ohrid
+####b_ohrid
+471 = { #OHRID
+	culture = bulgarian
+	rite = byzantine_rite
+	holding = castle_holding
+
+	550.1.1 = {
+		special_district_slot = sofia_ohrid_district
+	}
+
+	867.1.1 = {
+		province_size = 3
+		districts = {
+			district = {
+				type = honey_district
+			}
+			district = {
+				type = walls_district
+				level = 1
+				buildings = {
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 2
+				buildings = {
+					communal_wells_1
+				}
+			}
+		}
+
+	}
+	880.1.1 = {
+		districts = {
+			district = {
+				type = sofia_ohrid_district
+				level = 1
+			}
+			district = {
+				type = honey_district
+				buildings = {
+					honey_apothecary_1
+				}
+			}
+		}
+	}
+	950.1.1 = {
+		rite = bogomilist_rite
+		#Appeared in the region in the Xth century
+	}
+	1066.1.1 = {
+		province_size = 4
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = honey_district
+				level = 2
+			}
+			district = {
+				type = sofia_ohrid_district
+				level = 1
+			}
+
+			district = {
+				type = walls_district
+				level = 2
+				buildings = {
+					city_watch_2
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 2
+				buildings = {
+					communal_wells_2
+				}
+			}
+		}
+
+	}
+	1178.1.1 = {
+		province_size = 4
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = honey_district
+				level = 6
+				buildings = {
+					honey_waxworks_2
+					honey_apothecary_2
+				}
+			}
+			district = {
+				type = sofia_ohrid_district
+				level = 1
+			}
+
+			district = {
+				type = walls_district
+				level = 3
+				buildings = {
+					city_watch_2
+					gatehouses_2
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 3
+				buildings = {
+					communal_wells_2
+				}
+			}
+		}
+
+	}
+
+}
+####b_bitola
+3638 = { #BITOLA
+	holding = castle_holding
+	#Old and important settlement
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_court_2
+					castle_citadel_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					local_bailiffs_1
+					village_granaries_1
+				}
+			}
+		}
+	}
+
+}
+####b_devol
+3639 = { #DEVOL
+	holding = none
+	1000.1.1 = {
+		holding = church_holding	#Monastery school of St Clement of Ohrid
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_hostels_2
+				}
+			}
+		}
+	}
+}
+####b_kastoria
+3640 = { #KASTORIA
+	holding = none
+}
+####b_goritsa
+3641 = { #GORITSA
+	holding = none
+}
+##d_philippopolis
+###c_philippopolis
+####b_philippopolis
+493 = { #PHILIPPOPOLIS
+	culture = bulgarian
+	rite = byzantine_rite
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = wool_district
+				buildings = {
+					textiles_wool_building_1
+				}
+			}
+			district = {
+				type = villages_district
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
+	
+	1066.1.1 = {
+		province_size = 2
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = wool_district
+				level = 2
+				buildings = {
+					textiles_wool_building_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+
+	}
+	1178.1.1 = {
+		province_size = 2
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_garrison_2
+					castle_citadel_2
+				}
+			}
+			district = {
+				type = wool_district
+				level = 6
+				buildings = {
+					textiles_wool_building_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+			district = {
+				type = religious_community_district
+				level = 1
+			}
+		}
+
+	}
+}
+####b_tsepina
+3623 = { #TSEPINA
+	holding = castle_holding
+	#Old fortress, already seized by Bulgarians in the IXth
+	
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_training_grounds_2
+					castle_garrison_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					village_butcher_1
+					roadside_inns_1
+				}
+			}
+		}
+	}
+
+}
+####b_stanimaka
+3624 = { #STANIMAKA (Asenovgrad)
+	holding = city_holding
+	
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_town_market_2
+					city_magistrate_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_krichim
+3625 = { #KRICHIM
+	holding = church_holding
+	#Old settlement hotly contested by BUL-BYZ
+	#Set as church to have all 3 holding types
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					farming_fields_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_religious_fairs_2
+					temple_hostels_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					roadside_inns_1
+					farming_fields_1
+				}
+			}
+		}
+	}
+
+}
+###c_kran
+####b_kran
+3636 = { #KRAN
+	culture = bulgarian
+	rite = byzantine_rite
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = cattle_district
+			}
+			district = {
+				type = villages_district
+				buildings = {
+					meadowlands_pastures_1
+				}
+			}
+		}
+	}
+
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = cattle_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = military_district
+				level = 2
+				buildings = {
+					mustering_grounds_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_garrison_2
+					castle_citadel_2
+				}
+			}
+			district = {
+				type = cattle_district
+				level = 6
+				buildings = {
+					butchery_2
+				}
+			}
+			district = {
+				type = military_district
+				level = 3
+				buildings = {
+					militia_camps_1
+					mustering_grounds_1
+				}
+			}
+		}
+	}
+
+}
+####b_sliven
+3635 = { #SLIVEN
+	holding = city_holding
+	#very old city
+	
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_town_market_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_kopsis
+3637 = { #KOPSIS
+	holding = castle_holding
+	#Old place, castle/fortress may be a bit later though, still set as castle_holding because who doesn't like those ?
+	
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					village_butcher_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_great_hall_2
+					castle_larder_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					village_butcher_1
+				}
+			}
+		}
+	}
+
+}
+####b_dbilin
+3631 = { #DBILIN
+	holding = none
+}
+###c_beroe
+####b_beroe
+3632 = { #BEROE
+	culture = bulgarian
+	rite = byzantine_rite
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = millet_district
+			}
+			district = {
+				type = military_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
+	
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = millet_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_great_hall_2
+				}
+			}
+			district = {
+				type = millet_district
+				level = 6
+				buildings = {
+					seasonal_labor_shared_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_janitsa
+3633 = { #JANITSA
+	holding = none
+}
+####b_haskovo
+3634 = { #HASKOVO
+	holding = city_holding
+	#Fortress turned into town in the IXth
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_town_watch_2
+					city_magistrate_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+###c_burgas
+####b_burgas
+3628 = { #BURGAS
+	culture = greek
+	rite = byzantine_rite
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = millet_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = millet_district
+				level = 3
+				buildings = {
+					seasonal_labor_shared_1
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					roadside_inns_1
+				}
+			}
+		}
+
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_training_grounds_2
+					castle_great_hall_2
+				}
+			}
+			district = {
+				type = millet_district
+				level = 6
+				buildings = {
+					sorghum_stalk_builder_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					roadside_inns_1
+				}
+			}
+		}
+	}
+
+}
+####b_sozopol
+3629 = { #SOZOPOL
+	holding = city_holding
+	#Very old settlement
+	
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+				buildings = {
+					city_magistrate_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_magistrate_2
+					city_council_hall_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+}
+####b_potamuskastel
+3630 = { #POTAMUSKASTEL (site of Sredest, but not Sofia-Sredets)
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+	
+	1066.1.1 = {
+		holding = none
+	}
+}
+###c_adrianopolis
+####b_adrianopolis
+494 = { #ADRIANOPOLIS
+	culture = greek
+	rite = byzantine_rite
+	holding = castle_holding
+
+	867.1.1 = {
+		province_size = 3
+		districts = {
+			district = {
+				type = millet_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = walls_district
+				level = 1
+				buildings = {
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 2
+				buildings = {
+					communal_wells_1
+				}
+			}
+		}
+
+	}
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
+	1066.1.1 = {
+		province_size = 3
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = millet_district
+				level = 2
+			}
+			district = {
+				type = walls_district
+				level = 2
+				buildings = {
+					city_watch_2
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 2
+				buildings = {
+					noble_townhouses_2
+					communal_wells_1
+				}
+			}
+		}
+
+	}
+
+	1178.1.1 = {
+		province_size = 3
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_garrison_2
+					castle_larder_2
+				}
+			}
+			district = {
+				type = millet_district
+				level = 6
+				buildings = {
+					sorghum_stalk_builder_2
+				}
+			}
+			district = {
+				type = walls_district
+				level = 3
+				buildings = {
+					city_watch_2
+					gatehouses_2
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 3
+				buildings = {
+					noble_townhouses_2
+					communal_wells_1
+				}
+			}
+		}
+
+	}
+	1382.1.1 = {
+		culture = turkish
+		rite = hanafi
+		rite = hanafi
+	}
+}
+####b_mezeshka
+3626 = { #MEZESHKA
+	holding = none
+}
+####b_didymoteichon
+3627 = { #DIDYMOTEICHON
+	holding = city_holding
+	#old settlement
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					market_fairs_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_magistrate_2
+					city_council_hall_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+###c_zherkovo
+####b_zherkovo
+3618 = { #ZHERKOVO
+	culture = bulgarian
+	rite = byzantine_rite
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = stone_district
+			}
+			district = {
+				type = military_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = stone_district
+				level = 2
+			}
+			district = {
+				type = military_district
+				level = 2
+				buildings = {
+					archery_ranges_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_garrison_2
+					castle_great_hall_2
+				}
+			}
+			district = {
+				type = stone_district
+				level = 6
+				buildings = {
+					minor_grazing_1
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					meadowlands_pastures_1
+				}
+			}
+		}
+	}
+
+}
+####b_lyutitsa
+3619 = { #LYUTITSA
+	holding = church_holding
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_religious_fairs_2
+					temple_reliquary_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_smolyan
+3620 = { #SMOLYAN
+	holding = tribal_holding
+	#Settled by slavs in the VIIth
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_magistrate_2
+					city_town_market_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					village_butcher_1
+					market_fairs_1
+				}
+			}
+		}
+	}
+
+}
+####b_ustra
+3621 = { #USTRA
+	holding = none
+
+	950.1.1 = {
+		holding = castle_holding
+		#Fortress built in Xth
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_court_2
+					castle_citadel_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_byalgrad
+3622 = { #BYALGRAD
+	holding = none
+	#Left empty to have some empty holdings
+}
+###c_rhodopes
+####b_nevropkop
+3617 = { #NEVROPKOP
+	culture = bulgarian
+	rite = byzantine_rite
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+			}
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
+	1066.1.1 = {
+		culture = vlach
+		districts = {
+			district = {
+				type = forestry_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 1
+			}
+		}
+
+	}
+	
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = military_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+	}
+
+}
+####b_kalyatta
+3614 = { #KALYATTA
+	holding = none
+}
+####b_dospat
+3615 = { #DOSPAT
+	holding = none
+	#Founded around the XIIth-XIIIth
+}
+####b_kavurskotokale
+3616 = { #KAVURSKOTOKALE
+	holding = none
+}

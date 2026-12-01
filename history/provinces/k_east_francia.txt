@@ -1,0 +1,10556 @@
+#k_east_francia
+##d_anhalt
+###c_dessau
+####b_dessau
+3023 = { #DESSAU
+	culture = polabian
+	rite = slavic_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = cattle_district
+				level = 2
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	929.1.1 = {
+		holding = castle_holding
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = cattle_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1120.1.1 = {
+		culture = saxon
+		rite = roman_rite
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_great_hall_2
+				}
+			}
+			district = {
+				type = cattle_district
+				level = 4
+				buildings = {
+					seasonal_labor_shared_1
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+}
+####b_zerbst
+3172 = { #ZERBST
+	holding = none
+
+	949.1.1 = {
+		holding = city_holding
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_local_shrine_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+###c_halberstadt
+####b_halberstadt
+2916 = { #HALBERSTADT
+	culture = saxon
+	rite = carolingian_christianity
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = flax_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = flax_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_garrison_2
+				}
+			}
+			district = {
+				type = flax_district
+				level = 4
+				buildings = {
+					horse_grazing_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_werningerode
+2917 = { #WERNINGERODE
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_town_watch_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_quedlinburg
+2933 = { #QUEDLINBURG
+	holding = none
+	#Powerful abbey of secular canonesses, an Imperial Estate
+	936.1.1 = {
+		holding = church_holding
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_hostels_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+###c_magdeburg
+####b_magdeburg
+2906 = { #MAGDEBURG
+	culture = polabian
+	rite = carolingian_christianity
+	holding = castle_holding
+
+	867.1.1 = {
+		#Put under German influence sometime at the end of 9th/early 10th centuary
+
+		province_size = 2
+		districts = {
+			district = {
+				type = forestry_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+
+	}
+	937.1.1 = {
+		culture = saxon
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1066.1.1 = {
+		province_size = 3
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_great_hall_2
+				}
+			}
+			district = {
+				type = forestry_district
+				level = 4
+				buildings = {
+					charcoal_production_2
+				}
+			}
+			district = {
+				type = walls_district
+				level = 2
+				buildings = {
+					ramparts_1
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 2
+				buildings = {
+					suburb_2
+				}
+			}
+		}
+
+	}
+	1178.1.1 = {
+		province_size = 4
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_great_hall_2
+				}
+			}
+			district = {
+				type = forestry_district
+				level = 5
+				buildings = {
+					charcoal_production_2
+					forest_glass_2
+				}
+			}
+			district = {
+				type = walls_district
+				level = 3
+				buildings = {
+					city_watch_2
+					gatehouses_2
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 3
+				buildings = {
+					communal_wells_2
+				}
+			}
+		}
+
+	}
+}
+####b_mockern
+3171 = { #MOCKERN
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+				buildings = {
+					city_town_market_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					communal_woodland_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_town_market_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					market_fairs_1
+					village_butcher_1
+				}
+			}
+		}
+	}
+
+}
+####b_gommern
+3176 = { #GOMMERN
+	holding = church_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_reliquary_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					village_butcher_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_reliquary_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					village_butcher_1
+				}
+			}
+		}
+	}
+
+}
+###c_blankenburg
+####b_blankenburg
+2932 = { #BLANKENBURG
+	culture = thuringian
+	rite = carolingian_christianity
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+				level = 2
+			}
+			district = {
+				type = military_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = forestry_district
+				level = 2
+			}
+			district = {
+				type = military_district
+				level = 2
+				buildings = {
+					armorer_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_larder_2
+				}
+			}
+			district = {
+				type = forestry_district
+				level = 4
+				buildings = {
+					charcoal_production_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_hohenstein
+2931 = { #HOHENSTEIN
+	holding = none
+}
+###c_mansfeld
+####b_mansfeld
+2936 = { #MANSFELD
+	culture = saxon
+	rite = carolingian_christianity
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = mine_district
+				level = 2
+			}
+			district = {
+				type = military_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = mine_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					pit_mining_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_garrison_2
+				}
+			}
+			district = {
+				type = mine_district
+				level = 4
+				buildings = {
+					bronze_artisan_workshop_2
+				}
+			}
+			district = {
+				type = military_district
+				level = 3
+				buildings = {
+					militia_camps_1
+					mustering_grounds_1
+				}
+			}
+		}
+	}
+
+}
+####b_sangerhausen
+2934 = { #SANGERHAUSEN
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_town_market_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+###c_mersenburg
+####b_mersenburg
+2935 = { #MERSENBURG
+	culture = sorbian
+	rite = carolingian_christianity
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = grain_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_great_hall_2
+				}
+			}
+			district = {
+				type = grain_district
+				level = 3
+				buildings = {
+					beer_brewery_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_great_hall_2
+				}
+			}
+			district = {
+				type = grain_district
+				level = 4
+				buildings = {
+					amber_collectors_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_leipzig
+3019 = { #LEIPZIG
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		province_size = 1
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+				buildings = {
+					city_magistrate_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_magistrate_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					village_granaries_1
+					local_bailiffs_1
+				}
+			}
+		}
+	}
+
+}
+####b_halle
+3018 = { #HALLE
+	holding = church_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		province_size = 1
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_hostels_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_hostels_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+#k_saxony
+##d_angria
+###c_minden
+####b_diepholz
+2838 = { #DIEPHOLZ
+	culture = saxon
+	rite = carolingian_christianity
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+			}
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1054.7.16 = {
+		rite = roman_rite
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = forestry_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					roadside_inns_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_great_hall_2
+				}
+			}
+			district = {
+				type = forestry_district
+				level = 5
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					roadside_inns_1
+				}
+			}
+		}
+	}
+
+}
+####b_minden
+2840 = { #MINDEN
+	holding = church_holding
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					meadowlands_pastures_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					meadowlands_pastures_1
+				}
+			}
+		}
+	}
+
+}
+####b_bruchhausen
+2837 = { #BRUCHHAUSEN
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					local_bailiffs_1
+					village_butcher_1
+				}
+			}
+		}
+	}
+
+}
+####b_hoya
+2839 = { #HOYA
+	holding = none
+
+	1130.1.1 = {
+		holding = castle_holding
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+###c_lippe
+####b_lippe
+2844 = { #LIPPE
+	culture = saxon
+	rite = carolingian_christianity
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = salt_district
+			}
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = salt_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					roadside_inns_1
+				}
+			}
+			district = {
+				type = walls_district
+				level = 2
+				buildings = {
+					moats_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_court_2
+				}
+			}
+			district = {
+				type = salt_district
+				level = 5
+				buildings = {
+					pan_smith_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					roadside_inns_1
+				}
+			}
+			district = {
+				type = walls_district
+				level = 3
+				buildings = {
+					moats_1
+					city_watch_1
+				}
+			}
+		}
+	}
+
+}
+####b_schwalenberg
+2909 = { #SCHWALENBERG
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = market_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = market_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_everstein
+2910 = { #EVERSTEIN
+	holding = none
+}
+###c_bremen
+####b_bremen
+2793 = { #BREMEN
+	culture = saxon
+	rite = carolingian_christianity
+	holding = church_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = wool_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1054.7.16 = {
+		rite = roman_rite
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = wool_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_hospices_2
+				}
+			}
+			district = {
+				type = wool_district
+				level = 6
+
+				buildings = {
+					textiles_wool_building_2
+					wool_tannery_2
+				}}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_arbergen
+13329 = { #ARBERGEN
+	holding = none
+}
+####b_lesum
+13330 = { #LESUM
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 3
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_training_grounds_2
+					castle_garrison_2
+				}
+			}
+		}
+	}
+}
+####b_verden
+2794 = { #VERDEN
+	culture = saxon
+	rite = carolingian_christianity
+	holding = church_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+			district = {
+				type = forestry_district
+			}
+		}
+	}
+
+	1054.7.16 = {
+		rite = roman_rite
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 2
+			}
+			district = {
+				type = forestry_district
+				level = 4
+				buildings = {
+					charcoal_production_2
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_hostels_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+			district = {
+				type = forestry_district
+				level = 6
+				buildings = {
+					charcoal_production_2
+					firewood_collection_2
+				}
+			}
+		}
+	}
+
+}
+####b_zeven
+2796 = { #ZEVEN
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = market_district
+				buildings = {
+					fabric_market_1
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+###c_wolpe
+####b_wolpe
+2846 = { #WOLPE
+	culture = saxon
+	rite = carolingian_christianity
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = wool_district
+			}
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = wool_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = wool_district
+				level = 5
+				buildings = {
+					ointment_maker_2
+				}
+			}
+			district = {
+				type = military_district
+				level = 3
+				buildings = {
+					armorer_1
+					militia_camps_1
+				}
+			}
+		}
+	}
+
+}
+####b_schauenburg
+2845 = { #SCHAUENBURG
+	holding = none
+}
+####b_depenau
+2897 = { #DEPENAU
+	holding = none
+}
+###c_hannover
+####b_hannover
+2898 = { #HANNOVER
+	culture = saxon
+	rite = carolingian_christianity
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = cattle_district
+			}
+			district = {
+				type = villages_district
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = cattle_district
+				level = 2
+			}
+			district = {
+				type = military_district
+				level = 2
+				buildings = {
+					armorer_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = cattle_district
+				level = 5
+				buildings = {
+					cattle_tannery_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					roadside_inns_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+}
+####b_wunsdorf
+2896 = { #WUNSDORF
+	holding = none
+}
+####b_woldenberg
+2914 = { #WOLDENBERG
+	holding = none
+}
+###c_hildesheim
+####b_hildesheim
+2913 = { #HILDESHEIM
+	culture = saxon
+	rite = carolingian_christianity
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = salt_district
+			}
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = salt_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = salt_district
+				level = 5
+				buildings = {
+					minor_forestry_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_homburg
+2912 = { #HOMBURG
+	holding = none
+}
+####b_corvey
+2911 = { #CORVEY
+	holding = church_holding
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+###c_oldenburg
+####b_oldenburg
+2438 = { #OLDENBURG
+	culture = saxon
+	rite = carolingian_christianity
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = furs_district
+			}
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = furs_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_court_2
+				}
+			}
+			district = {
+				type = furs_district
+				level = 5
+				buildings = {
+					furs_tannery_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_leer
+2436 = { #LEER
+	holding = church_holding
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					meadowlands_pastures_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					meadowlands_pastures_1
+				}
+			}
+		}
+	}
+
+}
+####b_twistringen
+2442 = { #TWISTRINGEN
+	holding = none
+}
+##d_westfalen
+###c_osnabruck
+####b_osnabruck
+2440 = { #OSNABRUCK
+	culture = saxon
+	rite = carolingian_christianity
+	holding = church_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = flax_district
+				buildings = {
+					textiles_flax_building_1
+				}
+			}
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = flax_district
+				level = 2
+				buildings = {
+					textiles_flax_building_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					roadside_inns_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_reliquary_2
+				}
+			}
+			district = {
+				type = flax_district
+				level = 5
+				buildings = {
+					textiles_flax_building_2
+					linseed_oil_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					roadside_inns_1
+				}
+			}
+		}
+	}
+
+}
+####b_ravensberg
+2443 = { #RAVENSBERG
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				buildings = {
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					blacksmiths_forge_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 3
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+}
+####b_vechta
+2444 = { #VECHTA
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_cloppenburg
+2445 = { #CLOPPENBURG
+	holding = church_holding
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+###c_tecklenburg
+####b_tecklenburg
+2446 = { #TECKLENBURG
+	culture = saxon
+	rite = carolingian_christianity
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+			}
+			district = {
+				type = military_district
+				buildings = {
+					mustering_grounds_1
+				}
+			}
+		}
+	}
+
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = forestry_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					roadside_inns_1
+					farming_fields_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_court_2
+				}
+			}
+			district = {
+				type = forestry_district
+				level = 5
+				buildings = {
+					charcoal_production_2
+					forest_glass_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					roadside_inns_1
+					farming_fields_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+}
+####b_papenburg
+2441 = { #PAPENBURG
+	holding = none
+}
+####b_meppen
+2439 = { #MEPPEN
+	holding = church_holding
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_bentheim
+2430 = { #BENTHEIM
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					village_granaries_1
+					roadside_inns_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+}
+###c_munster
+####b_munster
+2670 = { #MUNSTER
+	culture = saxon
+	rite = carolingian_christianity
+	holding = church_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = cattle_district
+			}
+			district = {
+				type = villages_district
+				buildings = {
+					meadowlands_pastures_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = cattle_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					meadowlands_pastures_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_hostels_2
+				}
+			}
+			district = {
+				type = cattle_district
+				level = 5
+				buildings = {
+					butchery_2
+					cheesemaker_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					meadowlands_pastures_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+}
+####b_warendorf
+2671 = { #WARENDORF
+	holding = city_holding
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					local_bailiffs_1
+					village_granaries_1
+				}
+			}
+		}
+	}
+
+}
+####b_beckum
+13335 = { #BECKUM
+	holding = none
+}
+####b_ahlen
+2672 = { #AHLEN
+	holding = city_holding
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 3
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+}
+####b_werl
+13334 = { #WERL
+	holding = none
+}
+###c_waldeck
+####b_waldeck
+2850 = { #WALDECK
+	culture = saxon
+	rite = carolingian_christianity
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = mine_district
+			}
+			district = {
+				type = villages_district
+				buildings = {
+					communal_woodland_1
+				}
+			}
+		}
+	}
+
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = mine_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					communal_woodland_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_great_hall_2
+				}
+			}
+			district = {
+				type = mine_district
+				level = 5
+				buildings = {
+					tool_smith_2
+					minor_forestry_2
+				}
+			}
+			district = {
+				type = military_district
+				level = 3
+				buildings = {
+					armorer_1
+					militia_camps_1
+				}
+			}
+		}
+	}
+
+}
+####b_wittenstein
+2849 = { #WITTENSTEIN
+	holding = none
+}
+####b_buren
+2843 = { #BUREN
+	holding = city_holding
+	#1298 castle
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					local_bailiffs_1
+					village_butcher_1
+				}
+			}
+		}
+	}
+
+}
+###c_paderborn
+####b_paderborn
+2847 = { #PADERBORN
+	culture = saxon
+	rite = carolingian_christianity
+	holding = church_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+			}
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = forestry_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_religious_fairs_2
+				}
+			}
+			district = {
+				type = forestry_district
+				level = 5
+				buildings = {
+					charcoal_production_1
+					forest_glass_1
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_brakel
+2848 = { #BRAKEL
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	977.1.1 = {
+		holding = city_holding
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					market_fairs_1
+					roadside_inns_1
+				}
+			}
+		}
+	}
+
+}
+####b_wiedenbruck
+2841 = { #WIEDENBRUCK
+	holding = church_holding
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_lippstadt
+2842 = { #LIPPSTADT
+	holding = none
+}
+##d_ostfalen
+###c_luneburg
+####b_luneburg
+2893 = { #LUNEBURG
+	culture = saxon
+	rite = carolingian_christianity
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = furs_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1054.7.16 = {
+		rite = roman_rite
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = furs_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_garrison_2
+					castle_great_hall_2
+				}
+			}
+			district = {
+				type = furs_district
+				level = 6
+				buildings = {
+					furs_tannery_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_uelzen
+2937 = { #UELZEN
+	holding = none
+}
+####b_walsrode
+2903 = { #WALSRODE
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	986.1.1 = {
+		holding = church_holding
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_celle
+2904 = { #CELLE
+	holding = church_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	985.1.1 = {
+		holding = city_holding
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+###c_brunswick
+####b_wolfenbuttel
+2902 = { #WOLFENBUTTEL
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					farming_fields_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					roadside_inns_1
+					market_fairs_1
+				}
+			}
+		}
+	}
+
+}
+###c_hamburg
+####b_buxtehude
+2803 = { #BUXTEHUDE
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_ahrensburg
+2805 = { #AHRENSBURG
+	holding = none
+}
+####b_bergedorf
+13336 = { #BERGEDORF
+	holding = none
+}
+####b_oldesloe
+13337 = { #OLDESLOE
+	holding = none
+}
+###c_dannenberg
+####b_dannenberg
+2894 = { #DANNENBERG
+	culture = polabian
+	rite = carolingian_christianity
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = grain_district
+				level = 2
+			}
+			district = {
+				type = military_district
+				buildings = {
+					mustering_grounds_1
+				}
+			}
+		}
+	}
+
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = grain_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_garrison_2
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = grain_district
+				level = 6
+				buildings = {
+					beer_brewery_1
+					cooper_workshop_1
+				}
+			}
+			district = {
+				type = military_district
+				level = 3
+				buildings = {
+					archery_ranges_1
+					militia_camps_1
+				}
+			}
+		}
+	}
+
+}
+####b_luchow
+2895 = { #LUCHOW
+	holding = none
+	#1150.1.1 = {
+	#	holding = city_holder
+	#}
+}
+####b_gifhorn
+2905 = { #GIFHORN
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					roadside_inns_1
+					village_butcher_1
+				}
+			}
+		}
+	}
+
+}
+###c_stendal
+####b_stendal
+2900 = { #STENDAL
+	culture = polabian
+	rite = carolingian_christianity
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = wool_district
+				level = 2
+				buildings = {
+					textiles_wool_building_2
+				}
+			}
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = wool_district
+				level = 2
+				buildings = {
+					textiles_wool_building_2
+				}
+			}
+			district = {
+				type = military_district
+				level = 2
+				buildings = {
+					archery_ranges_1
+				}
+			}
+		}
+	}
+
+	1120.1.1 = {
+		culture = saxon
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_court_2
+					castle_citadel_2
+				}
+			}
+			district = {
+				type = wool_district
+				level = 6
+				buildings = {
+					wool_tannery_1
+					cordwainers_1
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_gardelegen
+2907 = { #GARDELEGEN
+	holding = none
+	#1185
+}
+####b_werben
+2899 = { #WERBEN
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = market_district
+				buildings = {
+					livestock_market_1
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = market_district
+				level = 2
+				buildings = {
+					market_court_1
+					livestock_market_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = market_district
+				level = 3
+				buildings = {
+					market_court_1
+					tailor_shops_1
+					livestock_market_1
+				}
+			}
+		}
+	}
+
+}
+#k_sorbia
+##d_meissen
+###c_meissen
+####b_meissen
+3027 = { #MEISSEN
+	culture = polabian
+	rite = slavic_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = wine_district
+			}
+		}
+	}
+
+	968.1.1 = {
+		holding = castle_holding
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = wine_district
+				level = 2
+			}
+			district = {
+				type = military_district
+				level = 2
+				buildings = {
+					armorer_1
+				}
+			}
+		}
+	}
+
+	1170.1.1 = {
+		culture = franconian
+		rite = roman_rite
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_citadel_2
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = wine_district
+				level = 6
+				buildings = {
+					cooper_workshop_2
+					beam_press_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					roadside_inns_1
+				}
+			}
+		}
+	}
+
+}
+####b_radebeul
+3035 = { #RADEBEUL
+
+	holding = none
+
+	1066.1.1 = {
+		holding = church_holding
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					communal_woodland_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					communal_woodland_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+}
+####b_grossenhain
+3034 = { #GROSSENHAIN
+	holding = none
+}
+###c_dresden
+####b_dresden
+3030 = { #DRESDEN
+	culture = polabian
+	rite = slavic_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = mine_district
+				level = 2
+			}
+		}
+	}
+
+	968.1.1 = {
+		holding = castle_holding
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = mine_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		rite = roman_rite
+
+		districts = {
+			district = {
+				type = mine_district
+				level = 6
+				buildings = {
+					mint_1
+									jewellers_workshop_2
+}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+
+	}
+}
+####b_bischofswerda
+3033 = { #BISCHOFSWERDA
+	holding = none
+
+	990.1.1 = {
+		holding = city_holding
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					communal_plantations_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					communal_plantations_1
+					local_bailiffs_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+}
+####b_freiberg
+3028 = { #FREIBERG
+	holding = none
+	#1162
+}
+###c_wolkenstein
+####b_wolkenstein
+3012 = { #WOLKENSTEIN
+	culture = polabian
+	rite = slavic_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = cattle_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	968.1.1 = {
+		holding = castle_holding
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = cattle_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1170.1.1 = {
+		culture = franconian
+		rite = roman_rite
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_great_hall_2
+					castle_larder_2
+				}
+			}
+			district = {
+				type = cattle_district
+				level = 6
+				buildings = {
+					seasonal_labor_shared_1
+					butchery_2
+				}
+			}
+			district = {
+				type = military_district
+				level = 3
+				buildings = {
+					militia_camps_1
+					armorer_1
+				}
+			}
+		}
+	}
+
+}
+####b_waldenburg
+3013 = { #WALDENBURG
+	holding = none
+
+	1066.1.1 = {
+		holding = city_holding
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					market_fairs_1
+				}
+			}
+		}
+
+	}
+	1170.1.1 = {
+		holding = castle_holding
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					market_fairs_1
+					village_butcher_1
+				}
+			}
+		}
+	}
+
+}
+###c_osterland
+####b_eilenburg
+3021 = { #EILENBURG
+	culture = polabian
+	rite = slavic_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = cattle_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	960.1.1 = {
+		holding = castle_holding
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = cattle_district
+				level = 2
+			}
+			district = {
+				type = military_district
+				level = 2
+				buildings = {
+					archery_ranges_1
+				}
+			}
+		}
+	}
+
+	1150.1.1 = {
+		culture = franconian
+		rite = roman_rite
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_great_hall_2
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = cattle_district
+				level = 6
+				buildings = {
+					seasonal_labor_shared_1
+					minor_grain_farms_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_colditz
+3015 = { #COLDITZ
+	holding = none
+
+	1046.1.1 = {
+		holding = city_holding
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					meadowlands_pastures_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					meadowlands_pastures_1
+				}
+			}
+		}
+	}
+
+}
+####b_devin
+3017 = { #DEVIN
+	holding = none
+}
+####b_leisning
+3016 = { #LEISNING
+	holding = none
+}
+###c_naumburg
+####b_naumburg
+3020 = { #NAUMBURG
+	culture = polabian
+	rite = slavic_pagan
+	holding = tribal_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = wool_district
+			}
+		}
+	}
+
+	1000.1.1 = {
+		holding = castle_holding
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = wool_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					roadside_inns_1
+				}
+			}
+		}
+	}
+
+	1150.1.1 = {
+		culture = franconian
+		rite = roman_rite
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_training_grounds_2
+					castle_larder_2
+				}
+			}
+			district = {
+				type = wool_district
+				level = 6
+				buildings = {
+					textiles_wool_building_2
+					fulling_mill_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					roadside_inns_1
+				}
+			}
+		}
+	}
+
+}
+####b_altenburg
+3014 = { #ALTENBURG
+	holding = none
+
+	# History
+
+	975.1.1 = {
+		holding = city_holding
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					roadside_inns_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					roadside_inns_1
+				}
+			}
+		}
+	}
+
+}
+###c_vogtland
+####b_reichenbach
+3039 = { #REICHENBACH
+	culture = sorbian
+	rite = slavic_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = grain_district
+			}
+		}
+	}
+
+	1040.1.1 = {
+		holding = castle_holding
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = grain_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1150.1.1 = {
+		rite = roman_rite
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_garrison_2
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = grain_district
+				level = 6
+				buildings = {
+					beer_brewery_2
+				}
+			}
+			district = {
+				type = military_district
+				level = 3
+				buildings = {
+					mustering_grounds_1
+					archery_ranges_1
+				}
+			}
+		}
+	}
+
+}
+####b_plauen
+3004 = { #PLAUEN
+	holding = none
+
+	1066.1.1 = {
+		holding = city_holding
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 3
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+}
+####b_gera
+3038 = { #GERA
+	holding = none
+
+	995.1.1 = {
+		holding = church_holding
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					roadside_inns_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					roadside_inns_1
+				}
+			}
+		}
+	}
+
+}
+####b_cheb
+2997 = { #CHEB
+	holding = none
+
+	1040.1.1 = {
+		holding = castle_holding
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_rehau
+3001 = { #REHAU
+	holding = none
+}
+###c_cottbus
+####b_cottbus
+3181 = { #COTTBUS
+	culture = polabian
+	rite = slavic_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = honey_district
+			}
+		}
+	}
+
+	950.1.1 = {
+		holding = castle_holding
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = honey_district
+				level = 2
+			}
+			district = {
+				type = military_district
+				level = 2
+				buildings = {
+					archery_ranges_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		rite = roman_rite
+
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = honey_district
+				level = 6
+				buildings = {
+					honey_waxworks_2
+					honey_apothecary_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+
+	}
+}
+####b_kamenz
+3141 = { #KAMENZ
+	holding = none
+	#1175 castle
+}
+####b_lubben
+3182 = { #LUBBEN
+	holding = none
+
+	1066.1.1 = {
+		holding = city_holding
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+
+	}
+	1150.1.1 = {
+		holding = castle_holding
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+###c_gorlitz
+####b_gorlitz
+2980 = { #GORLITZ
+	culture = polabian
+	rite = slavic_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = flax_district
+			}
+		}
+	}
+
+	990.1.1 = {
+		holding = castle_holding
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = flax_district
+				level = 2
+				buildings = {
+					textiles_flax_building_2
+				}
+			}
+			district = {
+				type = military_district
+				level = 2
+				buildings = {
+					mustering_grounds_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		rite = roman_rite
+
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_great_hall_2
+				}
+			}
+			district = {
+				type = flax_district
+				level = 6
+				buildings = {
+					textiles_flax_building_2
+					trappers_1
+				}
+			}
+			district = {
+				type = military_district
+				level = 3
+				buildings = {
+					mustering_grounds_1
+					archery_ranges_1
+				}
+			}
+		}
+
+	}
+}
+####b_bautzen
+3032 = { #BAUTZEN
+	holding = none
+
+	1000.1.1 = {
+		holding = city_holding
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_spremberg
+3136 = { #SPREMBERG
+	holding = none
+}
+##d_lausitz
+###c_juterbog
+####b_juterbog
+3180 = { #JUTERBOG
+	culture = polabian
+	rite = slavic_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = furs_district
+			}
+		}
+	}
+
+	1000.1.1 = {
+		holding = castle_holding
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = furs_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1174.1.1 = {
+		culture = saxon
+	}
+
+	1178.1.1 = {
+		rite = roman_rite
+
+		districts = {
+			district = {
+				type = furs_district
+				level = 6
+				buildings = {
+					furs_tannery_1
+					cordwainers_1
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+
+	}
+
+}
+####b_dahme
+3178 = { #DAHME
+	holding = none
+	#1186
+}
+###c_wittenberg
+####b_wittenberg
+3173 = { #WITTENBERG
+	culture = polabian
+	rite = slavic_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = grain_district
+			}
+		}
+	}
+
+	975.1.1 = {
+		holding = castle_holding
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = grain_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					communal_woodland_1
+				}
+			}
+		}
+	}
+
+	1150.1.1 = {
+		culture = saxon
+		rite = roman_rite
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = grain_district
+				level = 6
+				buildings = {
+					beer_brewery_1
+					cooper_workshop_1
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					roadside_inns_1
+					communal_woodland_1
+				}
+			}
+		}
+	}
+
+}
+####b_belizi
+3174 = { #BELIZI
+	holding = none
+}
+###c_brene
+####b_brene
+3175 = { #BRENE
+	rite = slavic_pagan
+	holding = none
+
+	1000.1.1 = {
+		holding = city_holding
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_duben
+3024 = { #DUBEN
+	holding = none
+}
+####b_torgau
+3025 = { #TORGAU
+	culture = polabian
+	rite = slavic_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = grain_district
+			}
+		}
+	}
+
+	950.1.1 = {
+		holding = castle_holding
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = grain_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1150.1.1 = {
+		culture = saxon
+	}
+	1178.1.1 = {
+		rite = roman_rite
+
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_garrison_2
+					castle_court_2
+				}
+			}
+			district = {
+				type = grain_district
+				level = 6
+				buildings = {
+					seasonal_labor_shared_1
+					beer_brewery_2
+				}
+			}
+			district = {
+				type = military_district
+				level = 3
+				buildings = {
+					archery_ranges_1
+					militia_camps_1
+				}
+			}
+		}
+
+	}
+}
+###c_spreewald
+####b_spreewald
+3140 = { #SPREEWALD
+	culture = polabian
+	rite = slavic_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = honey_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	929.1.1 = {
+		holding = castle_holding
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = honey_district
+				level = 2
+			}
+			district = {
+				type = military_district
+				level = 2
+				buildings = {
+					mustering_grounds_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		rite = roman_rite
+
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_garrison_2
+				}
+			}
+			district = {
+				type = honey_district
+				level = 6
+				buildings = {
+					mead_brewery_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					roadside_inns_1
+				}
+			}
+		}
+
+	}
+}
+####b_storkow
+3159 = { #STORKOW
+	holding = none
+	#1209
+}
+###c_naumberg
+####b_naumberg
+3143 = { #NAUMBERG
+	culture = polabian
+	rite = slavic_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+			}
+		}
+	}
+
+	1000.1.1 = {
+		holding = castle_holding
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = forestry_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		rite = roman_rite
+
+		districts = {
+			district = {
+				type = forestry_district
+				level = 6
+				buildings = {
+					hunting_lodges_2
+				}
+			}
+			district = {
+				type = military_district
+				level = 3
+				buildings = {
+					militia_camps_1
+					armorer_1
+				}
+			}
+		}
+
+	}
+}
+####b_forst
+3138 = { #FORST
+	holding = none
+
+	1066.1.1 = {
+		holding = city_holding
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = market_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+#k_saxony
+##d_holstein
+###c_lubeck
+####b_travemunde
+13318 = { #TRAVEMUNDE
+	holding = none
+}
+####b_femera
+2800 = { #FEMERA
+	holding = none
+}
+####b_eutin
+13332 = { #EUTIN
+	culture = polabian
+	rite = slavic_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+			}
+		}
+	}
+	950.1.1 = {
+		holding = castle_holding
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+			district = {
+				type = forestry_district
+				level = 4
+				buildings = {
+					charcoal_production_2
+				}
+			}
+		}
+	}
+	1160.1.1 = {
+		holding = church_holding
+	}
+
+	1168.1.1 = {
+		rite = roman_rite
+		culture = saxon
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_hostels_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+			district = {
+				type = forestry_district
+				level = 6
+				buildings = {
+					charcoal_production_2
+					firewood_collection_2
+				}
+			}
+		}
+	}
+}
+####b_kiel
+2801 = { #KIEL
+	culture = saxon
+	rite = carolingian_christianity
+	holding = castle_holding
+	#1200
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+			district = {
+				type = fish_district
+			}
+		}
+	}
+
+	1054.7.16 = {
+		rite = roman_rite
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 2
+			}
+			district = {
+				type = fish_district
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_court_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+			district = {
+				type = fish_district
+				level = 2
+			}
+		}
+	}
+}
+####b_preetz
+13331 = { #PREETZ
+	holding = none
+}
+###c_stade
+####b_stade
+2795 = { #STADE
+	culture = saxon
+	rite = carolingian_christianity
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = salt_district
+			}
+			district = {
+				type = villages_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = salt_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					roadside_inns_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = salt_district
+				level = 5
+				buildings = {
+					minor_grain_farms_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					roadside_inns_1
+					pit_mining_1
+				}
+			}
+		}
+	}
+
+}
+####b_bederkesa
+2791 = { #BEDERKESA
+	holding = none
+}
+####b_cuxhaven
+2792 = { #CUXHAVEN
+	holding = none
+}
+###c_ditmarschen
+####b_ditmarschen
+2797 = { #DITMARSCHEN
+	culture = saxon
+	rite = carolingian_christianity
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = cattle_district
+			}
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = cattle_district
+				level = 2
+			}
+			district = {
+				type = military_district
+				level = 2
+				buildings = {
+					mustering_grounds_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = cattle_district
+				level = 5
+				buildings = {
+					butchery_2
+				}
+			}
+			district = {
+				type = military_district
+				level = 3
+				buildings = {
+					mustering_grounds_1
+					archery_ranges_1
+				}
+			}
+		}
+	}
+
+}
+####b_neumunster
+2799 = { #NEUMUNSTER
+	holding = none
+	#1127
+}
+####b_bordesholm
+13333 = { #BORDESHOLM
+	holding = none
+}
+####b_itzehoe
+2798 = { #ITZEHOE
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					village_granaries_1
+					roadside_inns_1
+				}
+			}
+		}
+	}
+
+}
+#k_east_francia
+##d_thuringia
+###c_gottingen
+####b_goslar
+2918 = { #GOSLAR
+	culture = thuringian
+	rite = carolingian_christianity
+	holding = castle_holding
+
+	867.1.1 = {
+		special_district_slot = rammelsberg_mines_01_district
+
+		districts = {
+			district = {
+				type = mine_district
+			}
+			district = {
+				type = military_district
+				buildings = {
+				}
+			}
+		}
+
+	}
+	968.1.1 = {
+		districts = {
+			district = {
+				type = rammelsberg_mines_01_district
+				level = 1
+			}
+			district = {
+				type = mine_district
+			}
+		}
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1066.1.1 = {
+		province_size = 2
+		districts = {
+			district = {
+				type = household_district
+				level = 1
+				buildings = {
+					royal_court_workshops_1
+				}
+			}
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = rammelsberg_mines_01_district
+				level = 1
+			}
+			district = {
+				type = mine_district
+				level = 3
+				buildings = {
+					mint_1
+				}
+			}
+			district = {
+				type = walls_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+
+	}
+	1178.1.1 = {
+		province_size = 3
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_garrison_2
+					castle_court_2
+				}
+			}
+			district = {
+				type = rammelsberg_mines_01_district
+				level = 1
+			}
+			district = {
+				type = mine_district
+				level = 6
+				buildings = {
+					bronze_artisan_workshop_2
+					mint_2
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 3
+				buildings = {
+					foreigners_quarter_2
+				}
+			}
+			district = {
+				type = walls_district
+				level = 3
+				buildings = {
+				}
+			}
+		}
+
+	}
+
+}
+####b_gottingen
+2920 = { #GOTTINGEN
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_magistrate_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+###c_gleichenstein
+####b_gleichenstein
+2919 = { #GLEICHENSTEIN
+	culture = thuringian
+	rite = carolingian_christianity
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = dyes_district
+			}
+			district = {
+				type = military_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1054.7.16 = {
+		rite = roman_rite
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = dyes_district
+				level = 2
+			}
+			district = {
+				type = military_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_great_hall_2
+					castle_court_2
+				}
+			}
+			district = {
+				type = dyes_district
+				level = 6
+				buildings = {
+					local_flax_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					village_butcher_1
+					meadowlands_pastures_1
+				}
+			}
+		}
+	}
+
+}
+####b_ebeleben
+2928 = { #EBELEBEN
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_local_shrine_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_muhlhausen
+2921 = { #MUHLHAUSEN
+	holding = church_holding
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		province_size = 2
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					village_butcher_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+
+	}
+	1178.1.1 = {
+		province_size = 3
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_religious_fairs_2
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 3
+				buildings = {
+					civic_projects_2
+					burgage_plots_2
+				}
+			}
+			district = {
+				type = temple_district
+				level = 3
+			}
+		}
+
+	}
+}
+###c_orlamunde
+####b_orlamunde
+3005 = { #ORLAMUNDE
+	culture = thuringian
+	rite = carolingian_christianity
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = dyes_district
+			}
+			district = {
+				type = military_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = dyes_district
+				level = 2
+			}
+			district = {
+				type = military_district
+				level = 2
+				buildings = {
+					mustering_grounds_1
+				}
+			}
+			district = {
+				type = walls_district
+				level = 2
+				buildings = {
+					wall_wardens_offices_1
+				}
+			}
+		}
+	}
+
+	1120.1.1 = {
+		culture = franconian
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_garrison_2
+					castle_great_hall_2
+				}
+			}
+			district = {
+				type = dyes_district
+				level = 6
+				buildings = {
+					minor_forestry_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+			district = {
+				type = walls_district
+				level = 3
+				buildings = {
+					ramparts_2
+					moats_2
+				}
+			}
+		}
+	}
+
+}
+####b_schwarzburg
+2999 = { #SCHWARZBURG
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					farming_fields_1
+				}
+			}
+		}
+	}
+
+	1070.1.1 = {
+		holding = castle_holding
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_training_grounds_2
+					castle_larder_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_kafernburg
+3008 = { #KAFERNBURG
+	holding = none
+
+	1066.1.1 = {
+		holding = castle_holding
+		province_size = 2
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = market_district
+				level = 2
+			}
+		}
+
+	}
+	1178.1.1 = {
+		province_size = 3
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_garrison_2
+					castle_great_hall_2
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 3
+				buildings = {
+					communal_wells_2
+					travellers_inns_2
+				}
+			}
+			district = {
+				type = market_district
+				level = 3
+			}
+		}
+
+	}
+}
+###c_schmalkalden
+####b_schmalkalden
+3010 = { #SCHMALKALDEN
+	culture = thuringian
+	rite = carolingian_christianity
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = cattle_district
+			}
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1054.7.16 = {
+		rite = roman_rite
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = cattle_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					roadside_inns_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_garrison_2
+					castle_great_hall_2
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = cattle_district
+				level = 6
+				buildings = {
+					butchery_2
+					tallow_rendering_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					roadside_inns_1
+				}
+			}
+		}
+	}
+
+}
+####b_eisenach
+3009 = { #EISENACH
+	holding = church_holding
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		holding = city_holding
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_town_market_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					local_bailiffs_1
+					village_butcher_1
+				}
+			}
+		}
+	}
+
+}
+####b_gleichen
+3006 = { #GLEICHEN
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	950.1.1 = {
+		holding = castle_holding
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					meadowlands_pastures_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_garrison_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					meadowlands_pastures_1
+				}
+			}
+		}
+	}
+
+}
+####b_beichtinen
+3007 = { #BEICHTINEN
+	holding = none
+}
+###c_lobdaburg
+####b_lobdaburg
+3003 = { #LOBDABURG
+	culture = sorbian
+	rite = carolingian_christianity
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = cattle_district
+			}
+			district = {
+				type = villages_district
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1066.1.1 = {
+		culture = thuringian
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = cattle_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_court_2
+					castle_larder_2
+				}
+			}
+			district = {
+				type = cattle_district
+				level = 6
+				buildings = {
+					cattle_tannery_2
+				}
+			}
+			district = {
+				type = military_district
+				level = 3
+				buildings = {
+					militia_camps_1
+					armorer_1
+				}
+			}
+		}
+	}
+
+}
+####b_hof
+3000 = { #HOF
+	holding = none
+}
+##d_west_franconia
+###c_mainz
+####b_mainz
+2694 = { #MAINZ
+	culture = franconian
+	rite = carolingian_christianity
+	holding = church_holding
+
+	867.1.1 = {
+		province_size = 4
+		districts = {
+			district = {
+				type = wine_district
+				level = 2
+			}
+			district = {
+				type = walls_district
+				level = 1
+				buildings = {
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 2
+				buildings = {
+					communal_wells_1
+				}
+			}
+			district = {
+				type = temple_district
+				level = 1
+			}
+		}
+
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1066.1.1 = {
+		province_size = 4
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_religious_fairs_2
+				}
+			}
+			district = {
+				type = wine_district
+				level = 4
+				buildings = {
+					trappers_1
+				}
+			}
+			district = {
+				type = walls_district
+				level = 2
+				buildings = {
+					city_watch_2
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 2
+				buildings = {
+					civic_projects_2
+				}
+			}
+			district = {
+				type = temple_district
+				level = 2
+			}
+		}
+
+	}
+	1178.1.1 = {
+		province_size = 4
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_religious_fairs_2
+				}
+			}
+			district = {
+				type = wine_district
+				level = 6
+				buildings = {
+					trappers_2
+				}
+			}
+			district = {
+				type = walls_district
+				level = 3
+				buildings = {
+					city_watch_2
+					gatehouses_2
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 3
+				buildings = {
+					communal_wells_2
+				}
+			}
+			district = {
+				type = temple_district
+				level = 3
+			}
+		}
+
+	}
+
+}
+####b_wiesbaden
+2693 = { #WIESBADEN
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_citadel_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_katzenelnbogen
+2692 = { #KATZENELNBOGEN
+	holding = none
+
+	1095.1.1 = {
+		holding = castle_holding
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_training_grounds_2
+					castle_citadel_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_boppard
+2695 = { #BOPPARD
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_magistrate_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+###c_frankfurt
+####b_frankfurt
+2855 = { #FRANKFURT
+	culture = franconian
+	rite = carolingian_christianity
+	holding = castle_holding
+
+	867.1.1 = {
+		province_size = 2
+		districts = {
+			district = {
+				type = honey_district
+				level = 2
+			}
+			district = {
+				type = urban_housing_district
+			}
+		}
+
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1066.1.1 = {
+		province_size = 2
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = honey_district
+				level = 3
+				buildings = {
+					small_winery_1
+				}
+			}
+			district = {
+				type = military_district
+				level = 2
+				buildings = {
+					mustering_grounds_1
+				}
+			}
+		}
+
+	}
+	1178.1.1 = {
+		province_size = 3
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_great_hall_2
+				}
+			}
+			district = {
+				type = honey_district
+				level = 5
+				buildings = {
+					small_winery_2
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 3
+				buildings = {
+					communal_wells_2
+				}
+			}
+			district = {
+				type = market_district
+				level = 3
+				buildings = {
+					day_market_2
+					fabric_market_2
+				}
+			}
+		}
+
+	}
+}
+####b_limburg
+2854 = { #LIMBURG
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_garrison_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_russelsheim
+2741 = { #RUSSELSHEIM
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_magistrate_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_hanau
+2863 = { #HANAU
+	holding = none
+	#1143
+}
+####b_kronberg
+2856 = { #KRONBERG
+	holding = none
+	#1220
+}
+###c_klingenberg
+####b_klingenberg
+2862 = { #KLINGENBERG
+	culture = franconian
+	rite = carolingian_christianity
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = villages_district
+				buildings = {
+					communal_plantations_1
+				}
+			}
+		}
+	}
+
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = forestry_district
+				level = 4
+				buildings = {
+					trappers_1
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					communal_plantations_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_court_2
+				}
+			}
+			district = {
+				type = forestry_district
+				level = 5
+				buildings = {
+					trappers_2
+				}
+			}
+			district = {
+				type = military_district
+				level = 3
+				buildings = {
+					militia_camps_1
+					mustering_grounds_1
+				}
+			}
+		}
+	}
+
+}
+####b_gelnhausen
+2864 = { #GELNHAUSEN
+	holding = none
+	#1170
+}
+####b_rieneck
+2866 = { #RIENECK
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_town_market_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+###c_erbach
+####b_erbach
+2737 = { #ERBACH
+	culture = franconian
+	rite = carolingian_christianity
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = salt_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = salt_district
+				level = 3
+				buildings = {
+					pan_smith_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_garrison_2
+				}
+			}
+			district = {
+				type = salt_district
+				level = 5
+				buildings = {
+					pan_smith_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_seligenstadt
+2742 = { #SELIGENSTADT
+	holding = church_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_hospices_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_hospices_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_weinheim
+2735 = { #WEINHEIM
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					pit_mining_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_town_watch_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					pit_mining_1
+				}
+			}
+		}
+	}
+
+}
+###c_worms
+####b_worms
+2731 = { #WORMS
+	culture = franconian
+	rite = carolingian_christianity
+	holding = castle_holding
+
+	867.1.1 = {
+		province_size = 3
+		districts = {
+			district = {
+				type = grain_district
+				level = 2
+			}
+			district = {
+				type = walls_district
+				level = 1
+				buildings = {
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1066.1.1 = {
+		province_size = 4
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = grain_district
+				level = 3
+				buildings = {
+					beer_brewery_2
+				}
+			}
+			district = {
+				type = walls_district
+				level = 2
+				buildings = {
+					city_watch_2
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 2
+				buildings = {
+					civic_projects_2
+				}
+			}
+		}
+
+	}
+	1178.1.1 = {
+		province_size = 4
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_great_hall_2
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = grain_district
+				level = 6
+				buildings = {
+					beer_brewery_2
+				}
+			}
+			district = {
+				type = walls_district
+				level = 3
+				buildings = {
+					city_watch_2
+					gatehouses_2
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 3
+				buildings = {
+					noble_townhouses_2
+				}
+			}
+		}
+
+	}
+
+}
+####b_lorsch
+2736 = { #LORSCH
+	holding = church_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+			district = {
+				type = religious_community_district
+				level = 1
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_hospices_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					roadside_inns_1
+				}
+			}
+			district = {
+				type = religious_community_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_hospices_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					roadside_inns_1
+				}
+			}
+			district = {
+				type = religious_community_district
+				level = 1
+			}
+		}
+	}
+
+}
+###c_speyer
+####b_speyer
+2732 = { #SPEYER
+	culture = franconian
+	rite = carolingian_christianity
+	holding = castle_holding
+
+	867.1.1 = {
+		province_size = 3
+		districts = {
+			district = {
+				type = mine_district
+				level = 2
+			}
+			district = {
+				type = walls_district
+				level = 1
+				buildings = {
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1066.1.1 = {
+		province_size = 3
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = mine_district
+				level = 3
+				buildings = {
+					mint_1
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 2
+				buildings = {
+					noble_townhouses_2
+				}
+			}
+			district = {
+				type = military_district
+				level = 2
+			}
+		}
+
+	}
+	1178.1.1 = {
+		province_size = 3
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_training_grounds_2
+					castle_larder_2
+				}
+			}
+			district = {
+				type = mine_district
+				level = 6
+				buildings = {
+					mint_2
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 3
+				buildings = {
+					burgage_plots_2
+				}
+			}
+			district = {
+				type = market_district
+				level = 3
+				buildings = {
+					day_market_2
+					fabric_market_2
+				}
+			}
+		}
+
+	}
+
+}
+####b_hockenheim
+2744 = { #HOCKENHEIM
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_town_watch_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_heidelberg
+2733 = { #HEIDELBERG
+	holding = church_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_reliquary_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		province_size = 1
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_reliquary_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+
+	}
+}
+####b_weissenburg
+2724 = { #WEISSENBURG
+	holding = none
+}
+####b_pirmasens
+2730 = { #PIRMASENS
+	holding = church_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_hospices_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_hospices_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+###c_vaihingen
+####b_vaihingen
+2745 = { #VAIHINGEN
+	culture = franconian
+	rite = carolingian_christianity
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = millet_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = millet_district
+				level = 3
+				buildings = {
+					sorghum_stalk_builder_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_court_2
+				}
+			}
+			district = {
+				type = millet_district
+				level = 5
+				buildings = {
+					sorghum_stalk_builder_2
+				}
+			}
+			district = {
+				type = military_district
+				level = 3
+				buildings = {
+					mustering_grounds_1
+					archery_ranges_1
+				}
+			}
+		}
+	}
+
+}
+####b_heilbronn
+2743 = { #HEILBRONN
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				buildings = {
+					farming_fields_1
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					roadside_inns_1
+					farming_fields_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_town_watch_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					roadside_inns_1
+					local_bailiffs_1
+					farming_fields_1
+				}
+			}
+		}
+	}
+
+}
+####b_lowenstein
+2772 = { #LOWENSTEIN
+	holding = none
+	#1123
+}
+###c_durne
+####b_durne
+2739 = { #DURNE
+	culture = franconian
+	rite = carolingian_christianity
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = wine_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = wine_district
+				level = 3
+				buildings = {
+					cooper_workshop_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_great_hall_2
+				}
+			}
+			district = {
+				type = wine_district
+				level = 5
+				buildings = {
+					cooper_workshop_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_mosbach
+2738 = { #MOSBACH
+	holding = church_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_religious_fairs_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_religious_fairs_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_wertheim
+2868 = { #WERTHEIM
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					village_butcher_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_magistrate_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					communal_plantations_1
+					market_fairs_1
+				}
+			}
+		}
+	}
+
+}
+###c_kaiserslautern
+####b_kaiserslautern
+2729 = { #KAISERSLAUTERN
+	culture = franconian
+	rite = carolingian_christianity
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = honey_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = honey_district
+				level = 3
+				buildings = {
+					minor_grain_farms_1
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_court_2
+				}
+			}
+			district = {
+				type = honey_district
+				level = 5
+				buildings = {
+					minor_grain_farms_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_letningen
+2728 = { #LETNINGEN
+	holding = none
+}
+####b_kreusnach
+2707 = { #KREUSNACH
+	holding = church_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_hostels_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_hostels_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_rockenhausen
+2727 = { #ROCKENHAUSEN
+	holding = none
+}
+####b_veldenz
+2701 = { #VELDENZ
+	holding = none
+}
+##d_east_franconia
+###c_wurzburg
+####b_wurzburg
+2870 = { #WURZBURG
+	culture = franconian
+	rite = carolingian_christianity
+	holding = castle_holding
+
+	867.1.1 = {
+		province_size = 2
+		districts = {
+			district = {
+				type = forestry_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				buildings = {
+					communal_plantations_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1066.1.1 = {
+		province_size = 3
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = forestry_district
+				level = 4
+			}
+			district = {
+				type = walls_district
+				level = 2
+				buildings = {
+					ramparts_1
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 2
+				buildings = {
+					burgage_plots_2
+				}
+			}
+		}
+
+	}
+	1178.1.1 = {
+		province_size = 3
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_court_2
+					castle_garrison_2
+				}
+			}
+			district = {
+				type = forestry_district
+				level = 6
+				buildings = {
+					charcoal_production_2
+					firewood_collection_2
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 3
+				buildings = {
+					suburb_2
+				}
+			}
+			district = {
+				type = military_district
+				level = 3
+			}
+		}
+
+	}
+
+}
+####b_hochberg
+2869 = { #HOCHBERG
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					village_butcher_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_town_watch_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					village_butcher_1
+					market_fairs_1
+				}
+			}
+		}
+	}
+
+}
+####b_hammelburg
+2871 = { #HAMMELBURG
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					village_butcher_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_great_hall_2
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					village_butcher_1
+				}
+			}
+		}
+	}
+
+}
+###c_ansbach
+####b_ansbach
+2875 = { #ANSBACH
+	culture = franconian
+	rite = carolingian_christianity
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = cattle_district
+			}
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1054.7.16 = {
+		rite = roman_rite
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = cattle_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_garrison_2
+					castle_court_2
+				}
+			}
+			district = {
+				type = cattle_district
+				level = 6
+				buildings = {
+					cheesemaker_2
+					butchery_2
+				}
+			}
+			district = {
+				type = military_district
+				level = 3
+				buildings = {
+					archery_ranges_1
+					militia_camps_1
+				}
+			}
+		}
+	}
+
+}
+####b_uffenheim
+2891 = { #UFFENHEIM
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_town_watch_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_trubending
+2880 = { #TRUBENDING
+	holding = none
+}
+###c_coburg
+####b_coburg
+2998 = { #COBURG
+	culture = franconian
+	rite = carolingian_christianity
+	holding = church_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = cattle_district
+			}
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1054.7.16 = {
+		rite = roman_rite
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = cattle_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					roadside_inns_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_hospices_2
+				}
+			}
+			district = {
+				type = cattle_district
+				level = 6
+				buildings = {
+					butchery_1
+					horse_grazing_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					roadside_inns_1
+				}
+			}
+		}
+	}
+
+}
+####b_lichtenfels
+2995 = { #LICHTENFELS
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_garrison_2
+					castle_citadel_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					village_granaries_1
+					roadside_inns_1
+				}
+			}
+		}
+	}
+
+}
+###c_hohenlohe
+####b_mergentheim
+2889 = { #MERGENTHEIM
+	culture = franconian
+	rite = carolingian_christianity
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = grain_district
+			}
+			district = {
+				type = military_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1054.7.16 = {
+		rite = roman_rite
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = grain_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					village_butcher_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_great_hall_2
+				}
+			}
+			district = {
+				type = grain_district
+				level = 6
+				buildings = {
+					seasonal_labor_shared_1
+					beer_brewery_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					village_butcher_1
+				}
+			}
+		}
+	}
+
+}
+####b_weinsberg
+2872 = { #WEINSBERG
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_town_watch_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					local_bailiffs_1
+					village_granaries_1
+				}
+			}
+		}
+	}
+
+}
+####b_hall
+2887 = { #HALL
+	holding = none
+}
+###c_nurnberg
+####b_nurnberg
+2877 = { #NURNBERG
+	culture = franconian
+	rite = carolingian_christianity
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = cattle_district
+			}
+			district = {
+				type = military_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1066.1.1 = {
+		province_size = 2
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = cattle_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					village_butcher_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+
+	}
+	1178.1.1 = {
+		province_size = 3
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_training_grounds_2
+					castle_citadel_2
+				}
+			}
+			district = {
+				type = cattle_district
+				level = 6
+				buildings = {
+					sheep_pastures_2
+				}
+			}
+			district = {
+				type = walls_district
+				level = 3
+				buildings = {
+					ramparts_2
+					moats_2
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 3
+				buildings = {
+					civic_projects_2
+				}
+			}
+		}
+
+	}
+
+}
+####b_riedfeld
+2892 = { #RIEDFELD
+	holding = none
+}
+####b_abenberg
+2876 = { #ABENBERG
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					market_fairs_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_local_shrine_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					market_fairs_1
+					local_bailiffs_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+}
+###c_bamberg
+####b_bamberg
+2874 = { #BAMBERG
+	culture = franconian
+	rite = carolingian_christianity
+	holding = castle_holding
+
+	867.1.1 = {
+		province_size = 2
+		districts = {
+			district = {
+				type = wine_district
+			}
+			district = {
+				type = villages_district
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1066.1.1 = {
+		province_size = 3
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = wine_district
+				level = 2
+			}
+			district = {
+				type = walls_district
+				level = 2
+				buildings = {
+					ramparts_1
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 2
+				buildings = {
+					burgage_plots_2
+				}
+			}
+		}
+
+	}
+	1178.1.1 = {
+		province_size = 3
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_court_2
+					castle_citadel_2
+				}
+			}
+			district = {
+				type = wine_district
+				level = 6
+				buildings = {
+					seasonal_labor_shared_2
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 3
+				buildings = {
+					suburb_2
+				}
+			}
+		}
+
+	}
+
+}
+####b_greiffenst
+2992 = { #GREIFFENST
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_magistrate_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_casel
+2873 = { #CASEL
+	holding = none
+}
+####b_iphofen
+2890 = { #IPHOFEN
+	holding = church_holding
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					village_butcher_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_hospices_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					village_butcher_1
+				}
+			}
+		}
+	}
+
+}
+###c_nordlingen
+####b_nordlingen
+2886 = { #NORDLINGEN
+	culture = franconian
+	rite = carolingian_christianity
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = wool_district
+				buildings = {
+					textiles_wool_building_1
+				}
+			}
+			district = {
+				type = villages_district
+				buildings = {
+					meadowlands_pastures_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1054.7.16 = {
+		rite = roman_rite
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = wool_district
+				level = 2
+				buildings = {
+					textiles_wool_building_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					roadside_inns_1
+					meadowlands_pastures_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_great_hall_2
+					castle_garrison_2
+				}
+			}
+			district = {
+				type = wool_district
+				level = 6
+				buildings = {
+					seasonal_labor_shared_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					roadside_inns_1
+					meadowlands_pastures_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+}
+####b_dillingen
+2885 = { #DILLINGEN
+	holding = none
+}
+####b_crailsheim
+2888 = { #CRAILSHEIM
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_magistrate_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					village_butcher_1
+					meadowlands_pastures_1
+				}
+			}
+		}
+	}
+
+}
+###c_wiltberg
+####b_wiltberg
+2927 = { #WILTBERG
+	culture = franconian
+	rite = carolingian_christianity
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = wine_district
+			}
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1054.7.16 = {
+		rite = roman_rite
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = wine_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_great_hall_2
+					castle_citadel_2
+				}
+			}
+			district = {
+				type = wine_district
+				level = 6
+				buildings = {
+					seasonal_labor_shared_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_schweinfurt
+2926 = { #SCHWEINFURT
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					communal_plantations_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_town_watch_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					communal_plantations_1
+				}
+			}
+		}
+	}
+
+}
+####b_henneberg
+2925 = { #HENNEBERG
+	holding = none
+}
+##d_hesse
+###c_kassel
+####b_kassel
+2860 = { #KASSEL
+	culture = franconian
+	rite = carolingian_christianity
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+			}
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1054.7.16 = {
+		rite = roman_rite
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = forestry_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_citadel_2
+				}
+			}
+			district = {
+				type = forestry_district
+				level = 6
+				buildings = {
+					charcoal_production_2
+					firewood_collection_2
+				}
+			}
+			district = {
+				type = military_district
+				level = 3
+				buildings = {
+					militia_camps_1
+					armorer_1
+				}
+			}
+		}
+	}
+
+}
+####b_ziegenhain
+2858 = { #ZIEGENHAIN
+	holding = none
+}
+####b_hofgeismar
+2915 = { #HOFGEISMAR
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_magistrate_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_munden
+2922 = { #MUNDEN
+	holding = church_holding
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_religious_fairs_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+###c_fulda
+####b_fulda
+2924 = { #FULDA
+	culture = franconian
+	rite = carolingian_christianity
+	holding = castle_holding
+
+	867.1.1 = {
+		province_size = 2
+		districts = {
+			district = {
+				type = cattle_district
+			}
+			district = {
+				type = military_district
+				buildings = {
+				}
+			}
+		}
+
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1066.1.1 = {
+		province_size = 1
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = cattle_district
+				level = 2
+				buildings = {}
+			}
+			district = {
+				type = military_district
+				level = 2
+				buildings = {
+					mustering_grounds_1
+				}
+			}
+		}
+
+	}
+	1178.1.1 = {
+		province_size = 1
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_garrison_2
+					castle_citadel_2
+				}
+			}
+			district = {
+				type = cattle_district
+				level = 6
+				buildings = {
+					cattle_tannery_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+
+	}
+
+}
+####b_hersfeld
+2923 = { #HERSFELD
+	holding = church_holding
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					village_butcher_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_hostels_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					village_butcher_1
+				}
+			}
+		}
+	}
+
+}
+####b_lauterbach
+2867 = { #LAUTERBACH
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_town_watch_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					meadowlands_pastures_1
+					local_bailiffs_1
+				}
+			}
+		}
+	}
+
+}
+###c_nassau
+####b_siegen
+2852 = { #SIEGEN
+	culture = franconian
+	rite = carolingian_christianity
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = mine_district
+			}
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1054.7.16 = {
+		rite = roman_rite
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = mine_district
+				level = 2
+			}
+			district = {
+				type = military_district
+				level = 2
+				buildings = {
+					armorer_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_training_grounds_2
+					castle_court_2
+				}
+			}
+			district = {
+				type = mine_district
+				level = 6
+				buildings = {
+					tool_smith_2
+					weapon_armor_smith_2
+				}
+			}
+			district = {
+				type = military_district
+				level = 3
+				buildings = {
+					mustering_grounds_1
+					archery_ranges_1
+				}
+			}
+		}
+	}
+
+}
+####b_solms
+2853 = { #SOLMS
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_town_market_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					village_granaries_1
+					village_butcher_1
+				}
+			}
+		}
+	}
+
+}
+####b_diez
+2851 = { #DIEZ
+	holding = none
+}
+###c_marburg
+####b_marburg
+2859 = { #MARBURG
+	culture = franconian
+	rite = carolingian_christianity
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1054.7.16 = {
+		rite = roman_rite
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = forestry_district
+				level = 4
+				buildings = {
+					charcoal_production_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_garrison_2
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = forestry_district
+				level = 6
+				buildings = {
+					charcoal_production_2
+					firewood_collection_2
+				}
+			}
+			district = {
+				type = military_district
+				level = 3
+				buildings = {
+					mustering_grounds_1
+					archery_ranges_1
+				}
+			}
+		}
+	}
+
+}
+####b_nidda
+2861 = { #NIDDA
+	holding = none
+}
+####b_budingen
+2865 = { #BUDINGEN
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_magistrate_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_wetzlar
+2857 = { #WETZLAR
+	holding = church_holding
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_hostels_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+##d_currezia
+###c_grisons
+####b_chur
+2055 = { #CHUR
+	culture = swabian
+	rite = carolingian_christianity
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = cattle_district
+			}
+			district = {
+				type = military_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1054.7.16 = {
+		rite = roman_rite
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = cattle_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_training_grounds_2
+					castle_great_hall_2
+				}
+			}
+			district = {
+				type = cattle_district
+				level = 6
+				buildings = {
+					butchery_1
+					cattle_tannery_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_farduzes
+2052 = { #FARDUZES
+	holding = none
+}
+####b_vares
+2789 = { #VARES
+	holding = none
+}
+####b_werdenburg
+2788 = { #WERDENBURG
+	holding = none
+}
+###c_konstanz
+####b_konstanz
+2054 = { #KONSTANZ
+	culture = swabian
+	rite = carolingian_christianity
+	holding = church_holding
+
+	867.1.1 = {
+		province_size = 2
+		districts = {
+			district = {
+				type = wine_district
+			}
+			district = {
+				type = villages_district
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1066.1.1 = {
+		province_size = 2
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = wine_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+
+	}
+	1178.1.1 = {
+		province_size = 2
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_hostels_2
+				}
+			}
+			district = {
+				type = wine_district
+				level = 6
+				buildings = {
+					seasonal_labor_shared_1
+					beam_press_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+
+	}
+
+}
+####b_sankt_gallen
+2053 = { #SANKT_GALLEN
+	holding = church_holding
+	special_district_slot = pam_abbey_of_st_gall_01_district
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = pam_abbey_of_st_gall_01_district
+				level = 1
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+			district = {
+				type = pam_abbey_of_st_gall_01_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_hospices_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+			district = {
+				type = pam_abbey_of_st_gall_01_district
+				level = 1
+			}
+		}
+	}
+
+}
+###c_zurich
+####b_zurich
+2051 = { #ZURICH
+	culture = swabian
+	rite = carolingian_christianity
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = fruit_district
+			}
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1054.7.16 = {
+		rite = roman_rite
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = fruit_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_court_2
+				}
+			}
+			district = {
+				type = fruit_district
+				level = 6
+				buildings = {
+					cider_brewery_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_schwyz
+2461 = { #SCHWYZ
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_town_watch_2
+					city_council_hall_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_engelberg
+3107 = { #ENGELBERG
+	holding = none
+	#1122
+}
+####b_basel
+2050 = { #BASEL
+	holding = church_holding
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					farming_fields_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		province_size = 1
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_hospices_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					farming_fields_1
+				}
+			}
+		}
+
+	}
+}
+##d_alsace
+###c_strassburg
+####b_strassburg
+2721 = { #STRASSBURG
+	culture = swabian
+	rite = carolingian_christianity
+	holding = castle_holding
+
+	867.1.1 = {
+		province_size = 3
+		districts = {
+			district = {
+				type = forestry_district
+				level = 2
+			}
+			district = {
+				type = walls_district
+				level = 1
+				buildings = {
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1066.1.1 = {
+		province_size = 3
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = forestry_district
+				level = 4
+			}
+			district = {
+				type = walls_district
+				level = 2
+				buildings = {
+					ramparts_1
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 2
+				buildings = {
+					suburb_2
+				}
+			}
+		}
+
+	}
+	1178.1.1 = {
+		province_size = 4
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_court_2
+					castle_garrison_2
+				}
+			}
+			district = {
+				type = forestry_district
+				level = 6
+				buildings = {
+					charcoal_production_2
+					firewood_collection_2
+				}
+			}
+			district = {
+				type = walls_district
+				level = 3
+				buildings = {
+					city_watch_2
+					gatehouses_2
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 3
+				buildings = {
+					noble_townhouses_2
+				}
+			}
+		}
+
+	}
+
+}
+####b_haguenau
+2722 = { #HAGUENAU
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_magistrate_2
+					city_council_hall_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					village_butcher_1
+					blacksmiths_forge_1
+				}
+			}
+		}
+	}
+
+}
+####b_lichtberg
+2723 = { #LICHTBERG
+	holding = none
+}
+###c_breisgau
+####b_freiburg
+2751 = { #FREIBURG
+	culture = swabian
+	rite = carolingian_christianity
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = furs_district
+			}
+			district = {
+				type = villages_district
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1054.7.16 = {
+		rite = roman_rite
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = mine_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = mine_district
+				level = 6
+				buildings = {
+					mint_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+}
+####b_sankt_blasien
+2750 = { #SANKT_BLASIEN
+	holding = church_holding
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					communal_plantations_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_religious_fairs_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					communal_plantations_1
+				}
+			}
+		}
+	}
+
+}
+####b_offenburg
+2752 = { #OFFENBURG
+	holding = none
+	#1148
+}
+####b_geroldseck
+2753 = { #GEROLDSECK
+	holding = none
+}
+###c_colmar
+####b_colmar
+2717 = { #COLMAR
+	culture = swabian
+	rite = carolingian_christianity
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = mine_district
+			}
+			district = {
+				type = military_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1054.7.16 = {
+		rite = roman_rite
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = mine_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_garrison_2
+					castle_great_hall_2
+				}
+			}
+			district = {
+				type = mine_district
+				level = 6
+				buildings = {
+					mint_1
+									jewellers_workshop_2
+}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+}
+####b_selestat
+2719 = { #SELESTAT
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					pit_mining_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_magistrate_2
+					city_council_hall_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					pit_mining_1
+				}
+			}
+		}
+	}
+
+}
+###c_sundgau
+####b_montbelliard
+2057 = { #MONTBELLIARD
+	culture = swabian
+	rite = carolingian_christianity
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = grain_district
+			}
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1054.7.16 = {
+		rite = roman_rite
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = grain_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_garrison_2
+				}
+			}
+			district = {
+				type = grain_district
+				level = 6
+				buildings = {
+					beer_brewery_2
+					trappers_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_mulhouse
+2058 = { #MULHOUSE
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					roadside_inns_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_town_market_2
+					city_council_hall_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					communal_plantations_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+}
+####b_ferrette
+2720 = { #FERRETTE
+	holding = none
+
+	1105.1.1 = {
+		holding = castle_holding
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_training_grounds_2
+					castle_larder_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_porrentruy
+2056 = { #PORRENTRUY
+	holding = church_holding
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_religious_fairs_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+##d_swabia
+###c_ulm
+####b_ulm
+2768 = { #ULM
+	culture = swabian
+	rite = carolingian_christianity
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = flax_district
+				buildings = {
+					textiles_flax_building_1
+				}
+			}
+			district = {
+				type = military_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1054.7.16 = {
+		rite = roman_rite
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = flax_district
+				level = 2
+				buildings = {
+					textiles_flax_building_2
+				}
+			}
+			district = {
+				type = military_district
+				level = 2
+				buildings = {
+					mustering_grounds_1
+				}
+			}
+			district = {
+				type = walls_district
+				level = 2
+				buildings = {
+					gatehouses_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_court_2
+					castle_garrison_2
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = flax_district
+				level = 6
+				buildings = {
+					textiles_flax_building_2
+					linseed_oil_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_hellenenstein
+2769 = { #HELLENENSTEIN
+	holding = church_holding
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					roadside_inns_1
+				}
+			}
+		}
+	}
+
+	1150.1.1 = {
+		holding = castle_holding
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_great_hall_2
+					castle_citadel_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					roadside_inns_1
+				}
+			}
+		}
+	}
+
+}
+####b_helfenstein
+2770 = { #HELFENSTEIN
+	holding = none
+
+	1066.1.1 = {
+		holding = castle_holding
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = market_district
+				level = 2
+			}
+		}
+
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_garrison_2
+					castle_citadel_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_schelklingen
+2766 = { #SCHELKLINGEN
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_town_market_2
+					city_council_hall_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+}
+###c_grunningen
+####b_grunningen
+2773 = { #GRUNNINGEN
+	culture = swabian
+	rite = carolingian_christianity
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = horses_district
+			}
+			district = {
+				type = villages_district
+				buildings = {
+					farming_fields_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1054.7.16 = {
+		rite = roman_rite
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = horses_district
+				level = 2
+			}
+			district = {
+				type = military_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_great_hall_2
+					castle_citadel_2
+				}
+			}
+			district = {
+				type = horses_district
+				level = 6
+				buildings = {
+					warhorse_training_2
+					horse_studfarm_2
+				}
+			}
+			district = {
+				type = military_district
+				level = 3
+				buildings = {
+					archery_ranges_1
+					militia_camps_1
+				}
+			}
+		}
+	}
+
+}
+####b_sigmaringen
+2767 = { #SIGMARINGEN
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		#1077
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					village_butcher_1
+				}
+			}
+		}
+
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_town_watch_2
+					city_magistrate_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					village_granaries_1
+					village_butcher_1
+				}
+			}
+		}
+	}
+
+}
+####b_berge
+2774 = { #BERGE
+	holding = none
+}
+####b_heiligenberg
+2761 = { #HEILIGENBERG
+	holding = none
+	#1083
+}
+###c_wurttemberg
+####b_wurttemberg
+2748 = { #WURTTEMBERG
+	culture = swabian
+	rite = carolingian_christianity
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = grain_district
+			}
+			district = {
+				type = military_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1054.7.16 = {
+		rite = roman_rite
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = grain_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					roadside_inns_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_garrison_2
+					castle_citadel_2
+				}
+			}
+			district = {
+				type = grain_district
+				level = 6
+				buildings = {
+					beer_brewery_2
+					cooper_workshop_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					roadside_inns_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+}
+####b_tubingen
+2749 = { #TUBINGEN
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_town_watch_2
+					city_local_shrine_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					market_fairs_1
+					village_granaries_1
+				}
+			}
+		}
+	}
+
+}
+####b_teck
+2771 = { #TECK
+	holding = none
+}
+###c_baden
+####b_baden
+2746 = { #BADEN
+	culture = swabian
+	rite = carolingian_christianity
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = horses_district
+			}
+			district = {
+				type = household_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1054.7.16 = {
+		rite = roman_rite
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = horses_district
+				level = 2
+			}
+			district = {
+				type = military_district
+				level = 2
+				buildings = {
+					archery_ranges_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_training_grounds_2
+					castle_larder_2
+				}
+			}
+			district = {
+				type = horses_district
+				level = 6
+				buildings = {
+					minor_grain_farms_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_sulz
+2755 = { #SULZ
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1050.1.1 = {
+		holding = church_holding
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					village_butcher_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_hostels_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					village_butcher_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+}
+####b_calw
+2747 = { #CALW
+	#Replacing city holding with church - Hirsau Abbey
+	holding = church_holding
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_hostels_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+###c_zollern
+####b_zollern
+2763 = { #ZOLLERN
+	culture = swabian
+	rite = carolingian_christianity
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = flax_district
+			}
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1054.7.16 = {
+		rite = roman_rite
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = flax_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_training_grounds_2
+					castle_great_hall_2
+				}
+			}
+			district = {
+				type = flax_district
+				level = 6
+				buildings = {
+					seasonal_labor_shared_1
+					textiles_flax_building_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_vehringen
+2764 = { #VEHRINGEN
+	holding = none
+}
+####b_reutlingen
+2765 = { #REUTLINGEN
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_magistrate_2
+					city_council_hall_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+###c_hohenberg
+####b_hohenberg
+2759 = { #HOHENBERG
+	culture = swabian
+	rite = carolingian_christianity
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = cattle_district
+			}
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1054.7.16 = {
+		rite = roman_rite
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = cattle_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_training_grounds_2
+					castle_citadel_2
+				}
+			}
+			district = {
+				type = cattle_district
+				level = 6
+				buildings = {
+					butchery_1
+					cattle_tannery_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_rottweil
+2756 = { #ROTTWEIL
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				buildings = {
+					meadowlands_pastures_1
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					meadowlands_pastures_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_town_watch_2
+					city_local_shrine_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					roadside_inns_1
+					village_weaver_1
+					meadowlands_pastures_1
+				}
+			}
+		}
+	}
+
+}
+###c_furstenberg
+####b_furstenberg
+2757 = { #FURSTENBERG
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_garrison_2
+					castle_citadel_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_lupfen
+2758 = { #LUPFEN
+	holding = none
+}
+####b_clettgau
+2760 = { #CLETTGAU
+	holding = none
+}
+####b_nellenburg
+2762 = { #NELLENBURG
+	culture = swabian
+	rite = carolingian_christianity
+	holding = castle_holding
+	867.1.1 = {
+		districts = {
+			district = {
+				type = fish_district
+			}
+			district = {
+				type = villages_district
+				buildings = {
+					communal_woodland_1
+				}
+			}
+		}
+	}
+
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = fish_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					communal_woodland_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_garrison_2
+					castle_larder_2
+				}
+			}
+			district = {
+				type = fish_district
+				level = 6
+				buildings = {
+					fish_saltery_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					communal_woodland_1
+				}
+			}
+		}
+	}
+
+}

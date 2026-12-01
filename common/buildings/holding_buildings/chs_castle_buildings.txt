@@ -30,6 +30,7 @@
 @holding_illustration_constantinople = "gfx/interface/illustrations/holding_types/ep3_castle_constantinople.dds"
 @holding_illustration_gdp_venice = "gfx/interface/illustrations/holding_types/gdp_venice_holding.dds"
 @holding_illustration_trosky = "gfx/interface/illustrations/holding_types/kcd_castle_trosky.dds"
+@holding_illustration_roma = "gfx/interface/illustrations/holding_types/castle_roma.dds"
 
 castle_01 = {
 	construction_time = slow_construction_time
@@ -585,17 +586,6 @@ castle_01 = {
 			graphical_cultures = { byzantine_building_gfx steppe_building_gfx }
 			provinces = { 496 } 
 		}
-		## Trosky ##
-		asset = {
-			type = pdxmesh
-			names = {
-				"building_western_castle_01_mesh"
-				"building_western_castle_01_b_mesh"
-			}
-			illustration = @holding_illustration_trosky
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Castle/western_castle" soundparameter = { "Tier" = 0 } }
-			provinces = { 4134 }
-		}
 		# Székesfehérvár
 		asset = {
 			type = pdxmesh
@@ -608,15 +598,24 @@ castle_01 = {
 			graphical_cultures = { eastern_building_gfx }
 			provinces = { 3805 }
 		}
-		# Crimea
+		# Trosky
 		asset = {
 			type = pdxmesh
-			name = "ep3_byzantine_castle_01_a_mesh"
-			requires_dlc_flag = roads_to_power
-			illustration = @holding_illustration_byzantine
+			names = {
+				"building_western_castle_01_mesh"
+				"building_western_castle_01_b_mesh"
+			}
+			illustration = @holding_illustration_trosky
+			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Castle/western_castle" soundparameter = { "Tier" = 0 } }
+			provinces = { 4134 }
+		}
+		# Roma
+		asset = {
+			type = pdxmesh
+			name = "building_mediterranean_castle_01_western_mesh"
+			illustration = @holding_illustration_roma
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Castle/mediterranean_castle" soundparameter = { "Tier" = 0 } }
-			graphical_cultures = { crimean_gothic_building_gfx }
-			provinces = { 562 560 }
+			provinces = { 2575 }
 		}
 	}	
 
@@ -2335,15 +2334,13 @@ castle_02 = {
 			graphical_cultures = { eastern_building_gfx }
 			provinces = { 3805 }
 		}
-		# Crimea
+		# Trosky
 		asset = {
 			type = pdxmesh
-			name = "ep3_byzantine_castle_02_a_mesh"
-			requires_dlc_flag = roads_to_power
-			illustration = @holding_illustration_byzantine
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Castle/mediterranean_castle" soundparameter = { "Tier" = 1 } }
-			graphical_cultures = { crimean_gothic_building_gfx }
-			provinces = { 562 560 }
+			name = "building_western_castle_02_mesh"
+			illustration = @holding_illustration_trosky
+			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Castle/western_castle" soundparameter = { "Tier" = 1 } }
+			provinces = { 4134 }
 		}
 	}
 
@@ -4027,23 +4024,13 @@ castle_03 = {
 			graphical_cultures = { eastern_building_gfx }
 			provinces = { 3805 }
 		}
-		## Trosky ##
+		# Trosky
 		asset = {
 			type = pdxmesh
 			name = "building_western_castle_03_mesh"
 			illustration = @holding_illustration_trosky
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Castle/western_castle" soundparameter = { "Tier" = 2 } }
 			provinces = { 4134 }
-		}
-		# Crimea
-		asset = {
-			type = pdxmesh
-			name = "ep3_byzantine_castle_03_a_mesh"
-			requires_dlc_flag = roads_to_power
-			illustration = @holding_illustration_byzantine
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Castle/mediterranean_castle" soundparameter = { "Tier" = 2 } }
-			graphical_cultures = { crimean_gothic_building_gfx }
-			provinces = { 562 560 }
 		}
 	}
 
@@ -5725,15 +5712,13 @@ castle_04 = {
 			graphical_cultures = { eastern_building_gfx }
 			provinces = { 3805 }
 		}
-		# Crimea
+		# Trosky
 		asset = {
 			type = pdxmesh
-			name = "ep3_byzantine_castle_04_a_mesh"
-			requires_dlc_flag = roads_to_power
-			illustration = @holding_illustration_byzantine
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Castle/mediterranean_castle" soundparameter = { "Tier" = 3 } }
-			graphical_cultures = { crimean_gothic_building_gfx }
-			provinces = { 562 560 }
+			name = "building_western_castle_04_mesh"
+			illustration = @holding_illustration_trosky
+			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Castle/western_castle" soundparameter = { "Tier" = 3 } }
+			provinces = { 4134 }
 		}
 	}
 	

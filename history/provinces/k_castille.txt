@@ -1,0 +1,1377 @@
+# Visigothic culture break-up moved backwards in time to around ~800; probably still being a bit overly-generous at that, but it's a decent date for it.
+
+#k_castille
+##d_castilla
+###c_burgos
+####b_burgos
+1906 = { #BURGOS
+	# Misc
+	culture = visigothic
+	rite = mozarabic_church
+	
+	holding = castle_holding
+	
+	# History
+
+	800.1.1 = {
+		culture = asturleonese 
+	}
+
+	867.1.1 = {
+		province_size = 2
+		districts = {
+			district = {
+				type = wool_district
+				level = 2
+				buildings = {
+					textiles_wool_building_2
+				}
+			}
+			district = {
+				type = military_district
+				buildings = {
+				}
+			}
+		}
+	}
+	1037.1.1 = {
+		culture = castilian 
+	}
+	1054.7.16 = {
+		rite = mozarabic_church
+	}
+	1066.1.1 = {
+		province_size = 3
+		districts = {
+			district = {
+				type = household_district
+				level = 1
+				buildings = {
+				}
+			}
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = wool_district
+				level = 3
+				buildings = {
+					wool_cheesemaker_2
+				}
+			}
+			district = {
+				type = walls_district
+				level = 2
+				buildings = {
+					ramparts_1
+				}
+			}
+		}
+
+	}
+	1178.1.1 = {
+		rite = roman_rite
+		province_size = 4
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_great_hall_2
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = wool_district
+				level = 6
+				buildings = {
+					textiles_wool_building_2
+				}
+			}
+			district = {
+				type = walls_district
+				level = 3
+				buildings = {
+					city_watch_2
+					gatehouses_2
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 3
+				buildings = {
+					foreigners_quarter_2
+				}
+			}
+		}
+
+	}
+
+}
+####b_atapuerca
+1907 = { #ATAPUERCA
+	holding = none
+}
+####b_lerma
+1908 = { #LERMA
+	holding = church_holding
+	
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_hostels_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_hostels_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_palencia
+1905 = { #PALENCIA
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					blacksmiths_forge_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_town_market_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+###c_valladolid
+####b_valladolid
+1897 = { #VALLADOLID
+	# Misc
+	culture = visigothic
+	rite = roman_rite
+	rite = mozarabic_church
+	
+	holding = castle_holding
+	
+	# History
+
+	800.1.1 = { 
+		culture = asturleonese 
+	}
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = millet_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	950.1.1 = { 
+		rite = roman_rite 
+	}
+
+	1037.1.1 = { 
+		culture = castilian 
+	}
+	1066.1.1 = {
+		rite = mozarabic_church
+		province_size = 1
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = millet_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					roadside_inns_1
+				}
+			}
+		}
+
+	}
+	1178.1.1 = {
+		rite = roman_rite
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_training_grounds_2
+					castle_great_hall_2
+				}
+			}
+			district = {
+				type = millet_district
+				level = 6
+				buildings = {
+					seasonal_labor_shared_1
+					sheep_pastures_1
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					roadside_inns_1
+				}
+			}
+		}
+	}
+
+}
+####b_simancas
+1896 = { #SIMANCAS
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+	
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_local_shrine_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					communal_woodland_1
+					roadside_inns_1
+				}
+			}
+		}
+	}
+
+}
+####b_arandadeduero
+1898 = { #ARANDADEDUERO
+	holding = church_holding
+
+	
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				buildings = {
+					communal_plantations_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					communal_plantations_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_hospices_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					communal_plantations_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+}
+###c_soria
+####b_soria
+1901 = { #SORIA
+	#Misc
+	culture = visigothic
+	rite = roman_rite
+	rite = mozarabic_church
+	
+	holding = castle_holding
+	
+	# History
+	
+	800.1.1 = {
+		culture = andalusian
+	}
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = wool_district
+				level = 2
+				buildings = {
+					textiles_wool_building_2
+				}
+			}
+			district = {
+				type = villages_district
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	950.1.1 = {
+		rite = roman_rite
+	}
+
+	1037.1.1 = { 
+		culture = castilian 
+	}
+
+	1066.1.1 = {
+		rite = mozarabic_church
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = wool_district
+				level = 2
+				buildings = {
+					textiles_wool_building_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					roadside_inns_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		rite = roman_rite
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_great_hall_2
+					castle_citadel_2
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = wool_district
+				level = 6
+				buildings = {
+					textiles_wool_building_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					roadside_inns_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+}
+####b_sanesteban
+1899 = { #SANESTEBAN
+	holding = none
+}
+####b_osma
+1900 = { #OSMA
+	holding = city_holding
+	
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					market_fairs_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_town_watch_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					roadside_inns_1
+				}
+			}
+		}
+	}
+
+}
+####b_sanleonardodeyague
+1909 = { #SANLEONARDODEYAGUE
+	holding = church_holding
+	
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				buildings = {
+					communal_woodland_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					village_butcher_1
+					communal_woodland_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_hostels_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					village_butcher_1
+					communal_woodland_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}	
+	}
+
+}
+###c_cuellar
+####b_segovia
+1924 = { #SEGOVIA
+	# Misc
+	culture = visigothic
+	rite = roman_rite
+	rite = mozarabic_church
+	
+	holding = castle_holding
+	
+	# History
+
+	800.1.1 = { 
+		culture = andalusian 
+	}
+	867.1.1 = { 
+		special_district_slot = alcazar_of_segovia_01_district
+		districts = {
+			district = {
+				type = millet_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				buildings = {
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+
+	}
+	955.1.1 = { 
+		culture = asturleonese 
+	}
+	1037.1.1 = { 
+		culture = castilian 
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = millet_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					roadside_inns_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	# Council of Burgos, 1080: Alfonso VI abolishes the Hispanic rite in Leon-Castile
+	1080.1.1 = {
+		rite = roman_rite
+		rite = roman_rite
+	}
+	1120.1.1 = {
+		special_district_slot = alcazar_of_segovia_01_district
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_garrison_2
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = millet_district
+				level = 6
+				buildings = {
+					double_cropping_2
+					sorghum_stalk_builder_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					roadside_inns_1
+					village_butcher_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+}
+####b_cuellar
+1925 = { #CUELLAR
+	holding = church_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_hospices_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+}
+####b_uceda
+1926 = { #UCEDA
+	holding = city_holding
+	
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					village_butcher_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_magistrate_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					village_butcher_1
+					roadside_inns_1
+				}
+			}
+		}
+	}
+
+}
+###c_olmedo
+####b_olmedo
+1915 = { #OLMEDO
+	# Misc
+	culture = visigothic
+	rite = roman_rite
+	rite = mozarabic_church
+	
+	holding = castle_holding
+	
+	# History
+
+	800.1.1 = {
+		culture = andalusian
+	}
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = wool_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	955.1.1 = { 
+		culture = asturleonese 
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = wool_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	# Council of Burgos, 1080: Alfonso VI abolishes the Hispanic rite in Leon-Castile
+	1080.1.1 = {
+		rite = roman_rite
+		rite = roman_rite
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_court_2
+					castle_citadel_2
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = wool_district
+				level = 6
+				buildings = {
+					seasonal_labor_shared_1
+					textiles_wool_building_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_coracera
+1922 = { #CORACERA
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+	
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					village_butcher_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_local_shrine_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					village_butcher_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+}
+##d_cantabria
+###c_asturias_de_santillana
+####b_santiallana
+1801 = { #SANTIALLANA
+	# Misc
+	culture = visigothic
+	rite = roman_rite
+	rite = mozarabic_church
+
+	holding = castle_holding
+	
+	# History
+
+	800.1.1 = { 
+		culture = asturleonese 
+	}
+	867.1.1 = {
+		districts = {
+			district = {
+				type = fish_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = military_district
+				buildings = {
+				}
+			}
+		}
+	}
+	1037.1.1 = { 
+		culture = castilian 
+	}
+
+	1054.7.16 = {
+		rite = roman_rite
+		rite = mozarabic_church
+	}
+	# Council of Burgos, 1080: Alfonso VI abolishes the Hispanic rite in Leon-Castile
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = fish_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					roadside_inns_1
+				}
+			}
+		}
+	}
+
+	1080.1.1 = {
+		rite = roman_rite
+		rite = roman_rite
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_court_2
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = fish_district
+				level = 6
+				buildings = {
+					fish_saltery_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					roadside_inns_1
+				}
+			}
+		}
+	}
+
+}
+####b_santander
+1802 = { #SANTANDER
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					meadowlands_pastures_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_town_watch_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					local_bailiffs_1
+					village_granaries_1
+				}
+			}
+		}
+	}
+
+}
+####b_reinosa
+1815 = { #REINOSA
+	holding = church_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_hospices_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_ona
+1812 = { #ONA (Oña, renamed from MEDINA DE POMAR to reflect monastery)
+	holding = none
+	1066.1.1 = {
+		holding = church_holding
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_religious_fairs_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+###c_amaya
+####b_amaya
+1814 = { #AMAYA
+	# Misc
+	culture = visigothic
+	rite = mozarabic_church
+	
+	holding = castle_holding
+	
+	# History
+
+	800.1.1 = { 
+		culture = asturleonese 
+	}
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = wool_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1037.1.1 = { 
+		culture = castilian 
+	}
+
+	1054.7.16 = {
+		rite = mozarabic_church
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = wool_district
+				level = 2
+			}
+			district = {
+				type = military_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		rite = roman_rite
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_training_grounds_2
+					castle_citadel_2
+				}
+			}
+			district = {
+				type = wool_district
+				level = 6
+				buildings = {
+					textiles_wool_building_2
+					minor_forestry_1
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					roadside_inns_1
+				}
+			}
+		}
+	}
+
+}
+####b_mirandadeebro
+1813 = { #MIRANDADEEBRO
+	holding = city_holding
+	
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_town_watch_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_sedano
+1904 = { #SEDANO
+	holding = church_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_reliquary_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}

@@ -1,0 +1,1127 @@
+﻿#k_moldavia
+##d_bukovina
+###c_suceava
+####b_suceava
+545 = { #SUCEAVA
+	culture = tiverian
+	rite = slavic_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = wool_district
+			}
+		}
+	}
+
+	935.1.1 = {
+		holding = castle_holding
+	}
+	1000.1.1 = {
+		culture = russian
+		rite = slavic_rite
+	}
+	1054.7.16 = {
+		rite = slavic_rite
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = wool_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		culture = vlach
+		province_size = 2
+		districts = {
+			district = {
+				type = wool_district
+				level = 4
+				buildings = {
+					textiles_wool_building_2
+				}
+			}
+			district = {
+				type = military_district
+				level = 2
+				buildings = {
+					mustering_grounds_1
+				}
+			}
+		}
+
+	}
+}
+####b_baia
+5034 = { #BAIA
+	holding = none
+
+	1066.1.1 = {
+		holding = city_holding
+		districts = {
+		}
+
+	}
+	1150.1.1 = {
+		holding = church_holding
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+}
+####b_vatra_dornei
+5035 = { #VATRA_DORNEI
+	holding = none
+}
+####b_campulung_moldovenesc
+5036 = { #CAMPULUNG_MOLDOVENESC
+	holding = none
+}
+####b_siret
+5037 = { #SIRET
+	holding = none
+
+	1066.1.1 = {
+		holding = church_holding
+		districts = {
+		}
+
+	}
+	1150.1.1 = {
+		holding = city_holding
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					village_butcher_1
+				}
+			}
+		}
+	}
+
+}
+###c_neamnt
+####b_piatra_neamnt
+5031 = { #PIATRA_NEAMNT
+	culture = tiverian
+	rite = byzantine_rite
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = cattle_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	935.1.1 = {
+		holding = castle_holding
+	}
+	989.9.15 = {
+		culture = vlach
+	}
+	1000.1.1 = {
+		rite = byzantine_rite
+	}
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = cattle_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = cattle_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = military_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+	}
+
+}
+####b_targu_neamnt
+5032 = { #TARGU_NEAMNT
+	holding = none
+
+	1000.1.1 = {
+		holding = city_holding
+	}
+	1066.1.1 = {
+		districts = {
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+}
+####b_roman
+5033 = { #ROMAN
+	holding = none
+}
+###c_dorohoi
+####b_dorohoi
+5038 = { #DOROHOI
+	culture = tiverian
+	rite = slavic_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = honey_district
+			}
+		}
+	}
+
+	935.1.1 = {
+		holding = castle_holding
+	}
+	1000.1.1 = {
+		culture = russian
+		rite = slavic_rite
+	}
+	1054.7.16 = {
+		rite = slavic_rite
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = honey_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					village_butcher_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		culture = vlach
+		districts = {
+			district = {
+				type = honey_district
+				level = 4
+				buildings = {
+					minor_forestry_1
+				}
+			}
+			district = {
+				type = military_district
+				level = 2
+				buildings = {
+					armorer_1
+				}
+			}
+		}
+
+	}
+}
+####b_harlau
+5039 = { #HARLAU
+	holding = none
+}
+###c_hotin
+####b_hotin
+5040 = { #HOTIN
+	culture = tiverian
+	rite = slavic_pagan
+	holding = tribal_holding
+	special_district_slot = hotin_fort_01_district
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = wool_district
+			}
+		}
+	}
+
+	935.1.1 = {
+		holding = castle_holding
+	}
+	1000.1.1 = {
+		culture = russian
+		rite = slavic_rite
+		districts = {
+			district = {
+				type = hotin_fort_01_district
+				level = 1
+			}
+			district = {
+				type = wool_district
+			}
+		}
+	}
+	1054.7.16 = {
+		rite = slavic_rite
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = wool_district
+				level = 2
+			}
+			district = {
+				type = hotin_fort_01_district
+				level = 1
+			}
+
+			district = {
+				type = military_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+			}
+			district = {
+				type = wool_district
+				level = 4
+				buildings = {
+					textiles_wool_building_2
+				}
+			}
+			district = {
+				type = hotin_fort_01_district
+				level = 1
+			}
+
+			district = {
+				type = military_district
+				level = 3
+				buildings = {
+					mustering_grounds_1
+					archery_ranges_1
+				}
+			}
+		}
+	}
+
+}
+####b_tetina
+5041 = { #TETINA
+	holding = none
+}
+####b_cernauti
+5042 = { #CERNAUTI
+	holding = none
+}
+##d_moldova
+###c_iasi
+####b_iasi
+541 = { #IASI
+	culture = tiverian
+	rite = slavic_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = honey_district
+			}
+		}
+	}
+
+	935.1.1 = {
+		holding = castle_holding
+	}
+	1000.1.1 = {
+		culture = russian
+		rite = slavic_rite
+	}
+	1054.7.16 = {
+		rite = slavic_rite
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = honey_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		culture = vlach
+		districts = {
+			district = {
+				type = honey_district
+				level = 4
+				buildings = {
+					honey_apothecary_2
+				}
+			}
+			district = {
+				type = military_district
+				level = 2
+				buildings = {
+					archery_ranges_1
+				}
+			}
+		}
+
+	}
+}
+####b_ungheni
+5023 = { #UNGHENI
+	holding = none
+}
+####b_falesti
+5024 = { #FALESTI
+	holding = none
+}
+###c_orhei
+####b_orhei
+5019 = { #ORHEI
+	culture = tiverian
+	rite = slavic_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = honey_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		culture = pecheneg
+		rite = tengri_pagan
+		holding = nomad_holding
+	}
+	1178.1.1 = {
+		holding = castle_holding
+		culture = vlach
+		rite = slavic_rite
+		districts = {
+			district = {
+				type = honey_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = villages_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+
+	}
+}
+####b_tuzara
+5020 = { #TUZARA
+	holding = none
+}
+###c_soroca
+####b_soroca
+5021 = { #SOROCA
+	culture = tiverian
+	rite = slavic_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = grain_district
+			}
+		}
+	}
+
+	870.1.1 = {
+		culture = mogyer
+		rite = magyar_pagan
+		holding = nomad_holding
+	}
+	935.1.1 = {
+		holding = castle_holding
+		culture = russian
+		rite = slavic_pagan
+	}
+	1066.1.1 = {
+		culture = pecheneg
+		rite = tengri_pagan
+		holding = nomad_holding
+	}
+	1178.1.1 = {
+		holding = castle_holding
+		culture = vlach
+		rite = slavic_rite
+		districts = {
+			district = {
+				type = grain_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = villages_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+
+	}
+}
+####b_balti
+5022 = { #BALTI
+	holding = none
+}
+###c_barlad
+####b_barlad
+513 = { #BARLAD
+	culture = tiverian
+	rite = byzantine_rite
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+			}
+		}
+	}
+
+	935.1.1 = {
+		culture = russian
+		holding = castle_holding
+	}
+	1000.1.1 = {
+		rite = byzantine_rite
+	}
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 1
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		culture = vlach
+		districts = {
+			district = {
+				type = forestry_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = military_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+	}
+
+}
+####b_vaslui
+5025 = { #VASLUI
+	holding = none
+
+	1000.1.1 = {
+		holding = city_holding
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					roadside_inns_1
+				}
+			}
+		}
+	}
+
+}
+####b_husi
+5026 = { #HUSI
+	holding = none
+}
+###c_galati
+####b_galati
+511 = { #GALATI
+	culture = tiverian
+	rite = byzantine_rite
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = wine_district
+			}
+		}
+	}
+
+	935.1.1 = {
+		culture = vlach
+		holding = castle_holding
+	}
+	1000.1.1 = {
+		rite = byzantine_rite
+	}
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = wine_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 1
+				buildings = {
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = wine_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = villages_district
+				level = 1
+				buildings = {
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+}
+####b_tecuci
+5027 = { #TECUCI
+	holding = none
+
+	935.1.1 = {
+		holding = city_holding
+	}
+	1066.1.1 = {
+		districts = {
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+}
+####b_focsani
+5028 = { #FOCSANI
+	holding = none
+
+	1000.1.1 = {
+		holding = church_holding
+	}
+	1066.1.1 = {
+		districts = {
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+}
+###c_stoenesti
+####b_stoenesti
+5029 = { #STOENESTI
+	culture = tiverian
+	rite = byzantine_rite
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = stone_district
+			}
+		}
+	}
+
+	935.1.1 = {
+		culture = vlach
+		holding = castle_holding
+	}
+	1000.1.1 = {
+		rite = byzantine_rite
+	}
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = stone_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = stone_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = military_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+	}
+
+}
+####b_bacau
+5030 = { #BACAU
+	holding = none
+}
+##d_bugeac
+###c_tigheci
+####b_tigheci
+5015 = { #TIGHECI
+	culture = bolghar
+	rite = byzantine_rite
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = honey_district
+			}
+		}
+	}
+
+	935.1.1 = {
+		culture = vlach
+		holding = castle_holding
+	}
+	1000.1.1 = {
+		rite = byzantine_rite
+	}
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
+	1066.1.1 = {
+		culture = pecheneg
+		rite = tengri_pagan
+		holding = tribal_holding
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = honey_district
+			}
+		}
+
+	}
+	1178.1.1 = {
+		culture = vlach
+		rite = byzantine_rite
+		districts = {
+			district = {
+				type = honey_district
+			}
+		}
+	}
+
+}
+####b_cahul
+5016 = { #CAHUL
+	holding = none
+}
+###c_cetatea_alba
+####b_cetatea_alba
+512 = { #CETATEA_ALBA
+	culture = bolghar
+	rite = byzantine_rite
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = cattle_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		culture = pecheneg
+		rite = tengri_pagan
+		holding = nomad_holding # pecheneg rule
+	}
+	1178.1.1 = {
+		culture = vlach
+		rite = byzantine_rite
+		holding = castle_holding
+		districts = {
+			district = {
+				type = cattle_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = villages_district
+				level = 1
+				buildings = {
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+
+	}
+}
+####b_tighina
+5011 = { #TIGHINA
+	holding = none
+}
+###c_chilia
+####b_chilia
+5012 = { #CHILIA
+	culture = bolghar
+	rite = byzantine_rite
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = millet_district
+			}
+		}
+	}
+
+	935.1.1 = {
+		culture = pecheneg
+		holding = castle_holding
+	}
+	1000.1.1 = {
+		rite = byzantine_rite
+	}
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
+	1066.1.1 = {
+		culture = pecheneg
+		rite = tengri_pagan
+		holding = tribal_holding
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = millet_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+
+	}
+	1178.1.1 = {
+		culture = vlach
+		rite = byzantine_rite
+		districts = {
+			district = {
+				type = millet_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+}
+####b_oblucita
+5013 = { #OBLUCITA
+	holding = none
+
+	1070.1.1 = {
+		holding = city_holding
+	}
+	1178.1.1 = {
+		districts = {
+		}
+	}
+
+}
+####b_artsyz
+5014 = { #ARTSYZ
+	holding = none
+}
+###c_lapusna
+####b_lapusna
+5017 = { #LAPUSNA
+	culture = tiverian
+	rite = slavic_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = grain_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	935.1.1 = {
+		holding = castle_holding
+	}
+	1000.1.1 = {
+		culture = pecheneg
+		rite = tengri_pagan
+	}
+	1054.7.16 = {
+		rite = slavic_rite
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = grain_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					roadside_inns_1
+					farming_fields_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		culture = vlach
+		rite = slavic_rite
+		holding = castle_holding
+		districts = {
+			district = {
+				type = grain_district
+				level = 4
+				buildings = {
+					seasonal_labor_shared_1
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					roadside_inns_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+
+	}
+}
+####b_chisinau
+5018 = { #CHISINAU
+	holding = none
+}

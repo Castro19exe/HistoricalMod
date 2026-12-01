@@ -9,7 +9,6 @@
 			limit = {
 				OR = {
 					capital_province.culture = culture:assyrian
-					capital_province.culture = culture:copt
 					capital_province.culture = culture:afro_roman
 				}
 			}
@@ -36,7 +35,6 @@ chs_religious_conversion_ethnoreligious_trigger = {
 			scope:county.religion = religion:christianity_religion
 			OR = {
 				scope:councillor_liege.culture = culture:assyrian
-				scope:councillor_liege.culture = culture:copt
 				scope:councillor_liege.culture = culture:afro_roman
 			}
 		}

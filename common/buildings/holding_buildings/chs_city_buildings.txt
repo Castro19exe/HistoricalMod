@@ -20,10 +20,12 @@
 @holding_illustration_african = "gfx/interface/illustrations/holding_types/city_african.dds"
 @holding_illustration_eastern = "gfx/interface/illustrations/holding_types/city_eastern.dds"
 @holding_illustration_caucasian = "gfx/interface/illustrations/holding_types/city_caucasian.dds"
-
+#
 @holding_illustration_mena_mediterranean = "gfx/interface/illustrations/holding_types/city_mena_mediterranean.dds"
 @holding_illustration_mediterranean_indian = "gfx/interface/illustrations/holding_types/city_mediterranean_india.dds"
 @holding_illustration_steppe_mediterranean = "gfx/interface/illustrations/holding_types/city_steppe_mediterranean.dds"
+#
+@holding_illustration_roma = "gfx/interface/illustrations/holding_types/castle_roma.dds"
 
 city_01 = {
 	construction_time = slow_construction_time
@@ -567,15 +569,15 @@ city_01 = {
 			graphical_cultures = { crimean_gothic_building_gfx }
 			graphical_regions = { graphical_mediterranean graphical_mena graphical_india graphical_steppe }
 		}
-		### GOTHIC (exception in Theodosia) ###
+
+		### exception ###
+		# Roma
 		asset = {
 			type = pdxmesh
-			name = "ep3_byzantine_city_01_mesh"
-			requires_dlc_flag = roads_to_power
-			illustration = @holding_illustration_byzantine
+			name = "building_mediterranean_city_01_mesh"
+			illustration = @holding_illustration_roma
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/City/mediterranean_city" soundparameter = { "Tier" = 0 } }
-			graphical_cultures = { crimean_gothic_building_gfx }
-			provinces = { 561 }
+			provinces = { 2575 }
 		}
 	}
 	
@@ -2221,15 +2223,15 @@ city_02 = {
 			graphical_cultures = { crimean_gothic_building_gfx }
 			graphical_regions = { graphical_mediterranean graphical_mena graphical_india graphical_steppe }
 		}
-		### GOTHIC (exception in Theodosia) ###
+		
+		### exception ###
+		# Roma
 		asset = {
 			type = pdxmesh
-			name = "ep3_byzantine_city_01_mesh"
-			requires_dlc_flag = roads_to_power
-			illustration = @holding_illustration_byzantine
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/City/mediterranean_city" soundparameter = { "Tier" = 1 } }
-			graphical_cultures = { crimean_gothic_building_gfx }
-			provinces = { 561 }
+			name = "building_mediterranean_city_01_mesh"
+			illustration = @holding_illustration_roma
+			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/City/mediterranean_city" soundparameter = { "Tier" = 0 } }
+			provinces = { 2575 }
 		}
 	}
 	
@@ -3859,15 +3861,15 @@ city_03 = {
 			graphical_cultures = { crimean_gothic_building_gfx }
 			graphical_regions = { graphical_mediterranean graphical_mena graphical_india graphical_steppe }
 		}
-		### GOTHIC (exception in Theodosia) ###
+
+		### exception ###
+		# Roma
 		asset = {
 			type = pdxmesh
-			name = "ep3_byzantine_city_02_mesh"
-			requires_dlc_flag = roads_to_power
-			illustration = @holding_illustration_byzantine
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/City/mediterranean_city" soundparameter = { "Tier" = 2 } }
-			graphical_cultures = { crimean_gothic_building_gfx }
-			provinces = { 561 }
+			name = "building_mediterranean_city_01_mesh"
+			illustration = @holding_illustration_roma
+			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/City/mediterranean_city" soundparameter = { "Tier" = 0 } }
+			provinces = { 2575 }
 		}
 	}
 	
@@ -5447,15 +5449,15 @@ city_04 = {
 			graphical_cultures = { crimean_gothic_building_gfx }
 			graphical_regions = { graphical_mediterranean graphical_mena graphical_india graphical_steppe }
 		}
-		### GOTHIC (exception in Theodosia) ###
+
+		### exception ###
+		# Roma
 		asset = {
 			type = pdxmesh
-			name = "ep3_byzantine_city_02_mesh"
-			requires_dlc_flag = roads_to_power
-			illustration = @holding_illustration_byzantine
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/City/mediterranean_city" soundparameter = { "Tier" = 2 } }
-			graphical_cultures = { crimean_gothic_building_gfx }
-			provinces = { 561 }
+			name = "building_mediterranean_city_01_mesh"
+			illustration = @holding_illustration_roma
+			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/City/mediterranean_city" soundparameter = { "Tier" = 0 } }
+			provinces = { 2575 }
 		}
 	}
 

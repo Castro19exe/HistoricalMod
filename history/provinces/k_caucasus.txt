@@ -1,0 +1,826 @@
+#k_caucasus
+##d_khazaria
+###c_sarkel
+####b_sarkel
+607 = { #SARKEL
+	culture = khazar
+	rite = kabarism
+	holding = nomad_holding
+
+	867.1.1 = {
+		province_size = 1
+	}
+	1066.1.1 = {
+		culture = cuman
+		rite = tengri_pagan
+		province_size = 1
+	}
+	1178.1.1 = {
+		province_size = 1
+	}
+}
+####b_aksay
+5315 = { #AKSAY
+	holding = none
+}
+####b_semikarakary
+5332 = { #SEMIKARAKARY
+	#potential Khazar settlement
+	holding = none
+}
+###c_astrakhan
+####b_astrakhan
+5311 = { #ASTRAKHAN
+	culture = khazar
+	rite = kabarism
+	holding = nomad_holding
+
+	1066.1.1 = {
+		province_size = 1
+	}
+	1178.1.1 = {
+		rite = tengri_pagan
+		holding = herder_holding
+	}
+}
+####b_sara
+5312 = { #SARA
+	holding = none
+}
+####b_khazaran
+604 = { #KHAZARAN
+	holding = none
+	#holding = city_holding
+}
+###c_beksima
+####b_beksima
+
+	#Mostly placeholder places
+605 = { #BEKSIMA
+	culture = khazar
+	rite = kabarism
+	holding = nomad_holding
+
+	1066.1.1 = {
+		culture = cuman
+		rite = tengri_pagan
+	}
+}
+####b_sarepta
+5333 = { #SAREPTA
+	holding = none
+}
+####b_yenotayevka
+5334 = { #YENOTAYEVKA
+	holding = none
+}
+##d_azov
+###c_tmutarakan
+####b_tmutarakan
+598 = { #TMUTARAKAN
+	culture = radhanite
+	rite = rabbinism
+	holding = tribal_holding
+
+	867.1.1 = {
+		province_size = 3
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = fish_district
+			}
+		}
+
+	}
+	1016.1.1 = {
+		holding = castle_holding
+		culture = russian
+		rite = byzantine_rite
+	}
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
+	1066.1.1 = {
+		province_size = 3
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = fish_district
+				level = 2
+			}
+			district = {
+				type = military_district
+				level = 2
+				buildings = {
+					armorer_1
+				}
+			}
+		}
+
+	}
+	1178.1.1 = {
+		province_size = 2
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+			}
+			district = {
+				type = fish_district
+				level = 4
+				buildings = {
+					fish_saltery_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+
+	}
+}
+####b_papagia
+5289 = { #PAPAGIA (old name for the region, also Pagagia)
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	990.1.2 = {
+		holding = none
+	}
+}
+####b_kuban
+5335 = { #KUBAN (river name)
+	holding = none
+}
+####b_soleny
+5336 = { #SOLENY (river name)
+	holding = none
+}
+###c_khumar
+####b_yaseni
+599 = { #YASENI (river name)
+	culture = khazar
+	rite = kabarism
+	holding = nomad_holding
+
+	1066.1.1 = {
+		culture = cuman
+		rite = tengri_pagan
+	}
+}
+####b_chelbaska
+5337 = { #CHELBASKA (river name)
+	holding = none
+}
+####b_tikhon
+5338 = { #TIKHON (river name)
+	holding = none
+}
+###c_azov
+####b_azov
+597 = { #AZOV
+	culture = khazar
+	rite = kabarism
+	holding = nomad_holding
+	
+	1066.1.1 = {
+		culture = cuman
+		rite = tengri_pagan
+	}
+}
+####b_manych
+5288 = { #MANYCH (river name)
+	holding = none
+}
+####b_chamchev
+5339 = { #CHAMCHEV
+	holding = none
+}
+####b_yergolyk
+5340 = { #YERGOLYK
+	holding = none
+}
+##d_alania
+###c_maghas
+####b_maghas
+5299 = { #MAGHAS
+	culture = alan
+	rite = tengri_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = wool_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	965.1.2 = {
+		rite = byzantine_rite
+	}
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = wool_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = wool_district
+				level = 2
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+}
+####b_etzeri
+5300 = { #ETZERI
+	#old name of a city founnd on XVIIIth maps
+	holding = none
+	#1066.1.2 = {
+	#	holding = city_holding
+	#}
+}
+####b_betzini
+5301 = { #BETZINI
+	#old name of a city founnd on XVIIIth maps
+	holding = none
+}
+###c_cabardinia (old name of the region)
+####b_cabarda
+603 = { #CABARDA (capital of Circassia according to older maps)
+	culture = alan
+	rite = tengri_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = stone_district
+			}
+		}
+	}
+
+	965.1.2 = {
+		rite = byzantine_rite
+	}
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = stone_district
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = stone_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+}
+####b_tatartopa
+5302 = { #TATARTOPA
+	#old name of a city founnd on XVIIIth maps
+	holding = none
+}
+####b_petigoria
+606 = { #PETIGORIA
+	#city and region according to XVIIIth maps
+	holding = none
+	#1066.1.2 = {
+	#	holding = city_holding
+	#}
+}
+###c_besinada
+####b_besinada
+5303 = { #BESINADA
+	#city according to XVIIIth maps
+	culture = alan
+	rite = tengri_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = cattle_district
+			}
+		}
+	}
+
+	965.1.2 = {
+		rite = byzantine_rite
+	}
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = cattle_district
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = cattle_district
+			}
+		}
+	}
+
+}
+####b_majar
+5344 = { #MAJAR
+	holding = none
+}
+###c_zichia (old name of the region)
+####b_bata
+5296 = { #BATA (Novorossiysk)
+	culture = alan
+	rite = tengri_pagan
+	holding = herder_holding
+
+	965.1.2 = {
+		rite = byzantine_rite
+		holding = tribal_holding
+	}
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = forestry_district
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+			}
+		}
+	}
+
+}
+####b_zapaxi
+5297 = { #ZAPAXI
+	#old city/city name, around where current Maykop is
+	holding = none
+	#1066.1.2 = {
+	#	holding = city_holding
+	#}
+}
+####b_ulmi
+5298 = { #ULMI
+	#old city/city name, around where current Tuapse is
+	holding = none
+}
+##d_ciscaucasia
+###c_derbent
+####b_derbent
+674 = { #DERBENT
+	culture = durdzuk
+	rite = tengri_pagan
+	holding = castle_holding
+
+	750.1.2 = {
+		rite = kabarism
+	}
+	867.1.1 = {
+
+		province_size = 4
+		districts = {
+			district = {
+				type = fish_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = walls_district
+				level = 1
+				buildings = {
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 2
+				buildings = {
+					communal_wells_1
+				}
+			}
+		}
+
+	}
+	1066.1.1 = {
+		culture = durdzuk
+		rite = hanafi
+		rite = hanafi
+
+		province_size = 4
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = fish_district
+				level = 3
+				buildings = {
+					netmakers_2
+				}
+			}
+			district = {
+				type = walls_district
+				level = 2
+				buildings = {
+					city_watch_2
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 2
+				buildings = {
+					communal_wells_2
+				}
+			}
+		}
+
+	}
+	1178.1.1 = {
+		province_size = 2
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_great_hall_2
+					castle_garrison_2
+				}
+			}
+			district = {
+				type = fish_district
+				level = 6
+				buildings = {
+					netmakers_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					village_butcher_1
+				}
+			}
+			district = {
+				type = religious_community_district
+				level = 1
+			}
+		}
+
+	}
+
+}
+####b_kumukh
+675 = { #KUMUKH
+	holding = church_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				buildings = {
+					meadowlands_pastures_1
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_religious_fairs_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					meadowlands_pastures_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_religious_fairs_2
+					temple_hostels_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					meadowlands_pastures_1
+				}
+			}
+		}
+	}
+
+}
+####b_balanjar
+5304 = { #BALANJAR
+	holding = city_holding
+
+	867.1.1 = {
+		province_size = 4
+		districts = {
+			district = {
+				type = urban_housing_district
+				level = 2
+				buildings = {
+					communal_wells_1
+				}
+			}
+			district = {
+				type = market_district
+				level = 1
+				buildings = {
+				}
+			}
+			district = {
+				type = guild_district
+				level = 1
+			}
+		}
+
+	}
+	1066.1.1 = {
+		province_size = 2
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+				buildings = {
+					city_town_watch_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+
+	}
+	1178.1.1 = {
+		province_size = 1
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_town_watch_2
+					city_town_market_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+
+	}
+}
+####b_kuba
+5341 = { #KUBA
+	holding = none
+
+	1066.1.1 = {
+		holding = city_holding
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+				buildings = {
+					city_magistrate_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_magistrate_2
+					city_town_market_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+###c_samander
+####b_samander
+5305 = { #SAMANDER
+	culture = durdzuk
+	rite = roman_rite
+	holding = tribal_holding
+
+	750.1.2 = {
+		rite = kabarism
+	}
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = fish_district
+			}
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = fish_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		rite = tengri_pagan
+		districts = {
+			district = {
+				type = fish_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = military_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+
+	}
+}
+####b_durdzukia
+5306 = { #DURDZUKIA
+	#city and region
+	holding = none
+	#1066.1.1 = {
+	#	holding = church_holding
+	#}
+}
+####b_sambalut
+5342 = { #SAMBALUT
+	holding = none
+	#holding = city_holding
+}
+###c_samiran
+####b_samiran
+5343 = { #SAMIRAN (Khazar settlement)
+	culture = khazar
+	rite = kabarism
+	holding = nomad_holding
+
+	1178.1.1 = {
+		culture = cuman
+		rite = tengri_pagan
+	}
+}
+####b_kizlyar
+5307 = { #KIZLYAR
+	holding = none
+}
+####b_cabartei
+5308 = { #CABARTEI
+	#city according to XVIIIth maps
+	holding = none
+}
+###c_anket
+####b_tserlona
+5309 = { #TSERLONA
+	#city and region according to XVIIIth maps
+	culture = durdzuk
+	rite = kabarism
+	holding = nomad_holding
+
+	1178.1.1 = {
+		culture = cuman
+		rite = tengri_pagan
+	}
+}
+####b_cisterki
+5310 = { #CISTERKI
+	#settlement found on some older maps, unsure of its current name/location
+	holding = none
+}

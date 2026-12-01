@@ -39,19 +39,7 @@ chs_ethnoreligious_identity_character = {
 					}
 					set_culture = culture:levantine
 				}
-			}
-			# Copts
-			else_if = {
-				limit = {
-					has_culture = culture:copt
-				}
-				if = {
-					limit = {
-						NOT = { has_religion = religion:christianity_religion }
-					}
-					set_culture = culture:egyptian
-				}
-			}					
+			}				
 			# Afro-Romans
 			else_if = {
 				limit = {
@@ -162,18 +150,6 @@ chs_ethnoreligious_identity_county = {
 						NOT = { title_province.religion = religion:christianity_religion }
 					}
 					set_county_culture = culture:levantine
-				}
-			}
-			# Copts
-			else_if = {
-				limit = {
-					title_province.culture = culture:copt
-				}
-				if = {
-					limit = {
-						NOT = { title_province.religion = religion:christianity_religion }
-					}
-					set_county_culture = culture:egyptian
 				}
 			}					
 			# Afro-Romans
@@ -310,19 +286,7 @@ chs_ethnoreligious_identity_character_culture = {
 					}
 					set_character_faith = faith:nestorian
 				}
-			}
-			# Copts
-			else_if = {
-				limit = {
-					has_culture = culture:copt
-				}
-				if = {
-					limit = {
-						NOT = { has_religion = religion:christianity_religion }
-					}
-					set_character_faith = faith:coptic
-				}
-			}					
+			}				
 			# Afro-Romans
 			else_if = {
 				limit = {
@@ -427,19 +391,7 @@ chs_ethnoreligious_identity_county_culture = {
 					}
 					set_county_faith = faith:nestorian
 				}
-			}
-			# Copts
-			else_if = {
-				limit = {
-					title_province.culture = culture:copt
-				}
-				if = {
-					limit = {
-						NOT = { title_province.religion = religion:christianity_religion }
-					}
-					set_county_faith = faith:coptic
-				}
-			}					
+			}				
 			# Afro-Romans
 			else_if = {
 				limit = {
@@ -545,19 +497,7 @@ chs_ethnoreligious_identity_check = {
 					}
 					set_character_faith = faith:nestorian
 				}
-			}
-			# Copts
-			else_if = {
-				limit = {
-					has_culture = culture:copt
-				}
-				if = {
-					limit = {
-						NOT = { has_religion = religion:christianity_religion }
-					}
-					set_character_faith = faith:coptic
-				}
-			}					
+			}				
 			# Afro-Romans
 			else_if = {
 				limit = {
