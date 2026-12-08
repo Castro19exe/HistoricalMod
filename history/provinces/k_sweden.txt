@@ -1,0 +1,3013 @@
+#k_sweden
+##d_svealand
+###c_upland
+####b_sigtuna
+341 = { #SIGTUNA
+	culture = svear
+	rite = norse_pagan
+	holding = tribal_holding
+	districts = {
+		district = {
+			type = temple_of_uppsala_01_district
+			level = 1
+		}
+	} # Yes, Uppsala has its own holding, but we place it here to allow it to be held by the county owner directly.
+
+	867.1.1 = {
+
+		province_size = 2
+		districts = {
+			district = {
+				type = cattle_district
+			}
+			district = {
+				type = temple_of_uppsala_01_district
+				level = 1
+			}
+
+			district = {
+				type = tribal_economy_prestige_district
+				buildings = {
+				}
+			}
+		}
+
+	}
+	980.1.1 = {
+		holding = castle_holding	#city foundation
+	}
+	1066.1.1 = {
+		culture = swedish
+
+		province_size = 2
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = cattle_district
+				level = 3
+				buildings = {
+					butchery_2
+				}
+			}
+			district = {
+				type = temple_of_uppsala_01_district
+				level = 1
+			}
+			district = {
+				type = urban_housing_district
+				level = 2
+				buildings = {
+					communal_wells_1
+				}
+			}
+			district = {
+				type = entertainment_district
+				level = 1
+			}
+		}
+
+	}
+	1090.1.1 = {
+		rite = roman_rite
+	}
+	1178.1.1 = {
+		province_size = 2
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_court_2
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = cattle_district
+				level = 4
+				buildings = {
+					butchery_2
+				}
+			}
+			district = {
+				type = temple_of_uppsala_01_district
+				level = 1
+			}
+			district = {
+				type = urban_housing_district
+				level = 3
+				buildings = {
+					communal_wells_1
+				}
+			}
+			district = {
+				type = patrician_district
+				level = 1
+			}
+		}
+
+	}
+}
+####b_uppsala
+342 = { #UPPSALA (Major pagan center, then important religious & spiritual center)
+	holding = church_holding
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_hospices_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		province_size = 2
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_hospices_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+
+	}
+}
+####b_enescopinge
+343 = { #ENESCOPINGE
+	holding = none
+	#City founded in the XIIIth century
+}
+####b_osthammar
+344 = { #OSTHAMMAR
+	holding = none
+	#First mention in the XIVth century
+}
+###c_gastrikland
+####b_gavle
+354 = { #GAVLE
+	culture = svear
+	rite = norse_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = fish_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		culture = swedish
+		holding = castle_holding
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = fish_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					communal_woodland_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+
+	}
+	1085.1.1 = {
+		rite = roman_rite
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_court_2
+					castle_garrison_2
+				}
+			}
+			district = {
+				type = fish_district
+				level = 6
+				buildings = {
+					fish_saltery_1
+					cooper_workshop_1
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					communal_woodland_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+}
+####b_oklabo
+355 = { #OKLABO
+	holding = none
+	#First mention in the XIIIth century
+}
+####b_odmarden
+356 = { #ODMARDEN
+	holding = none
+	#First mention in late XIIIth century
+}
+###c_sodermannaland
+####b_strigines
+339 = { #STRIGINES
+	culture = geat
+	rite = norse_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = cattle_district
+			}
+			district = {
+				type = tribal_military_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		culture = swedish
+		rite = roman_rite
+		holding = castle_holding
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = cattle_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 2
+				buildings = {
+					communal_wells_1
+				}
+			}
+		}
+
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_larder_2
+				}
+			}
+			district = {
+				type = cattle_district
+				level = 4
+				buildings = {
+					minor_forestry_1
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 3
+			}
+			district = {
+				type = walls_district
+				level = 1
+			}
+		}
+	}
+
+}
+####b_talje
+336 = { #TALJE
+	holding = none
+
+	867.1.1 = {
+		province_size = 2
+	}
+	1066.1.1 = {
+		holding = church_holding
+		#First mention in 1070
+		#Set as church for its importance in hosting religious "meetings"
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					village_butcher_1
+					meadowlands_pastures_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_hostels_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					village_butcher_1
+					meadowlands_pastures_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+}
+####b_nykopung
+337 = { #NYKOPUNG
+	holding = none
+
+	1066.1.1 = {
+		holding = city_holding
+		#Important city in viking age, central for petty kingdoms
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					roadside_inns_1
+				}
+			}
+		}
+
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_local_shrine_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+			district = {
+				type = religious_community_district
+				level = 1
+			}
+		}
+	}
+
+}
+####b_sundby
+338 = { #SUNDBY
+	holding = none
+}
+####b_birkevik
+340 = { #BIRKEVIK
+	holding = none
+}
+###c_aland
+####b_sund
+216 = { #SUND
+	culture = svear
+	rite = norse_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = fish_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		culture = swedish
+		holding = castle_holding
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = fish_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+
+	}
+	1090.1.1 = {
+		rite = roman_rite
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_garrison_2
+					castle_larder_2
+				}
+			}
+			district = {
+				type = fish_district
+				level = 6
+				buildings = {
+					minor_forestry_1
+				}
+			}
+			district = {
+				type = military_district
+				level = 3
+				buildings = {
+					mustering_grounds_1
+					archery_ranges_1
+				}
+			}
+		}
+	}
+
+}
+####b_jomala
+217 = { #JOMALA
+	holding = none
+	1066.1.1 = {
+		holding = city_holding
+		districts = {
+		}
+
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_town_watch_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					market_fairs_1
+					local_bailiffs_1
+				}
+			}
+		}
+	}
+
+}
+##d_bergslagen
+###c_vastmanland
+####b_vaestraaros
+346 = { #VAESTRAAROS
+	culture = svear
+	rite = norse_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = mine_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		culture = swedish
+		holding = castle_holding
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = mine_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					roadside_inns_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+
+	}
+	1080.1.1 = {
+		rite = roman_rite
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_great_hall_2
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = mine_district
+				level = 4
+				buildings = {
+					tool_smith_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					roadside_inns_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+}
+####b_arbuga
+347 = { #ARBUGA
+	holding = none
+
+	1066.1.1 = {
+		holding = city_holding
+		#Populated since the viking age
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					village_butcher_1
+				}
+			}
+		}
+
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_town_watch_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					village_butcher_1
+				}
+			}
+		}
+	}
+
+}
+####b_skynzekkeberge
+348 = { #SKYNZEKKEBERGE
+	holding = none
+}
+####b_fernabo
+349 = { #FERNABO
+	holding = none
+
+	1066.1.1 = {
+		holding = church_holding
+		#Seems to have been inhabited for a long time, probably at that time too
+		#Set as church to balance castle-city-church
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+			district = {
+				type = religious_community_district
+				level = 1
+			}
+		}
+
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_religious_fairs_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+			district = {
+				type = religious_community_district
+				level = 1
+			}
+		}
+	}
+
+}
+###c_varmland
+####b_tingvalla
+323 = { #TINGVALLA (Marketplace and hub of the viking age around modern day Karlstad)
+	culture = svear
+	rite = norse_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		culture = swedish
+		rite = roman_rite
+		holding = castle_holding
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = forestry_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = military_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_garrison_2
+				}
+			}
+			district = {
+				type = forestry_district
+				level = 4
+				buildings = {
+					charcoal_production_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_friskdal
+324 = { #FRISKDAL
+	holding = none
+}
+####b_vase
+326 = { #VASE
+	holding = none
+}
+####b_farnebo
+8739 = { #FARNEBO
+	holding = none
+}
+###c_dalarna
+####b_mor
+351 = { #MOR
+	culture = svear
+	rite = norse_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = cattle_district
+			}
+			district = {
+				type = tribal_military_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		culture = swedish
+		holding = castle_holding
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = cattle_district
+				level = 2
+			}
+			district = {
+				type = military_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+
+	}
+	1085.1.1 = {
+		rite = roman_rite
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_great_hall_2
+					castle_citadel_2
+				}
+			}
+			district = {
+				type = cattle_district
+				level = 6
+				buildings = {
+					cattle_tannery_1
+					cordwainers_1
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+}
+####b_molungr
+352 = { #MOLUNGR
+	holding = none
+
+	1066.1.1 = {
+		holding = city_holding
+		#Seems to have existed already in 1177
+		#We make it a real settlement in 1066 for some fun, so not everything has to be built manually by the player
+		districts = {
+		}
+
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_town_watch_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					roadside_inns_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+}
+####b_orsa
+8730 = { #ORSA
+	holding = none
+}
+####b_lima
+8729 = { #LIMA
+	holding = none
+}
+###c_dalabergslagen
+####b_falene
+350 = { #FALENE
+	culture = svear
+	rite = norse_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		special_district_slot = falun_mines_01_district
+		districts = {
+			district = {
+				type = mine_district
+			}
+		}
+
+	}
+	1000.1.1 = {
+		districts = {
+			district = {
+				type = falun_mines_01_district
+				level = 1
+			}
+			district = {
+				type = mine_district
+			}
+		}
+	}
+	1066.1.1 = {
+		culture = swedish
+		rite = roman_rite
+		holding = castle_holding
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = falun_mines_01_district
+				level = 1
+			}
+			district = {
+				type = mine_district
+				level = 2
+			}
+
+			district = {
+				type = military_district
+				level = 2
+				buildings = {
+					archery_ranges_1
+				}
+			}
+		}
+
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_citadel_2
+				}
+			}
+			district = {
+				type = falun_mines_01_district
+				level = 1
+			}
+			district = {
+				type = mine_district
+				level = 6
+				buildings = {
+					bronze_artisan_workshop_2
+					mint_1
+				}
+			}
+
+			district = {
+				type = military_district
+				level = 3
+				buildings = {
+					militia_camps_1
+					mustering_grounds_1
+				}
+			}
+		}
+	}
+
+}
+####b_norrbarke
+353 = { #NORRBARKE
+	holding = none
+}
+####b_henamorum
+345 = { #HENAMORUM (No real proof of a city then and there, but was at a trade crossroads, so a city_holding seems sensible)
+	holding = none
+
+	1066.1.1 = {
+		holding = city_holding
+		districts = {
+		}
+
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_magistrate_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_leksand
+8728 = { #LEKSAND (Traces of civilization & christianity from the Xth century found there)
+	holding = none
+
+	1066.1.1 = {
+		holding = church_holding
+		districts = {
+		}
+
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_religious_fairs_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					meadowlands_pastures_1
+				}
+			}
+		}
+	}
+
+}
+##d_vastergotland
+###c_vastergotland
+####b_lodose
+317 = { #LODOSE
+	culture = geat
+	rite = norse_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = furs_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1000.1.1 = {
+		holding = castle_holding
+	}
+	1066.1.1 = {
+		culture = swedish
+		rite = roman_rite
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = furs_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					village_butcher_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_garrison_2
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = furs_district
+				level = 4
+				buildings = {
+					furs_tannery_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					village_butcher_1
+				}
+			}
+			district = {
+				type = religious_community_district
+				level = 1
+			}
+		}
+	}
+
+}
+####b_falkoping
+319 = { #FALKOPING (Mentioned already in 1100)
+	holding = none
+
+	1066.1.1 = {
+		holding = church_holding
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_religious_fairs_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_kungahalla
+318 = { #KUNGAHALLA (Already a city during the viking age)
+	holding = none
+
+	1000.1.1 = {
+		holding = city_holding
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					meadowlands_pastures_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_town_watch_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					village_butcher_1
+					local_bailiffs_1
+				}
+			}
+		}
+	}
+
+}
+####b_opensten
+8724 = { #OPENSTEN (A castle mentioned as having been "rebuilt" in 1362)
+	holding = none
+}
+####b_kindaholm
+8725 = { #KINDAHOLM (Castle mentioned early XIVth century, most likely older)
+	holding = none
+}
+###c_skara
+####b_lacko
+8723 = { #LACKO
+	culture = geat
+	rite = norse_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = grain_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		holding = castle_holding
+		culture = swedish
+		rite = roman_rite
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = grain_district
+				level = 2
+			}
+			district = {
+				type = military_district
+				level = 2
+				buildings = {
+					mustering_grounds_1
+				}
+			}
+		}
+
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_larder_2
+				}
+			}
+			district = {
+				type = grain_district
+				level = 4
+				buildings = {
+					grain_stores_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_skara
+316 = { #SKARA (Seat of bishop in 1000, legendarily founded in 988)
+	holding = none
+
+	988.1.1 = {
+		holding = city_holding
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_local_shrine_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_varnhem
+320 = { #VARNHEM (One of the oldest stone churches in the country, around 1000s)
+	holding = none
+
+	1030.1.1 = {
+		holding = church_holding
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+			district = {
+				type = religious_community_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_reliquary_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+			district = {
+				type = religious_community_district
+				level = 1
+			}
+		}
+	}
+
+}
+###c_dal
+####b_dalaborg
+321 = { #DALABORG
+	culture = geat
+	rite = norse_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = wool_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		culture = swedish
+		rite = roman_rite
+		holding = castle_holding
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = wool_district
+				level = 2
+				buildings = {
+					textiles_wool_building_2
+				}
+			}
+			district = {
+				type = military_district
+				level = 2
+				buildings = {
+					mustering_grounds_1
+				}
+			}
+		}
+
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_court_2
+				}
+			}
+			district = {
+				type = wool_district
+				level = 4
+				buildings = {
+					textiles_wool_building_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_tisselskog
+322 = { #TISSELSKOG
+	holding = none
+}
+###c_nordmark
+####b_nordmark
+8731 = { #NORDMARK
+	culture = svear
+	rite = norse_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = furs_district
+			}
+			district = {
+				type = tribal_military_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		culture = swedish
+		rite = roman_rite
+		holding = castle_holding
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = furs_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = furs_district
+				level = 4
+				buildings = {
+					furriers_2
+				}
+			}
+			district = {
+				type = military_district
+				level = 3
+				buildings = {
+					militia_camps_1
+					armorer_1
+				}
+			}
+		}
+	}
+
+}
+####b_josse
+8732 = { #JOSSE
+	holding = none
+}
+####b_gillberg
+325 = { #GILLBERG
+	holding = none
+}
+##d_ostergotland
+###c_ostergotland
+####b_sudherkopung
+330 = { #SUDHERKOPUNG (Large medieval centre, definite proof from the 12th century)
+	culture = geat
+	rite = norse_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = fish_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		culture = swedish
+		rite = roman_rite
+		holding = castle_holding
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = fish_district
+				level = 2
+			}
+			district = {
+				type = military_district
+				level = 2
+				buildings = {
+					archery_ranges_1
+				}
+			}
+		}
+
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_court_2
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = fish_district
+				level = 4
+				buildings = {
+					fish_saltery_2
+				}
+			}
+			district = {
+				type = military_district
+				level = 3
+				buildings = {
+					mustering_grounds_1
+					archery_ranges_1
+				}
+			}
+		}
+	}
+
+}
+####b_hamarkinda
+331 = { #HAMARKINDA
+	holding = none
+}
+####b_vreta
+334 = { #VRETA (Vreta Abbey, one of the oldest in Scandinavia and a religious centre ~1100)
+	holding = none
+}
+####b_norrkoping
+8733 = { #NORRKOPING
+	holding = none
+
+	1066.1.1 = {
+		holding = church_holding
+		#populated for a long time
+		#first known for having a couple of churches
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_hospices_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+###c_kinda
+####b_liunga
+332 = { #LIUNGA (Second Diocese in Sweden, next to Skara; Norse Pagan holy site)
+	culture = geat
+	rite = norse_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = furs_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		culture = swedish
+		rite = roman_rite
+		holding = castle_holding
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = furs_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					roadside_inns_1
+					communal_woodland_1
+				}
+			}
+			district = {
+				type = religious_community_district
+				level = 1
+			}
+		}
+
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+			}
+			district = {
+				type = furs_district
+				level = 4
+				buildings = {
+					furs_tannery_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					roadside_inns_1
+					communal_woodland_1
+				}
+			}
+			district = {
+				type = religious_community_district
+				level = 1
+			}
+		}
+	}
+
+}
+####b_skanninge
+333 = { #SKANNINGE (One of the oldest cities in sweden)
+	holding = none
+
+	1020.1.1 = {
+		holding = city_holding
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+			district = {
+				type = religious_community_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_magistrate_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+			district = {
+				type = religious_community_district
+				level = 1
+			}
+		}
+	}
+
+}
+####b_grebo2
+8734 = { #GREBO2
+	holding = none
+
+	1066.1.1 = {
+		holding = church_holding
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_religious_fairs_2
+				}
+			}
+		}
+	}
+}
+###c_narke
+####b_orabro
+327 = { #ORABRO
+	culture = svear
+	rite = norse_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = grain_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		culture = swedish
+		rite = roman_rite
+		holding = castle_holding
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = grain_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_great_hall_2
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = grain_district
+				level = 4
+				buildings = {
+					beer_brewery_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_riseberga
+328 = { #RISEBERGA (Abbey founded in the XIIth century)
+	holding = none
+
+	1066.1.1 = {
+		holding = church_holding
+		#Set as church_holding earlier to have more holdings pre-built
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+			district = {
+				type = religious_community_district
+				level = 1
+			}
+		}
+
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_religious_fairs_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+			district = {
+				type = religious_community_district
+				level = 1
+			}
+		}
+	}
+
+}
+####b_noraskog
+329 = { #NORASKOG
+	holding = none
+}
+##d_smaland
+###c_more
+####b_kalmar
+307 = { #KALMAR
+	culture = geat
+	rite = norse_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		culture = swedish
+		rite = roman_rite
+		holding = castle_holding
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = forestry_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = forestry_district
+				level = 4
+				buildings = {
+					charcoal_production_2
+				}
+			}
+			district = {
+				type = military_district
+				level = 3
+				buildings = {
+					armorer_1
+					militia_camps_1
+				}
+			}
+		}
+	}
+
+}
+####b_hogsby
+308 = { #HOGSBY
+	holding = none
+}
+####b_torsas
+8726 = { #TORSAS
+	holding = none
+}
+###c_sevede
+####b_stegholm
+8727 = { #STEGHOLM
+	culture = geat
+	rite = norse_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = fish_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		culture = swedish
+		rite = roman_rite
+		holding = castle_holding
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = fish_district
+				level = 2
+			}
+			district = {
+				type = military_district
+				level = 2
+				buildings = {
+					armorer_1
+				}
+			}
+		}
+
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_great_hall_2
+				}
+			}
+			district = {
+				type = fish_district
+				level = 4
+				buildings = {
+					netmakers_2
+				}
+			}
+			district = {
+				type = military_district
+				level = 3
+				buildings = {
+					militia_camps_1
+					armorer_1
+				}
+			}
+		}
+	}
+
+}
+####b_hulingsryd
+309 = { #HULINGSRYD
+	holding = none
+}
+####b_vimmerby
+310 = { #VIMMERBY
+	holding = none
+
+	1066.1.1 = {
+		holding = city_holding
+		#occupied already in the viking age
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_town_market_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+}
+###c_varend
+####b_vaxjo
+302 = { #VAXJO
+	culture = geat
+	rite = norse_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = furs_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		culture = swedish
+		holding = castle_holding
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = furs_district
+				level = 2
+			}
+			district = {
+				type = military_district
+				level = 2
+				buildings = {
+					archery_ranges_1
+				}
+			}
+		}
+
+	}
+	1123.1.1 = {
+		rite = roman_rite
+		#Around the time of the "crusade" against Sm�land
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_training_grounds_2
+					castle_garrison_2
+				}
+			}
+			district = {
+				type = furs_district
+				level = 6
+				buildings = {
+					furs_tannery_2
+					minor_forestry_1
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					roadside_inns_1
+					communal_woodland_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+}
+####b_allbo
+303 = { #ALLBO
+	holding = none
+}
+####b_kinnevald
+304 = { #KINNEVALD (founded later but set as holding in 1066 to avoid an empty county)
+	holding = none
+
+	1066.1.1 = {
+		holding = city_holding
+		districts = {
+		}
+
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_local_shrine_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					roadside_inns_1
+				}
+			}
+			district = {
+				type = religious_community_district
+				level = 1
+			}
+		}
+	}
+
+}
+####b_norrvidinge
+305 = { #NORRVIDINGE
+	holding = none
+}
+####b_uppvidinge
+306 = { #UPPVIDINGE
+	holding = none
+}
+###c_njudung
+####b_wisinghnso
+335 = { #WISINGHNSO
+	culture = geat
+	rite = norse_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = fish_district
+			}
+			district = {
+				type = tribal_military_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		culture = swedish
+		rite = roman_rite
+		holding = castle_holding
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = fish_district
+				level = 2
+			}
+			district = {
+				type = military_district
+				level = 2
+				buildings = {
+					mustering_grounds_1
+				}
+			}
+		}
+
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_great_hall_2
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = fish_district
+				level = 6
+				buildings = {
+					fish_saltery_2
+					netmakers_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					roadside_inns_1
+				}
+			}
+			district = {
+				type = religious_community_district
+				level = 1
+			}
+		}
+	}
+
+}
+####b_jonkoping
+312 = { #JONKOPING
+	holding = none
+
+	1066.1.1 = {
+		holding = city_holding
+		#Very old trading center
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_town_watch_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_hultaby
+311 = { #HULTABY
+	holding = none
+}
+####b_eksjo
+313 = { #EKSJO
+	holding = none
+}
+###c_finnveden
+####b_warnnamo
+301 = { #WARNNAMO
+	culture = geat
+	rite = norse_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = fish_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		culture = swedish
+		rite = roman_rite
+		holding = castle_holding
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = fish_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_training_grounds_2
+					castle_great_hall_2
+				}
+			}
+			district = {
+				type = fish_district
+				level = 6
+				buildings = {
+					fish_saltery_2
+					trappers_1
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+			district = {
+				type = religious_community_district
+				level = 1
+			}
+		}
+	}
+
+}
+####b_liongby
+300 = { #LIONGBY
+	holding = none
+
+	1020.1.1 = {
+		holding = city_holding
+		#Already inhabited in the XIth
+	}
+	1066.1.1 = {
+		districts = {
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_town_watch_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+###c_oland
+####b_borgholm
+314 = { #BORGHOLM
+	culture = geat
+	rite = norse_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = fish_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		culture = swedish
+		rite = roman_rite
+		holding = castle_holding
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = fish_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+			district = {
+				type = religious_community_district
+				level = 1
+			}
+		}
+
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_great_hall_2
+				}
+			}
+			district = {
+				type = fish_district
+				level = 4
+				buildings = {
+					fish_saltery_2
+				}
+			}
+			district = {
+				type = military_district
+				level = 3
+				buildings = {
+					militia_camps_1
+					mustering_grounds_1
+				}
+			}
+		}
+	}
+
+}
+####b_eketorp
+315 = { #EKETORP
+	holding = none
+
+	1020.1.1 = {
+		holding = city_holding
+		#Populated in the viking/middle age, even XIth
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_town_watch_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+##d_norrland
+###c_halsingland
+####b_norale
+360 = { #NORALE
+	culture = svear
+	rite = norse_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = furs_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		culture = swedish
+		holding = castle_holding
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = furs_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+
+	}
+	1085.1.1 = {
+		rite = roman_rite
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_great_hall_2
+					castle_larder_2
+				}
+			}
+			district = {
+				type = furs_district
+				level = 6
+				buildings = {
+					furs_tannery_1
+					saddlers_1
+				}
+			}
+			district = {
+				type = military_district
+				level = 3
+				buildings = {
+					militia_camps_1
+					mustering_grounds_1
+				}
+			}
+		}
+	}
+
+}
+####b_baldanas
+357 = { #BALDANAS
+	holding = none
+}
+####b_farila
+358 = { #FARILA
+	holding = none
+}
+####b_dilsbo
+359 = { #DILSBO
+	holding = none
+}
+###c_medelpad
+####b_seilanger
+361 = { #SEILANGER
+	culture = svear
+	rite = norse_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = cattle_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		culture = swedish
+		holding = castle_holding
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = cattle_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					meadowlands_pastures_1
+				}
+			}
+			district = {
+				type = religious_community_district
+				level = 1
+			}
+		}
+
+	}
+	1090.1.1 = {
+		rite = roman_rite
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_training_grounds_2
+					castle_garrison_2
+				}
+			}
+			district = {
+				type = cattle_district
+				level = 6
+				buildings = {
+					butchery_2
+					tallow_rendering_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					meadowlands_pastures_1
+				}
+			}
+			district = {
+				type = religious_community_district
+				level = 1
+			}
+		}
+	}
+
+}
+####b_hafra
+362 = { #HAFRA
+	holding = none
+}
+####b_lidh
+363 = { #LIDH
+	holding = none
+}
+####b_hedanger
+364 = { #HEDANGER
+	holding = none
+}
+###c_angermanland
+####b_solatumum
+366 = { #SOLATUMUM
+	culture = svear
+	rite = norse_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		culture = swedish
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = forestry_district
+			}
+		}
+
+	}
+	1090.1.1 = {
+		rite = roman_rite
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+				level = 4
+				buildings = {
+				}
+			}
+		}
+	}
+
+}
+####b_sioboradh
+365 = { #SIOBORADH
+	holding = none
+}
+####b_neteru
+367 = { #NETERU
+	holding = none
+}
+####b_grundasund
+368 = { #GRUNDASUND
+	holding = none
+}
+##d_gotland
+###c_gutland
+####b_wysbu
+369 = { #WYSBU
+	culture = gute
+	rite = norse_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		special_district_slot = visby_ringmur_01_district
+
+		districts = {
+			district = {
+				type = fish_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				buildings = {
+				}
+			}
+		}
+
+	}
+	930.1.1 = {
+		holding = castle_holding
+	}
+	1066.1.1 = {
+		culture = gutish
+		rite = roman_rite
+
+		province_size = 2
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = fish_district
+				level = 3
+				buildings = {
+					minor_forestry_1
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+			district = {
+				type = religious_community_district
+				level = 1
+			}
+		}
+		trade_post = {
+			type = trade_post_location_district
+			level = 2
+			owner = 100536 # Botstain - Gotlandic capital
+			buildings = {
+				trade_counting_house_01
+				trade_warehouse_01
+			}
+		}
+
+	}
+	1178.1.1 = {
+		province_size = 3
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_garrison_2
+				}
+			}
+			district = {
+				type = fish_district
+				level = 6
+				buildings = {
+					minor_forestry_1
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 3
+				buildings = {
+					noble_townhouses_2
+				}
+			}
+			district = {
+				type = market_district
+				level = 3
+				buildings = {
+					day_market_2
+					merchant_lodging_houses_1
+				}
+			}
+		}
+		trade_post = {
+			type = trade_post_location_district
+			level = 2
+			owner = 167372 # Ragnvald - Gotlandic capital
+			buildings = {
+				trade_counting_house_01
+				trade_warehouse_01
+			}
+		}
+
+	}
+
+}
+####b_garna
+370 = { #GARNA
+	holding = none
+
+	1066.1.1 = {
+		holding = city_holding
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					village_butcher_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_town_watch_2
+					city_town_market_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					village_butcher_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+}
+####b_burss
+371 = { #BURSS
+	holding = none
+
+	1066.1.1 = {
+		holding = church_holding
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_hospices_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					village_butcher_1
+				}
+			}
+		}
+
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_hospices_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					village_butcher_1
+				}
+			}
+		}
+	}
+
+}
+####b_faroo
+372 = { #FAROO
+	holding = none
+}

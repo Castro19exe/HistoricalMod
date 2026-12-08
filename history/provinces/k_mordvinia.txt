@@ -1,0 +1,1043 @@
+﻿#k_mordvinia
+##d_mordvinia
+###c_cheboksary
+####b_cheboksary
+590 = { #CHEBOKSARY
+	culture = mordvin
+	rite = finnish_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = furs_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	965.1.2 = {
+		culture = bolghar
+		rite = hanafi
+		holding = castle_holding
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = furs_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = furs_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = military_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+	}
+
+}
+####b_urmary
+5363 = { #URMARY (small settlement, mostly placeholder)
+	holding = none
+}
+####b_tzyvil
+5364 = { #TZYVIL
+	holding = none
+}
+####b_alatyr
+5365 = { #ALATYR
+	holding = none
+}
+##d_saran
+###c_kozlov
+####b_kozlov
+5357 = { #KOZLOV
+	culture = mordvin
+	rite = finnish_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = furs_district
+			}
+			district = {
+				type = tribal_military_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = furs_district
+			}
+			district = {
+				type = tribal_military_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = furs_district
+			}
+			district = {
+				type = tribal_military_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+	}
+
+}
+####b_oranienburg
+5358 = { #ORANIENBURG
+	holding = none
+}
+##d_mordvinia
+###c_lachyk-uba
+####b_lachyk-uba
+5359 = { #LACHYK-UBA (Can be found on maps of Khazaria)
+	culture = mordvin
+	rite = finnish_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = furs_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = furs_district
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = furs_district
+			}
+		}
+	}
+
+}
+####b_morchansk
+5360 = { #MORCHANSK
+	holding = none
+}
+###c_rakcha
+####b_rakcha
+5362 = { #RAKCHA
+	culture = mordvin
+	rite = finnish_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = furs_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = furs_district
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = furs_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+}
+####b_chatzk
+5361 = { #CHATZK
+	holding = none
+}
+##d_saran
+###c_saran
+####b_saran
+5383 = { #SARAN
+	culture = mordvin
+	rite = finnish_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = furs_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = furs_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = furs_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+}
+####b_vorona
+5386 = { #VORONA
+	holding = none
+}
+####b_kachma
+5385 = { #KACHMA
+	holding = none
+}
+###c_serdosk
+####b_serdosk
+5384 = { #SERDOSK
+	culture = mordvin
+	rite = finnish_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = honey_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = honey_district
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = honey_district
+			}
+		}
+	}
+
+}
+####b_kirsanov
+5387 = { #KIRSANOV
+	holding = none
+}
+##d_voronezh
+###c_voronezh
+####b_voronezh
+5350 = { #VORONEZH
+	culture = mordvin
+	rite = finnish_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = furs_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = furs_district
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = furs_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+}
+####b_usman
+5352 = { #USMAN
+	holding = none
+	#holding = city_holding
+}
+####b_lipetsk
+5351 = { #LIPETSK
+	holding = none
+}
+###c_karatayak
+####b_karatayak
+5371 = { #KARATAYAK (Can be found south of Voronezh in some maps of Khazaria)
+	culture = mordvin
+	rite = finnish_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+			}
+			district = {
+				type = tribal_military_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = forestry_district
+			}
+			district = {
+				type = tribal_military_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+			}
+			district = {
+				type = tribal_military_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+	}
+
+}
+####b_pavlovsk
+5373 = { #PAVLOVSK
+	holding = none
+}
+####b_babrov
+5372 = { #BABROV
+	holding = none
+}
+###c_oskol
+####b_oskol
+566 = { #OSKOL
+	culture = khazar
+	rite = tengri_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = millet_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		culture = mordvin
+		rite = finnish_pagan
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = millet_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		culture = khazar
+		rite = tengri_pagan
+		districts = {
+			district = {
+				type = millet_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+}
+####b_chally-kala
+5284 = { #CHALLY-KALA (Can be found in atlas of Russian Empire from the XIXth century, in the province of Saratov)
+	holding = none
+}
+###c_khursa
+####b_khursa
+5286 = { #KHURSA (Can be found in atlas of Russian Empire from the XIXth century, in the province of Saratov)
+	culture = khazar
+	rite = tengri_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		culture = mordvin
+		rite = finnish_pagan
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = forestry_district
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+			}
+		}
+	}
+
+}
+####b_khorysdan
+5285 = { #KHORYSDAN (Can be found in atlas of Russian Empire from the XIXth century, in the province of Saratov)
+	holding = none
+}
+##d_chuvashia
+###c_saratov
+####b_saratov
+592 = { #SARATOV
+	culture = chuvash
+	rite = tengri_pagan
+	holding = nomad_holding
+
+	1066.1.1 = {
+		holding = tribal_holding
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = millet_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = millet_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+}
+####b_hanbalik
+5369 = { #HANBALIK (Present on some old maps from the XIVth)
+	holding = none
+	#holding = city_holding
+}
+####b_uza
+5370 = { #UZA
+	holding = none
+}
+###c_penza
+####b_penza
+5366 = { #PENZA
+	culture = chuvash
+	rite = tengri_pagan
+	holding = nomad_holding
+
+	965.1.2 = {
+		culture = bolghar
+		rite = hanafi
+		holding = castle_holding
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = military_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+	}
+
+}
+####b_saransk
+579 = { #SARANSK (Can be found in atlas of Russian Empire from the XIXth century, in the province of Saratov)
+	holding = none
+}
+####b_insara
+5367 = { #INSARA (Can be found in atlas of Russian Empire from the XIXth century, in the province of Saratov)
+	holding = none
+}
+####b_chechkeiev
+5368 = { #CHECHKEIEV (Can be found in atlas of Russian Empire from the XIXth century, in the province of Saratov)
+	holding = none
+}
+###c_atkarsk
+####b_atkarsk
+5509 = { #ATKARSK
+	culture = chuvash
+	rite = tengri_pagan
+	holding = nomad_holding
+
+	1066.1.1 = {
+		culture = mordvin
+		rite = finnish_pagan
+		holding = tribal_holding
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = horses_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+
+	}
+	1178.1.1 = {
+		culture = chuvash
+		rite = tengri_pagan
+		holding = herder_holding
+	}
+}
+####b_peschanka
+5508 = { #PESCHANKA
+	holding = none
+}
+####b_tersa
+5410 = { #TERSA
+	holding = none
+}
+###c_petrovsk
+####b_petrovsk
+5390 = { #PETROVSK
+	culture = chuvash
+	rite = tengri_pagan
+	holding = nomad_holding
+
+	1066.1.1 = {
+		holding = tribal_holding
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = honey_district
+			}
+		}
+
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = honey_district
+			}
+		}
+	}
+
+}
+####b_treliaka
+5391 = { #TRELIAKA (Can be found in atlas of Russian Empire from the XIXth century, in the province of Saratov)
+	holding = none
+}
+####b_alchanka
+5392 = { #ALCHANKA (Can be found in atlas of Russian Empire from the XIXth century, in the province of Saratov)
+	holding = none
+}
+##d_khopyor
+###c_khopyor
+####b_khopyor
+593 = { #KHOPYOR
+	culture = mordvin
+	rite = finnish_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = millet_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = millet_district
+			}
+		}
+	}
+
+	1178.1.1 = {
+		culture = cuman
+		rite = tengri_pagan
+		districts = {
+			district = {
+				type = millet_district
+			}
+		}
+	}
+
+}
+####b_bychok
+5380 = { #BYCHOK (Can be found in atlas of Russian Empire from the XIXth century, in the province of Saratov)
+	holding = none
+}
+####b_kriucha
+5381 = { #KRIUCHA
+	holding = none
+}
+####b_manina
+5382 = { #MANINA
+	holding = none
+}
+###c_tuluchezeva
+####b_tuluchezeva
+5374 = { #TULUCHEZEVA
+	culture = mordvin
+	rite = finnish_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = forestry_district
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+			}
+		}
+	}
+
+}
+####b_lejlotka
+5375 = { #LEJLOTKA (entirely fictional, name included)
+	holding = none
+}
+####b_trotskhoper
+5376 = { #TROTSKHOPER (entirely fictional, name included)
+	holding = none
+}
+###c_balachev
+####b_balachev
+5377 = { #BALACHEV
+	culture = mordvin
+	rite = finnish_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+			}
+			district = {
+				type = tribal_military_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = forestry_district
+			}
+			district = {
+				type = tribal_military_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		culture = cuman
+		rite = tengri_pagan
+		districts = {
+			district = {
+				type = forestry_district
+			}
+			district = {
+				type = tribal_military_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+	}
+
+}
+####b_khoper
+5378 = { #KHOPER
+	holding = none
+}
+####b_viazovka
+5379 = { #VIAZOVKA
+	holding = none
+}
+##d_tambov
+###c_tambov
+####b_tambov
+5353 = { #TAMBOV
+	culture = mordvin
+	rite = finnish_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = forestry_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+			}
+		}
+	}
+
+}
+####b_szava
+5354 = { #SZAVA
+	holding = none
+}
+###c_matya
+####b_matya
+5356 = { #MATYA
+	culture = mordvin
+	rite = finnish_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = forestry_district
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+			}
+		}
+	}
+
+}
+####b_plavitza
+5355 = { #PLAVITZA
+	holding = none
+}
+###c_durovka
+####b_durovka
+5388 = { #DUROVKA (small town, mostly placeholder)
+	culture = mordvin
+	rite = finnish_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = honey_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = honey_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.2 = {
+		culture = chuvash
+		rite = tengri_pagan
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = honey_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+}
+####b_kolychev
+5389 = { #KOLYCHEV
+	holding = none
+}
+####b_repnoye
+5498 = { #REPNOYE (small town, mostly placeholder)
+	holding = none
+}

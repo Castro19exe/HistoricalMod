@@ -1,0 +1,1688 @@
+﻿#k_lithuania
+##d_lithuanians
+###c_kernave
+####b_kernave
+154 = { #KERNAVE
+	culture = lithuanian
+	rite = baltic_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = amber_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = amber_district
+				level = 2
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = amber_district
+				level = 2
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+}
+####b_vilnius
+155 = { #VILNIUS
+	holding = none
+}
+####b_vilkmerge
+149 = { #VILKMERGE
+	holding = none
+}
+####b_kreva
+165 = { #KREVA
+	culture = lithuanian
+	rite = baltic_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = forestry_district
+				level = 4
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+				level = 4
+				buildings = {
+				}
+			}
+		}
+	}
+}
+####b_asmena
+13418 = { #ASMENA
+	holding = none
+}
+####b_alsenai
+13419 = { #ALSENAI
+	holding = none
+}
+###c_trakai
+####b_trakai
+153 = { #TRAKAI
+	culture = lithuanian
+	rite = baltic_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = amber_district
+			}
+			district = {
+				type = tribal_military_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = amber_district
+				level = 2
+			}
+			district = {
+				type = tribal_military_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = amber_district
+				level = 2
+			}
+			district = {
+				type = tribal_military_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+	}
+
+}
+####b_kaunas
+130 = { #KAUNAS
+	holding = none
+}
+####b_merkine
+160 = { #MERKINE
+	holding = none
+}
+####b_aliten
+162 = { #ALITEN
+	culture = lithuanian
+	rite = baltic_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = forestry_district
+				level = 4
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+				level = 4
+				buildings = {
+				}
+			}
+		}
+	}
+}
+####b_punia
+13414 = { #PUNIA
+	holding = none
+}
+####b_kirsna
+13415 = { #KIRSNA
+	holding = none
+}
+####b_valkininkai
+159 = { #VALKININKAI
+	holding = none
+}
+###c_yatvyagi
+####b_panemune
+156 = { #PANEMUNE
+	culture = lithuanian
+	rite = baltic_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = cattle_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = cattle_district
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = cattle_district
+				level = 2
+			}
+		}
+	}
+
+	1290.1.1 = {
+		rite = roman_rite
+	}
+}
+####b_vilkaviskis
+158 = { #VILKAVISKIS
+	holding = none
+}
+####b_kimenava
+13416 = { #KIMENAVA
+	holding = none
+}
+####b_suvalkai
+157 = { #SUVALKAI
+	culture = lithuanian
+	rite = baltic_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = tribal_economy_prestige_district
+			}
+			district = {
+				type = cattle_district
+			}
+		}
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = cattle_district
+				level = 2
+			}
+		}
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = cattle_district
+				level = 4
+				buildings = {
+					butchery_1
+				}
+			}
+		}
+	}
+	1290.1.1 = {
+		rite = roman_rite
+	}
+}
+####b_meruniskiai
+13417 = { #MERUNISKIAI
+	holding = none
+}
+####b_sejny
+163 = { #SEJNY
+	holding = none
+}
+###c_braslau
+####b_braslau
+166 = { #BRASLAU
+	culture = lithuanian
+	rite = baltic_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = fish_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = fish_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = fish_district
+				level = 2
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+}
+####b_utena
+151 = { #UTENA
+	holding = none
+}
+##d_prussia
+###c_malbork
+####b_elblag
+2835 = { #ELBLAG
+	culture = prussian
+	rite = baltic_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = fish_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = fish_district
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = fish_district
+				level = 2
+			}
+		}
+	}
+
+}
+####b_marienburg
+2834 = { #MARIENBURG
+	culture = prussian
+	rite = baltic_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = tribal_economy_prestige_district
+			}
+			district = {
+				type = grain_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = grain_district
+				level = 3
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = grain_district
+				level = 4
+				buildings = {
+				}
+			}
+		}
+	}
+}
+####b_graudenz
+3197 = { #GRAUDENZ
+	holding = none
+}
+####b_stuhm
+13408 = { #STUHM
+	holding = none
+}
+####b_wislana
+2831 = { #WISLANA
+	holding = none
+}
+###c_wormditt
+####b_wormditt
+3220 = { #WORMDITT
+	culture = prussian
+	rite = baltic_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = amber_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = amber_district
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = amber_district
+				level = 2
+			}
+		}
+	}
+
+}
+####b_mohrungen
+3201 = { #MOHRUNGEN
+	holding = none
+}
+####b_christburg
+13409 = { #CHRISTBURG
+	holding = none
+}
+####b_braunsberg
+3217 = { #BRAUNSBERG
+	holding = none
+}
+####b_lautenburg
+3204 = { #LAUTENBURG
+	holding = none
+}
+####b_bischofstein
+13411 = { #BISCHOFSTEIN
+	holding = none
+}
+###c_natangia
+####b_laukitten
+3218 = { #LAUKITTEN
+	culture = prussian
+	rite = baltic_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = forestry_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+				level = 2
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+}
+####b_paterswalde
+3203 = { #PATERSWALDE
+	holding = none
+}
+####b_ostlandsberg
+3219 = { #OSTLANDSBERG
+	holding = none
+}
+###c_konigsberg
+####b_konigsberg
+3216 = { #KONIGSBERG
+	culture = prussian
+	rite = baltic_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+
+		districts = {
+			district = {
+				type = amber_district
+			}
+			district = {
+				type = tribal_military_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = amber_district
+				level = 2
+			}
+			district = {
+				type = tribal_military_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = amber_district
+				level = 2
+			}
+			district = {
+				type = tribal_military_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1255.1.1 = {
+		rite = roman_rite
+		holding = castle_holding
+	}
+}
+####b_fischhausen
+13412 = { #FISCHHAUSEN
+	holding = none
+}
+####b_labiau
+122 = { #LABIAU
+	holding = none
+}
+###c_bartenstein
+####b_bartenstein
+3205 = { #BARTENSTEIN
+	culture = prussian
+	rite = baltic_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = tribal_economy_prestige_district
+				buildings = {
+				}
+			}
+			district = {
+				type = amber_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = amber_district
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = amber_district
+				level = 2
+			}
+		}
+	}
+}
+####b_insterburg
+3206 = { #INSTERBURG
+	holding = none
+}
+####b_rastenburg
+3207 = { #RASTENBURG
+	holding = none
+}
+##d_masuria
+###c_torun
+####b_kulm
+3198 = { #KULM
+	culture = polish
+	rite = baltic_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = grain_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		culture = prussian
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = grain_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = grain_district
+				level = 4
+				buildings = {
+					horse_grazing_1
+				}
+			}
+		}
+	}
+
+}
+####b_torun
+3199 = { #TORUN
+	holding = none
+}
+####b_kulmsee
+13410 = { #KULMSEE
+	holding = none
+}
+####b_briesen
+3202 = { #BRIESEN
+	holding = none
+}
+###c_osterode
+####b_eylau
+3214 = { #EYLAU
+	culture = prussian
+	rite = baltic_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = hemp_district
+			}
+			district = {
+				type = tribal_military_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = hemp_district
+				level = 2
+			}
+			district = {
+				type = tribal_military_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = hemp_district
+				level = 4
+				buildings = {
+				}
+			}
+			district = {
+				type = tribal_military_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+	}
+
+}
+####b_brodnica
+3200 = { #BRODNICA
+	holding = none
+}
+####b_osterode
+3213 = { #OSTERODE
+	holding = none
+}
+###c_allenstein
+####b_allenstein
+3212 = { #ALLENSTEIN
+	culture = prussian
+	rite = baltic_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = hemp_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = hemp_district
+				level = 2
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = hemp_district
+				level = 4
+				buildings = {
+				}
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+}
+####b_ortelsburg
+3211 = { #ORTELSBURG
+	holding = none
+}
+####b_johannisburg
+13413 = { #JOHANNISBURG
+	holding = none
+}
+####b_niedenburg
+3215 = { #NIEDENBURG
+	holding = none
+}
+###c_angerburg
+####b_lotzen
+3208 = { #LOTZEN
+	culture = prussian
+	rite = baltic_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = amber_district
+			}
+			district = {
+				type = tribal_military_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = amber_district
+				level = 2
+			}
+			district = {
+				type = tribal_military_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = amber_district
+				level = 4
+				buildings = {
+				}
+			}
+			district = {
+				type = tribal_military_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+	}
+
+}
+####b_lyck
+3210 = { #LYCK
+	holding = none
+}
+####b_angerburg
+3209 = { #ANGERBURG
+	holding = none
+}
+##d_courland
+###c_zemigalians
+####b_uxkull
+104 = { #UXKULL
+
+	# Misc
+	culture = latgalian
+	rite = baltic_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = hemp_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = hemp_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = hemp_district
+				level = 2
+			}
+		}
+	}
+
+	1199.1.1 = {
+		rite = roman_rite
+	}
+}
+####b_dobele
+106 = { #DOBELE
+	holding = none
+
+}
+####b_mitau
+107 = { #MITAU
+	culture = latgalian
+	rite = baltic_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = tribal_economy_prestige_district
+			}
+			district = {
+				type = forestry_district
+			}
+		}
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = forestry_district
+				level = 4
+				buildings = {
+				}
+			}
+		}
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = forestry_district
+				level = 4
+				buildings = {
+				}
+			}
+		}
+	}
+	1199.1.1 = {
+		rite = roman_rite
+	}
+}
+####b_bauska
+105 = { #BAUSKA
+	holding = none
+}
+####b_mezotne
+13426 = { #MEZOTNE
+	holding = none
+}
+####b_neuenburg
+121 = { #NEUENBURG
+	holding = none
+}
+###c_vanemane
+####b_piltene
+110 = { #PILTENE
+	culture = estonian
+	rite = finnish_pagan
+	holding = none
+
+	1290.1.1 = {
+		rite = roman_rite
+	}
+
+}
+####b_dundaga
+117 = { #DUNDAGA
+	holding = none
+}
+####b_kandava
+112 = { #KANDAVA
+	culture = estonian
+	rite = finnish_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				buildings = {
+				}
+			}
+		}
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = forestry_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+				level = 2
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+	1290.1.1 = {
+		rite = roman_rite
+	}
+}
+####b_talsi
+13430 = { #TALSI
+	holding = none
+}
+###c_grobin
+####b_grobin
+114 = { #GROBIN
+	culture = latgalian
+	rite = baltic_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = fish_district
+			}
+			district = {
+				type = tribal_military_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = fish_district
+			}
+			district = {
+				type = tribal_military_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = fish_district
+				level = 2
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = tribal_military_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1290.1.1 = {
+		rite = roman_rite
+	}
+}
+####b_aizpute
+13428 = { #AIZPUTE
+	holding = none
+}
+####b_durbe
+13429 = { #DURBE
+	holding = none
+}
+####b_bandava
+113 = { #BANDAVA
+	culture = latgalian
+	rite = baltic_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+			}
+		}
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = forestry_district
+				level = 4
+				buildings = {
+				}
+			}
+		}
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+				level = 4
+				buildings = {
+				}
+			}
+		}
+	}
+	1290.1.1 = {
+		rite = roman_rite
+	}
+}
+####b_kuldiga
+13427 = { #KULDIGA
+	holding = none
+}
+####b_duvzare
+116 = { #DUVZARE
+	holding = none
+}
+####b_ceklis
+111 = { #CEKLIS
+	holding = none
+}
+###c_selpils
+####b_selpils
+133 = { #SELPILS
+	culture = latgalian
+	rite = baltic_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = amber_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = amber_district
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = amber_district
+				level = 2
+			}
+		}
+	}
+
+	1199.1.1 = {
+		rite = roman_rite
+	}
+}
+####b_oknist
+150 = { #OKNIST
+	holding = none
+}
+##d_samogitia
+###c_raseiniai
+####b_raseiniai
+124 = { #RASEINIAI
+	culture = lithuanian
+	rite = baltic_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = amber_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = amber_district
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = amber_district
+				level = 2
+			}
+		}
+	}
+
+}
+####b_ariogala
+13420 = { #ARIOGALA
+	holding = none
+}
+####b_jurbarkas
+123 = { #JURBARKAS
+	holding = none
+}
+####b_veliuona
+129 = { #VELIUONA
+	holding = none
+}
+####b_kedainiai
+131 = { #KEDAINIAI
+	holding = none
+}
+###c_scalovia
+####b_ragnit
+120 = { #RAGNIT
+	culture = prussian
+	rite = baltic_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = amber_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = amber_district
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = amber_district
+				level = 2
+			}
+		}
+	}
+
+	1290.1.1 = {
+		rite = roman_rite
+	}
+}
+####b_tilsit
+119 = { #TILSIT
+	holding = none
+}
+###c_memel
+####b_memel
+118 = { #MEMEL
+	culture = lithuanian
+	rite = baltic_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = honey_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = honey_district
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = honey_district
+				level = 2
+			}
+		}
+	}
+
+	1290.1.1 = {
+		rite = roman_rite
+	}
+}
+####b_taurage
+125 = { #TAURAGE
+	holding = none
+}
+####b_karsuva
+13421 = { #KARSUVA
+	holding = none
+}
+###c_palanga
+####b_palanga
+115 = { #PALANGA
+	culture = lithuanian
+	rite = baltic_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = hemp_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = hemp_district
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = hemp_district
+				level = 2
+			}
+		}
+	}
+
+}
+####b_medeniken
+126 = { #MEDENIKEN
+	culture = lithuanian
+	rite = baltic_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = tribal_economy_prestige_district
+			}
+			district = {
+				type = forestry_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = forestry_district
+				level = 4
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = forestry_district
+				level = 4
+				buildings = {
+				}
+			}
+		}
+	}
+}
+####b_kraziai
+13422 = { #KRAZIAI
+	holding = none
+}
+####b_laukuva
+13423 = { #LAUKUVA
+	holding = none
+}
+####b_telsiai
+128 = { #TELSIAI
+	holding = none
+}
+###c_siauliai
+####b_siauliai
+127 = { #SIAULIAI
+	culture = lithuanian
+	rite = baltic_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = amber_district
+			}
+			district = {
+				type = tribal_military_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = amber_district
+			}
+			district = {
+				type = tribal_military_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = amber_district
+				level = 2
+			}
+			district = {
+				type = tribal_military_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+	}
+
+}
+####b_sidabre
+13424 = { #SIDABRE
+	holding = none
+}
+####b_upyte
+132 = { #UPYTE
+	holding = none
+}
+####b_birzai
+152 = { #BIRZAI
+	holding = none
+}
+####b_upmale
+13425 = { #UPMALE
+	holding = none
+}

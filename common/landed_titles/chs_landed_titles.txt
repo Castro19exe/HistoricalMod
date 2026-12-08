@@ -4564,7 +4564,7 @@ e_britannia = {
 
 				b_clifford = {
 					province = 1634
-
+					
 					color = { 110 45 35 }
 				}
 			}

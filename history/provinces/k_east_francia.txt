@@ -701,6 +701,7 @@
 		}
 	}
 	1178.1.1 = {
+		culture = saxon
 		districts = {
 			district = {
 				type = castle_holding_district

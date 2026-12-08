@@ -141,6 +141,8 @@ norman = {
 
 arpitan = {
 	color = { 106 120 227 }
+	created = 862.1.1
+	parents = { south_gallo_roman burgundian }
 	
 	ethos = ethos_communal
 	heritage = heritage_frankish

@@ -1387,7 +1387,6 @@
 ####b_carlisle
 1635 = { #CARLISLE
 	culture = cumbrian
-	rite = roman_rite
 	rite = insular_celtic
 	holding = castle_holding
 
@@ -4548,10 +4547,10 @@
 	}
 
 	1054.7.16 = {
+		culture = anglo_saxon
 		rite = roman_rite
 	}
 	1066.1.1 = {
-		culture = anglo_saxon
 		districts = {
 			district = {
 				type = castle_holding_district
