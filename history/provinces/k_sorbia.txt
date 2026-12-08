@@ -1,0 +1,565 @@
+﻿#k_sorbia
+##d_meissen
+###c_meissen
+####b_meissen
+3027 = { #MEISSEN
+	culture = sorbian
+	religion = slavic_pagan
+	holding = tribal_holding
+
+	968.1.1 = {
+		holding = castle_holding
+	}
+
+	1170.1.1 = {
+		religion = catholic
+	}
+
+}
+####b_radebeul
+3035 = { #RADEBEUL
+
+	holding = none
+
+	1066.1.1 = {
+		holding = church_holding
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_religious_fairs_2
+				}
+			}
+		}
+	}
+}
+####b_grossenhain
+3034 = { #GROSSENHAIN
+	holding = none
+}
+###c_dresden
+####b_dresden
+3030 = { #DRESDEN
+	culture = sorbian
+	religion = slavic_pagan
+	holding = tribal_holding
+
+	968.1.1 = {
+		holding = castle_holding
+	}
+	1066.1.1 = {
+		province_size = 1
+	}
+	1178.1.1 = {
+		religion = catholic
+
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_garrison_2
+				}
+			}
+			district = {
+				type = mine_district
+				level = 2
+			}
+		}
+	}
+}
+####b_bischofswerda
+3033 = { #BISCHOFSWERDA
+	holding = none
+
+	990.1.1 = {
+		holding = city_holding
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+				buildings = {
+					city_magistrate_2
+				}
+			}
+		}
+	}
+}
+####b_freiberg
+3028 = { #FREIBERG
+	holding = none
+	#1162
+}
+###c_wolkenstein
+####b_wolkenstein
+3012 = { #WOLKENSTEIN
+	culture = sorbian
+	religion = slavic_pagan
+	holding = tribal_holding
+
+	968.1.1 = {
+		holding = castle_holding
+	}
+	1170.1.1 = {
+		religion = catholic
+	}
+
+}
+####b_waldenburg
+3013 = { #WALDENBURG
+	holding = none
+
+	1066.1.1 = {
+		holding = city_holding
+	}
+	1170.1.1 = {
+		holding = castle_holding
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_training_grounds_2
+					castle_garrison_2
+				}
+			}
+		}
+	}
+}
+###c_osterland
+####b_eilenburg
+3021 = { #EILENBURG
+	culture = sorbian
+	religion = slavic_pagan
+	holding = tribal_holding
+
+	960.1.1 = {
+		holding = castle_holding
+	}
+	1150.1.1 = {
+		religion = catholic
+	}
+
+}
+####b_colditz
+3015 = { #COLDITZ
+	holding = none
+
+	1046.1.1 = {
+		holding = city_holding
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+				buildings = {
+					city_town_watch_2
+				}
+			}
+		}
+	}
+}
+####b_devin
+3017 = { #DEVIN
+	holding = none
+}
+####b_leisning
+3016 = { #LEISNING
+	holding = none
+}
+###c_naumburg
+####b_naumburg
+3020 = { #NAUMBURG
+	culture = sorbian
+	religion = slavic_pagan
+	holding = tribal_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = tribal_military_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+	}
+	1000.1.1 = {
+		holding = castle_holding
+	}
+	1150.1.1 = {
+		religion = catholic
+	}
+
+}
+####b_altenburg
+3014 = { #ALTENBURG
+	holding = none
+
+	# History
+
+	975.1.1 = {
+		holding = city_holding
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+				buildings = {
+					city_town_market_2
+				}
+			}
+		}
+	}
+}
+###c_vogtland
+####b_reichenbach
+3039 = { #REICHENBACH
+	culture = sorbian
+	religion = slavic_pagan
+	holding = tribal_holding
+
+	1040.1.1 = {
+		holding = castle_holding
+	}
+	1150.1.1 = {
+		religion = catholic
+	}
+
+}
+####b_plauen
+3004 = { #PLAUEN
+	holding = none
+
+	1066.1.1 = {
+		holding = city_holding
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+				buildings = {
+					city_town_watch_2
+				}
+			}
+		}
+	}
+}
+####b_gera
+3038 = { #GERA
+	holding = none
+
+	995.1.1 = {
+		holding = church_holding
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_religious_fairs_2
+				}
+			}
+		}
+	}
+}
+####b_cheb
+2997 = { #CHEB
+	holding = none
+
+	1040.1.1 = {
+		holding = castle_holding
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_great_hall_2
+					castle_court_2
+				}
+			}
+		}
+	}
+}
+####b_rehau
+3001 = { #REHAU
+	holding = none
+}
+###c_cottbus
+####b_cottbus
+3181 = { #COTTBUS
+	culture = sorbian
+	religion = slavic_pagan
+	holding = tribal_holding
+
+	950.1.1 = {
+		holding = castle_holding
+	}
+	1178.1.1 = {
+		religion = catholic
+
+	}
+}
+####b_kamenz
+3141 = { #KAMENZ
+	holding = none
+	#1175 castle
+}
+####b_lubben
+3182 = { #LUBBEN
+	holding = none
+
+	1066.1.1 = {
+		holding = city_holding
+	}
+	1150.1.1 = {
+		holding = castle_holding
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_training_grounds_2
+				}
+			}
+		}
+	}
+}
+###c_gorlitz
+####b_gorlitz
+2980 = { #GORLITZ
+	culture = sorbian
+	religion = slavic_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = tribal_military_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+	}
+	990.1.1 = {
+		holding = castle_holding
+	}
+	1178.1.1 = {
+		religion = catholic
+
+	}
+}
+####b_bautzen
+3032 = { #BAUTZEN
+	holding = none
+
+	1000.1.1 = {
+		holding = city_holding
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+				buildings = {
+					city_town_watch_2
+				}
+			}
+		}
+	}
+}
+####b_spremberg
+3136 = { #SPREMBERG
+	holding = none
+}
+##d_lausitz
+###c_juterbog
+####b_juterbog
+3180 = { #JUTERBOG
+	culture = sorbian
+	religion = slavic_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = tribal_military_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+	}
+	1000.1.1 = {
+		holding = castle_holding
+	}
+	1178.1.1 = {
+		religion = catholic
+
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_court_2
+				}
+			}
+		}
+	}
+
+}
+####b_dahme
+3178 = { #DAHME
+	holding = none
+	#1186
+}
+###c_wittenberg
+####b_wittenberg
+3173 = { #WITTENBERG
+	culture = sorbian
+	religion = slavic_pagan
+	holding = tribal_holding
+
+	975.1.1 = {
+		holding = castle_holding
+	}
+	1150.1.1 = {
+		religion = catholic
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_training_grounds_2
+					castle_court_2
+				}
+			}
+		}
+	}
+
+}
+####b_belizi
+3174 = { #BELIZI
+	holding = none
+}
+###c_brene
+####b_torgau
+3025 = { #TORGAU
+	culture = sorbian
+	religion = slavic_pagan
+	holding = tribal_holding
+
+	950.1.1 = {
+		holding = castle_holding
+	}
+	1178.1.1 = {
+		religion = catholic
+
+	}
+}
+####b_brene
+3175 = { #BRENE
+	holding = none
+
+	1000.1.1 = {
+		holding = city_holding
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+				buildings = {
+					city_local_shrine_2
+				}
+			}
+		}
+	}
+}
+####b_duben
+3024 = { #DUBEN
+	holding = none
+}
+###c_spreewald
+####b_spreewald
+3140 = { #SPREEWALD
+	culture = sorbian
+	religion = slavic_pagan
+	holding = tribal_holding
+
+	929.1.1 = {
+		holding = castle_holding
+	}
+	1178.1.1 = {
+		religion = catholic
+
+	}
+}
+####b_storkow
+3159 = { #STORKOW
+	holding = none
+	#1209
+}
+###c_naumberg
+####b_naumberg
+3143 = { #NAUMBERG
+	culture = sorbian
+	religion = slavic_pagan
+	holding = tribal_holding
+
+	1000.1.1 = {
+		holding = castle_holding
+	}
+	1178.1.1 = {
+		religion = catholic
+
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_court_2
+				}
+			}
+		}
+	}
+}
+####b_forst
+3138 = { #FORST
+	holding = none
+
+	1066.1.1 = {
+		holding = city_holding
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+				buildings = {
+					city_town_market_2
+				}
+			}
+		}
+	}
+}

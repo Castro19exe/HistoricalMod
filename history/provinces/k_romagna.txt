@@ -1,0 +1,3254 @@
+#k_romagna
+##d_romagna
+###c_ravenna
+####b_ravenna
+2546 = { #RAVENNA
+	culture = cisalpine
+	rite = roman_rite
+	holding = castle_holding
+
+	504.1.1 = {
+		special_district_slot = apollinare_nuovo_district
+		districts = {
+			district = {
+				type = apollinare_nuovo_district
+				level = 1
+			}
+		}
+	}
+
+	867.1.1 = {
+		province_size = 4
+		districts = {
+			district = {
+				type = wine_district
+				level = 2
+				buildings = {
+					fishing_villages_1
+				}
+			}
+			district = {
+				type = apollinare_nuovo_district
+				level = 1
+			}
+
+			district = {
+				type = walls_district
+				level = 1
+				buildings = {
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 2
+				buildings = {
+					communal_wells_1
+				}
+			}
+			district = {
+				type = temple_district
+				level = 1
+				buildings = {
+					temple_school_1
+				}
+			}
+		}
+
+	}
+	900.1.1 = {
+		culture = italian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1066.1.1 = {
+		province_size = 4
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_great_hall_2
+				}
+			}
+			district = {
+				type = wine_district
+				level = 3
+				buildings = {
+					millet_fields_1
+					fishing_villages_1
+				}
+			}
+			district = {
+				type = apollinare_nuovo_district
+				level = 1
+			}
+
+			district = {
+				type = walls_district
+				level = 2
+				buildings = {
+					city_watch_2
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 2
+				buildings = {
+					burgage_plots_2
+					communal_wells_1
+				}
+			}
+			district = {
+				type = temple_district
+				level = 2
+				buildings = {
+					temple_school_2
+				}
+			}
+		}
+
+	}
+
+	1178.1.1 = {
+		holding = castle_holding
+		province_size = 4
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_great_hall_2
+				}
+			}
+			district = {
+				type = wine_district
+				level = 4
+				buildings = {
+					millet_fields_2
+					fishing_villages_1
+				}
+			}
+			district = {
+				type = apollinare_nuovo_district
+				level = 1
+			}
+
+			district = {
+				type = walls_district
+				level = 3
+				buildings = {
+					city_watch_2
+					gatehouses_2
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 3
+				buildings = {
+					travellers_inns_2
+					communal_wells_1
+				}
+			}
+		}
+		trade_post = {
+			type = trade_post_location_district
+			level = 2
+			owner = traversari_2 # Pietro Traversari - Ravennate capital
+			buildings = {
+				trade_counting_house_01
+				trade_warehouse_01
+			}
+		}
+
+	}
+
+}
+####b_imola
+2549 = { #IMOLA
+	holding = church_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					roadside_inns_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		holding = castle_holding
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_great_hall_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					roadside_inns_1
+					village_granaries_1
+				}
+			}
+		}
+	}
+
+}
+####b_forli
+2548 = { #FORLI
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				buildings = {
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+				buildings = {
+					city_magistrate_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_magistrate_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+}
+##d_ancona
+###c_rimini
+####b_rimini
+2547 = { #RIMINI
+	culture = italian
+	rite = roman_rite
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = fish_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = fish_district
+				level = 3
+				buildings = {
+					netmakers_2
+				}
+			}
+			district = {
+				type = military_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+		trade_post = {
+			type = trade_post_location_district
+			level = 2
+			owner = 73604 # Mariano Urbini - Riminese capital
+			buildings = {
+				trade_counting_house_01
+				trade_warehouse_01
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_larder_2
+				}
+			}
+			district = {
+				type = fish_district
+				level = 4
+				buildings = {
+					netmakers_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					roadside_inns_1
+				}
+			}
+		}
+	}
+
+}
+##d_romagna
+###c_bologna
+####b_bologna
+2542 = { #BOLOGNA
+	culture = cisalpine
+	rite = roman_rite
+	holding = castle_holding
+	special_district_slot = generic_university_district
+
+	867.1.1 = {
+		province_size = 3
+		districts = {
+			district = {
+				type = wine_district
+				level = 2
+			}
+			district = {
+				type = walls_district
+				level = 1
+				buildings = {
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 1
+				buildings = {
+				}
+			}
+			district = {
+				type = guild_district
+				level = 2
+				buildings = {
+					weavers_guild_1
+				}
+			}
+		}
+
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1066.1.1 = {
+		province_size = 4
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = wine_district
+				level = 3
+				buildings = {
+					seasonal_labor_shared_1
+				}
+			}
+			district = {
+				type = walls_district
+				level = 2
+				buildings = {
+					city_watch_2
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 2
+				buildings = {
+					suburb_2
+				}
+			}
+		}
+
+	}
+	1086.1.1 = {
+		districts = {
+			district = {
+				type = generic_university_district
+				level = 1
+			}
+			district = {
+				type = wine_district
+				level = 3
+				buildings = {
+					seasonal_labor_shared_1
+					cooper_workshop_1
+				}
+			}
+		}
+	}
+	1178.1.1 = {
+		province_size = 5
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_training_grounds_2
+					castle_garrison_2
+				}
+			}
+			district = {
+				type = wine_district
+				level = 6
+				buildings = {
+					cooper_workshop_1
+					seasonal_labor_shared_2
+				}
+			}
+			district = {
+				type = generic_university_district
+				level = 1
+			}
+
+			district = {
+				type = walls_district
+				level = 3
+				buildings = {
+					city_watch_2
+					gatehouses_2
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 3
+				buildings = {
+					foreigners_quarter_2
+				}
+			}
+			district = {
+				type = guild_district
+				level = 3
+				buildings = {
+					guild_parchment_workshop_2
+					guild_textiles_silk_2
+					weavers_guild_1
+				}
+			}
+		}
+		trade_post = {
+			type = trade_post_location_district
+			level = 2
+			owner = asinelli_1 # Pietro Asinelli - Bolognese capital
+			buildings = {
+				trade_counting_house_01
+				trade_cloth_hall_01
+			}
+		}
+
+	}
+
+}
+####b_cona
+2529 = { #CONA
+	holding = none
+}
+####b_monte_sole
+2550 = { #MONTE_SOLE
+	holding = none
+}
+###c_ferrara
+####b_ferrara
+2527 = { #FERRARA
+	culture = cisalpine
+	rite = roman_rite
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = grain_district
+				level = 2
+			}
+			district = {
+				type = military_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1066.1.1 = {
+		province_size = 2
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = grain_district
+				level = 3
+				buildings = {
+					seasonal_labor_shared_1
+				}
+			}
+			district = {
+				type = military_district
+				level = 2
+				buildings = {
+					mustering_grounds_1
+				}
+			}
+		}
+
+	}
+	1178.1.1 = {
+		province_size = 3
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_great_hall_2
+				}
+			}
+			district = {
+				type = grain_district
+				level = 4
+				buildings = {
+					seasonal_labor_shared_1
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 3
+				buildings = {
+					noble_townhouses_2
+				}
+			}
+			district = {
+				type = guild_district
+				level = 3
+				buildings = {
+					guild_carpenters_2
+					weavers_guild_2
+				}
+			}
+		}
+		trade_post = {
+			type = trade_post_location_district
+			level = 2
+			owner = cisalpine0153 # Guido Torelli - Ferrarese capital
+			buildings = {
+				trade_counting_house_01
+				trade_cloth_hall_01
+			}
+		}
+
+	}
+}
+####b_pomposa
+2526 = { #POMPOSA
+	holding = church_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_hospices_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_hospices_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+	
+}
+####b_comacchio
+2528 = { #COMACCHIO
+	holding = city_holding
+	
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+				buildings = {
+					city_local_shrine_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_local_shrine_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+###c_casentino
+####b_modigliana
+2551 = { #MODIGLIANA
+	culture = cisalpine
+	rite = roman_rite
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = stone_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = villages_district
+				buildings = {
+					communal_plantations_1
+				}
+			}
+		}
+	}
+
+	900.1.1 = {
+		culture = italian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = stone_district
+				level = 3
+				buildings = {
+					stone_masons_1
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					roadside_inns_1
+					communal_plantations_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_court_2
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = stone_district
+				level = 4
+				buildings = {
+					stone_masons_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					roadside_inns_1
+					communal_plantations_1
+				}
+			}
+		}
+	}
+
+}
+####b_dovadola
+2553 = { #DOVADOLA
+	holding = church_holding
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_hostels_2
+				}
+			}
+		}
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_hostels_2
+				}
+			}
+		}
+	}
+}
+##d_ancona
+###c_urbino
+####b_montefeltro
+2552 = { #MONTEFELTRO
+	holding = none
+}
+##d_ancona
+###c_ancona
+####b_ancona
+2594 = { #ANCONA
+	culture = italian
+	rite = roman_rite
+	holding = castle_holding
+
+	867.1.1 = {
+		province_size = 2
+		districts = {
+			district = {
+				type = fish_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				buildings = {
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1066.1.1 = {
+		province_size = 3
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = fish_district
+				level = 3
+				buildings = {
+					netmakers_2
+				}
+			}
+			district = {
+				type = walls_district
+				level = 2
+				buildings = {
+					ramparts_1
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 2
+				buildings = {
+					communal_wells_1
+				}
+			}
+		}
+		trade_post = {
+			type = trade_post_location_district
+			level = 2
+			owner = 73492 # Giacinto Anconitano - Anconitan capital
+			buildings = {
+				trade_counting_house_01
+				trade_warehouse_01
+			}
+		}
+
+	}
+	1178.1.1 = {
+		province_size = 3
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_garrison_2
+				}
+			}
+			district = {
+				type = fish_district
+				level = 4
+				buildings = {
+					fish_saltery_2
+				}
+			}
+			district = {
+				type = walls_district
+				level = 2
+				buildings = {
+					ramparts_1
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 2
+				buildings = {
+					communal_wells_1
+				}
+			}
+		}
+		trade_post = {
+			type = trade_post_location_district
+			level = 2
+			owner = cisalpine0140 # Guglielmo Adelardi - Anconitan capital
+			buildings = {
+				trade_counting_house_01
+				trade_warehouse_01
+			}
+		}
+
+	}
+}
+###c_urbino
+####b_cagli
+2583 = { #CAGLI
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+				buildings = {
+					city_town_watch_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_town_watch_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+###c_civitas_castelli
+####b_gubbio
+2582 = { #GUBBIO
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+				buildings = {
+					city_magistrate_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_magistrate_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+###c_ancona
+####b_camerino
+2587 = { #CAMERINO
+	holding = none
+}
+###c_urbino
+####b_urbino
+2555 = { #URBINO
+	culture = italian
+	rite = roman_rite
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = forestry_district
+				level = 3
+				buildings = {
+					charcoal_production_2
+				}
+			}
+			district = {
+				type = military_district
+				level = 2
+				buildings = {
+					mustering_grounds_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = forestry_district
+				level = 4
+				buildings = {
+					charcoal_production_2
+				}
+			}
+			district = {
+				type = military_district
+				level = 3
+				buildings = {
+					mustering_grounds_1
+					archery_ranges_1
+				}
+			}
+		}
+	}
+	
+}
+###c_civitas_castelli
+####b_civitas_castelli
+2584 = { #CIVITAS_CASTELLI (Citta di Castello)
+	culture = italian
+	rite = roman_rite
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = wool_district
+				level = 2
+			}
+			district = {
+				type = military_district
+				buildings = {
+				}
+			}
+		}
+	}
+	
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = wool_district
+				level = 3
+				buildings = {
+					textiles_wool_building_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = wool_district
+				level = 4
+				buildings = {
+					seasonal_labor_shared_1
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+###c_rimini
+####b_pesaro
+2556 = { #PESARO
+	holding = none
+}
+###c_fermo
+####b_fermo
+2598 = { #FERMO
+	culture = italian
+	rite = roman_rite
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = stone_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = stone_district
+				level = 3
+				buildings = {
+					stone_masons_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = stone_district
+				level = 4
+				buildings = {
+					stone_masons_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_ascoli_piceno
+2597 = { #ASCOLI_PICENO
+	holding = church_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_hospices_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_hospices_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+###c_ancona
+####b_macerata
+2599 = { #MACERATA
+	holding = none
+}
+##d_spoleto
+###c_spoleto
+####b_spoleto
+2585 = { #SPOLETO
+	culture = italian
+	rite = roman_rite
+	holding = castle_holding
+
+	867.1.1 = {
+		province_size = 2
+		districts = {
+			district = {
+				type = wool_district
+				level = 2
+			}
+			district = {
+				type = walls_district
+				level = 1
+				buildings = {
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1066.1.1 = {
+		province_size = 2
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = wool_district
+				level = 3
+				buildings = {
+					textiles_wool_building_2
+				}
+			}
+			district = {
+				type = walls_district
+				level = 2
+				buildings = {
+					ramparts_1
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 2
+				buildings = {
+					communal_wells_2
+				}
+			}
+		}
+
+	}
+	1178.1.1 = {
+		province_size = 2
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_great_hall_2
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = wool_district
+				level = 4
+				buildings = {
+					textiles_wool_building_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					roadside_inns_1
+					communal_woodland_1
+				}
+			}
+		}
+
+	}
+}
+####b_assissi
+2581 = { #ASSISSI
+	holding = none
+}
+####b_terni
+2586 = { #TERNI
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = guild_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+				buildings = {
+					city_magistrate_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_magistrate_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+###c_orvieto
+####b_orvieto
+2568 = { #ORVIETO
+	culture = italian
+	rite = roman_rite
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = horses_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = horses_district
+				level = 3
+				buildings = {
+					horse_studfarm_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					roadside_inns_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		province_size = 1
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_great_hall_2
+				}
+			}
+			district = {
+				type = horses_district
+				level = 4
+				buildings = {
+					horse_studfarm_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					roadside_inns_1
+				}
+			}
+		}
+		trade_post = {
+			type = trade_post_location_district
+			level = 2
+			owner = monaldeschi_1 # Pietro Monaldeschi - Orvietan capital
+			buildings = {
+				trade_counting_house_01
+				trade_cloth_hall_01
+			}
+		}
+
+	}
+}
+####b_perugia
+2566 = { #PERUGIA
+	holding = church_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_reliquary_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		province_size = 1
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_reliquary_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+
+	}
+}
+###c_teramo
+####b_teramo
+2596 = { #TERAMO
+	culture = italian
+	rite = roman_rite
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = stone_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = stone_district
+				level = 3
+				buildings = {
+					stone_masons_2
+				}
+			}
+			district = {
+				type = military_district
+				level = 2
+				buildings = {
+					mustering_grounds_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_court_2
+				}
+			}
+			district = {
+				type = stone_district
+				level = 4
+				buildings = {
+					stone_masons_2
+				}
+			}
+			district = {
+				type = military_district
+				level = 3
+				buildings = {
+					archery_ranges_1
+					militia_camps_1
+				}
+			}
+		}
+	}
+
+}
+###c_abruzzi
+####b_rieti
+2588 = { #RIETI
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+				buildings = {
+					city_magistrate_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_magistrate_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+###c_teate
+####b_lanciano
+2604 = { #LANCIANO
+	culture = lombard
+	rite = roman_rite
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = cattle_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1022.1.1 = {
+		culture = sicilian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = cattle_district
+				level = 3
+				buildings = {
+					butchery_2
+				}
+			}
+			district = {
+				type = military_district
+				level = 2
+				buildings = {
+					armorer_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_great_hall_2
+				}
+			}
+			district = {
+				type = cattle_district
+				level = 4
+				buildings = {
+					tallow_rendering_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_cluieli
+2603 = { #CLUIELI
+	holding = none
+}
+####b_agnone
+8759 = { #AGNONE
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				buildings = {
+					village_butcher_1
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+				buildings = {
+					city_magistrate_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					market_fairs_1
+					village_butcher_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_magistrate_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					communal_plantations_1
+					village_butcher_1
+				}
+			}
+		}
+	}
+
+}
+###c_abruzzi
+####b_avezzano
+2600 = { #AVEZZANO
+culture = lombard
+	rite = roman_rite
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = oil_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1022.1.1 = {
+		culture = sicilian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = oil_district
+				level = 3
+				buildings = {
+					oil_soapworks_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_garrison_2
+				}
+			}
+			district = {
+				type = oil_district
+				level = 4
+				buildings = {
+					oil_soapworks_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+###c_teramo
+####b_atri
+2595 = { #ATRI
+	holding = church_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				buildings = {
+					communal_plantations_1
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_religious_fairs_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					communal_plantations_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_religious_fairs_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					communal_plantations_1
+				}
+			}
+		}
+	}
+
+}
+##d_latium
+###c_roma_urbs
+####b_roma
+2575 = { #ROMA
+	culture = italian
+	rite = roman_rite
+	holding = castle_holding
+	#
+	districts = {
+		district = {
+			type = the_colosseum_01_district
+			level = 1
+		}
+	}
+
+	867.1.1 = {
+		province_size = 5
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = millet_district
+				level = 2
+				buildings = {
+					seasonal_labor_shared_1
+				}
+			}
+			district = {
+				type = the_colosseum_01_district
+				level = 1
+			}
+
+			district = {
+				type = walls_district
+				level = 1
+				buildings = {
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 2
+				buildings = {
+					communal_wells_1
+				}
+			}
+			district = {
+				type = patrician_district
+				level = 1
+			}
+			district = {
+				type = guild_district
+				level = 1
+				buildings = {
+					guild_butchery_1
+				}
+			}
+		}
+
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1066.1.1 = {
+		province_size = 5
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = millet_district
+				level = 4
+				buildings = {
+					double_cropping_2
+					seasonal_labor_shared_1
+				}
+			}
+			district = {
+				type = the_colosseum_01_district
+				level = 1
+			}
+
+			district = {
+				type = walls_district
+				level = 2
+				buildings = {
+					city_watch_2
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 2
+				buildings = {
+					burgage_plots_2
+					travellers_inns_2
+				}
+			}
+			district = {
+				type = patrician_district
+				level = 2
+				buildings = {
+					fine_tailors_2
+					confraternity_hall_2
+				}
+			}
+		}
+		trade_post = {
+			type = trade_post_location_district
+			level = 2
+			owner = frangipani_11 # Cencio Frangipani - Roman commune capital
+			buildings = {
+				trade_counting_house_01
+				trade_cloth_hall_01
+			}
+		}
+
+	}
+	1178.1.1 = {
+		province_size = 5
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_court_2
+					castle_citadel_2
+				}
+			}
+			district = {
+				type = millet_district
+				level = 6
+				buildings = {
+					double_cropping_2
+					fodder_stores_2
+					seasonal_labor_shared_1
+				}
+			}
+			district = {
+				type = the_colosseum_01_district
+				level = 1
+			}
+
+			district = {
+				type = walls_district
+				level = 3
+				buildings = {
+					city_watch_2
+					gatehouses_2
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 3
+				buildings = {
+					travellers_inns_2
+					burgage_plots_2
+					noble_townhouses_2
+				}
+			}
+			district = {
+				type = patrician_district
+				level = 3
+				buildings = {
+					fine_tailors_2
+					confraternity_hall_2
+				}
+			}
+		}
+		trade_post = {
+			type = trade_post_location_district
+			level = 2
+			owner = frangipani_19 # Oddone Frangipani - Roman commune capital
+			buildings = {
+				trade_counting_house_01
+				trade_cloth_hall_01
+			}
+		}
+
+	}
+}
+####b_ostia
+2576 = { #OSTIA
+	holding = city_holding
+	special_district_slot = pam_lateran_basilica_01_district
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+	
+	
+}
+###c_roma
+####b_vaticano
+2577 = { #VATICANO
+culture = italian
+	rite = roman_rite
+	holding = castle_holding
+	districts = {
+		district = {
+			type = holy_site_st_peters_basilica_01_district
+			level = 1
+		}
+		district = {
+			type = aurelian_walls_01_district
+			level = 1
+		}
+	} # Represents Old St. Peter's Basilica, started in early 4th century.
+
+	867.1.1 = {
+		province_size = 3
+		districts = {
+			district = {
+				type = grain_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = holy_site_st_peters_basilica_01_district
+				level = 1
+			}
+			district = {
+				type = aurelian_walls_01_district
+				level = 1
+			}
+
+			district = {
+				type = urban_housing_district
+				level = 1
+				buildings = {
+				}
+			}
+			district = {
+				type = walls_district
+				level = 1
+				buildings = {
+				}
+			}
+			district = {
+				type = temple_district
+				buildings = {
+					temple_school_1
+				}
+			}
+		}
+
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1066.1.1 = {
+		province_size = 3
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_court_2
+				}
+			}
+			district = {
+				type = grain_district
+				level = 4
+				buildings = {
+					beer_brewery_4
+				}
+			}
+			district = {
+				type = holy_site_st_peters_basilica_01_district
+				level = 1
+			}
+			district = {
+				type = aurelian_walls_01_district
+				level = 1
+			}
+
+			district = {
+				type = walls_district
+				level = 2
+				buildings = {
+					ramparts_1
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 2
+				buildings = {
+					civic_projects_2
+					suburb_2
+				}
+			}
+			district = {
+				type = temple_district
+				level = 2
+				buildings = {
+					temple_school_2
+					sacristy_2
+				}
+			}
+		}
+
+	}
+	1178.1.1 = {
+		province_size = 3
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_court_2
+					castle_great_hall_2
+				}
+			}
+			district = {
+				type = grain_district
+				level = 6
+				buildings = {
+					beer_brewery_2
+				}
+			}
+			district = {
+				type = holy_site_st_peters_basilica_01_district
+				level = 1
+			}
+			district = {
+				type = aurelian_walls_01_district
+				level = 1
+			}
+
+			district = {
+				type = urban_housing_district
+				level = 3
+				buildings = {
+					suburb_2
+					civic_projects_2
+					travellers_inns_2
+				}
+			}
+			district = {
+				type = walls_district
+				level = 3
+				buildings = {
+					ramparts_2
+					moats_2
+				}
+			}
+			district = {
+				type = temple_district
+				level = 3
+				buildings = {
+					temple_school_2
+					sacristy_2
+					charities_2
+				}
+			}
+		}
+
+	}
+}
+####b_palo
+2578 = { #PALO
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+				buildings = {
+					city_town_market_2
+				}
+			}
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_town_market_2
+					city_council_hall_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_town_market_2
+					city_council_hall_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_paterno
+2574 = { #PATERNO
+	holding = church_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					village_butcher_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_hostels_2
+					temple_reliquary_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					village_butcher_1
+					local_bailiffs_1
+				}
+			}
+		}
+	}
+
+}
+###c_roma_urbs
+####b_farfa
+2579 = { #FARFA
+	holding = church_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_hospices_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_hospices_2
+					temple_religious_fairs_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+###c_viterbo
+####b_viterbo
+2572 = { #VITERBO
+	culture = italian
+	rite = roman_rite
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = grain_district
+				level = 2
+			}
+			district = {
+				type = military_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = grain_district
+				level = 3
+				buildings = {
+					beer_brewery_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					castello_2
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		province_size = 2
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_great_hall_2
+					castle_larder_2
+				}
+			}
+			district = {
+				type = grain_district
+				level = 5
+				buildings = {
+					beer_brewery_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+
+	}
+}
+###c_roma
+####b_sutri
+2573 = { #SUTRI
+	holding = church_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				buildings = {
+					farming_fields_1
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_hospices_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					farming_fields_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_hospices_2
+					temple_hostels_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					farming_fields_1
+				}
+			}
+		}
+	}
+
+}
+###c_viterbo
+####b_civitavecchia
+2571 = { #CIVITAVECCHIA
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+				buildings = {
+					city_town_watch_2
+				}
+			}
+			district = {
+				type = villages_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+				buildings = {
+					city_town_watch_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_town_watch_2
+					city_magistrate_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					village_granaries_1
+					village_butcher_1
+				}
+			}
+		}
+	}
+
+}
+###c_segni
+####b_palestrina
+2589 = { #PALESTRINA
+	rite = roman_rite
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = guild_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					roadside_inns_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_citadel_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					roadside_inns_1
+				}
+			}
+		}
+	}
+
+}
+###c_tuscolo
+####b_velletri
+2590 = { #VELLETRI
+	culture = italian
+	rite = roman_rite
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = oil_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = oil_district
+				level = 3
+				buildings = {
+					oil_soapworks_2
+				}
+			}
+			district = {
+				type = military_district
+				level = 2
+				buildings = {
+					mustering_grounds_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_training_grounds_2
+					castle_garrison_2
+				}
+			}
+			district = {
+				type = oil_district
+				level = 5
+				buildings = {
+					cooper_workshop_1
+					oil_soapworks_2
+				}
+			}
+			district = {
+				type = military_district
+				level = 3
+				buildings = {
+					militia_camps_1
+					armorer_1
+				}
+			}
+		}
+	}
+
+}
+###c_segni
+####b_segni
+2591 = { #SEGNI
+	culture = italian
+	rite = roman_rite
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = cattle_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = cattle_district
+				level = 3
+				buildings = {
+					tallow_rendering_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					village_butcher_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_court_2
+				}
+			}
+			district = {
+				type = cattle_district
+				level = 5
+				buildings = {
+					butchery_2
+					tallow_rendering_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					village_butcher_1
+				}
+			}
+		}
+	}
+
+}
+#k_sicily
+##d_capua
+###c_gaeta
+####b_fondi
+2592 = { #FONDI
+	holding = church_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_religious_fairs_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_religious_fairs_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+#k_romagna
+##d_spoleto
+###c_spoleto
+####b_narni
+13295 = {
+	holding = church_holding
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_reliquary_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_reliquary_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+###c_teramo
+####b_aquila
+13296 = {
+	holding = city_holding
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+				buildings = {
+					city_town_market_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					roadside_inns_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_town_market_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					roadside_inns_1
+				}
+			}
+		}
+	}
+
+}
+###c_abruzzi
+####b_subiaco
+13297 = {
+	holding = church_holding
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_hospices_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_hospices_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+##d_latium
+###c_tuscolo
+####b_terracina
+13298 = {
+	holding = city_holding
+	867.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+				buildings = {
+					city_town_market_2
+				}
+			}
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+				buildings = {
+					city_town_market_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					communal_plantations_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_town_market_2
+					city_council_hall_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+###c_segni
+####b_frosinone
+13299 = {
+	holding = church_holding
+	867.1.1 = {
+		province_size = 2
+		districts = {
+			district = {
+				type = villages_district
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+
+	}
+	1066.1.1 = {
+		holding = city_holding
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+				buildings = {
+					city_magistrate_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					market_fairs_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_magistrate_2
+					city_council_hall_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					market_fairs_1
+					local_bailiffs_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+}
+###c_tuscolo
+####b_sermoneta
+13300 = {
+	holding = church_holding
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				buildings = {
+					communal_plantations_1
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_hostels_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					communal_plantations_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_hostels_2
+					temple_reliquary_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					communal_plantations_1
+				}
+			}
+		}
+	}
+
+}

@@ -118,7 +118,7 @@ castilian = {
 }
 
 catalan = {
-	color = { 217 196 154 }
+	color = { 154 202 217 }
 	created = 800.1.1
 	parents = { south_gallo_roman visigothic }
 

@@ -297,6 +297,7 @@ armored_footmen = {
 	}
 
 	illustration = { trigger = { should_use_asian_maa_graphics = yes } reference = heavy_infantry_asia }
+	illustration = { trigger = { should_use_asian_maa_graphics = yes } reference = heavy_infantry_asia }
 	illustration = { trigger = { should_use_japanese_maa_graphics = yes } reference = heavy_infantry_japanese }
 	illustration = { trigger = { should_use_byzantine_maa_graphics = yes } reference = heavy_infantry_byzantine }
 	illustration = { trigger = { should_use_mena_maa_graphics = yes } reference = heavy_infantry_mena }

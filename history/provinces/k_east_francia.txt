@@ -3,7 +3,7 @@
 ###c_dessau
 ####b_dessau
 3023 = { #DESSAU
-	culture = polabian
+	culture = sorbian
 	rite = slavic_pagan
 	holding = tribal_holding
 
@@ -284,9 +284,6 @@
 		}
 
 	}
-	937.1.1 = {
-		culture = saxon
-	}
 	1054.7.16 = {
 		rite = roman_rite
 	}
@@ -325,6 +322,7 @@
 
 	}
 	1178.1.1 = {
+		culture = saxon
 		province_size = 4
 		districts = {
 			district = {
@@ -2706,6 +2704,7 @@
 		rite = roman_rite
 	}
 	1066.1.1 = {
+		culture = saxon
 		districts = {
 			district = {
 				type = castle_holding_district
@@ -2801,7 +2800,7 @@
 ###c_stendal
 ####b_stendal
 2900 = { #STENDAL
-	culture = polabian
+	culture = sorbian
 	rite = carolingian_christianity
 	holding = castle_holding
 
@@ -2846,11 +2845,8 @@
 		}
 	}
 
-	1120.1.1 = {
-		culture = saxon
-	}
-
 	1178.1.1 = {
+		culture = saxon
 		districts = {
 			district = {
 				type = castle_holding_district
@@ -2933,7 +2929,7 @@
 ###c_meissen
 ####b_meissen
 3027 = { #MEISSEN
-	culture = polabian
+	culture = sorbian
 	rite = slavic_pagan
 	holding = tribal_holding
 
@@ -2973,7 +2969,6 @@
 	}
 
 	1170.1.1 = {
-		culture = franconian
 		rite = roman_rite
 	}
 
@@ -3162,7 +3157,7 @@
 ###c_wolkenstein
 ####b_wolkenstein
 3012 = { #WOLKENSTEIN
-	culture = polabian
+	culture = sorbian
 	rite = slavic_pagan
 	holding = tribal_holding
 
@@ -3200,7 +3195,6 @@
 	}
 
 	1170.1.1 = {
-		culture = franconian
 		rite = roman_rite
 	}
 
@@ -3275,7 +3269,7 @@
 ###c_osterland
 ####b_eilenburg
 3021 = { #EILENBURG
-	culture = polabian
+	culture = sorbian
 	rite = slavic_pagan
 	holding = tribal_holding
 
@@ -3316,7 +3310,6 @@
 	}
 
 	1150.1.1 = {
-		culture = franconian
 		rite = roman_rite
 	}
 
@@ -3393,7 +3386,7 @@
 ###c_naumburg
 ####b_naumburg
 3020 = { #NAUMBURG
-	culture = polabian
+	culture = sorbian
 	rite = slavic_pagan
 	holding = tribal_holding
 
@@ -3431,7 +3424,6 @@
 	}
 
 	1150.1.1 = {
-		culture = franconian
 		rite = roman_rite
 	}
 
@@ -3890,7 +3882,7 @@
 ###c_juterbog
 ####b_juterbog
 3180 = { #JUTERBOG
-	culture = polabian
+	culture = sorbian
 	rite = slavic_pagan
 	holding = tribal_holding
 
@@ -3921,10 +3913,6 @@
 				level = 2
 			}
 		}
-	}
-
-	1174.1.1 = {
-		culture = saxon
 	}
 
 	1178.1.1 = {
@@ -4060,7 +4048,7 @@
 }
 ####b_torgau
 3025 = { #TORGAU
-	culture = polabian
+	culture = sorbian
 	rite = slavic_pagan
 	holding = tribal_holding
 
@@ -4092,9 +4080,6 @@
 		}
 	}
 
-	1150.1.1 = {
-		culture = saxon
-	}
 	1178.1.1 = {
 		rite = roman_rite
 
@@ -4985,10 +4970,6 @@
 				}
 			}
 		}
-	}
-
-	1120.1.1 = {
-		culture = franconian
 	}
 
 	1178.1.1 = {

@@ -1,0 +1,6563 @@
+#k_hungary
+##d_visegrad
+###c_visegrad
+####b_visegrad_hun
+3803 = { #VISEGRAD_HUN
+	culture = avar
+	rite = tengri_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = cattle_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				buildings = {
+				}
+			}
+		}
+	}
+	
+	890.1.1 = {
+		rite = roman_rite
+	}
+	935.1.1 = {
+		holding = castle_holding
+		#Date used to switch ti feudal_government in title history
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = cattle_district
+				level = 2
+			}
+			district = {
+				type = urban_housing_district
+				level = 2
+				buildings = {
+					communal_wells_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		province_size = 2
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_training_grounds_2
+					castle_citadel_2
+				}
+			}
+			district = {
+				type = cattle_district
+				level = 6
+				buildings = {
+					seasonal_labor_shared_1
+					butchery_1
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 3
+			}
+		}
+
+	}
+
+}
+####b_pest
+522 = { #PEST (1st mention as Pest in 1148)
+	holding = none
+	
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		province_size = 2
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+			district = {
+				type = religious_community_district
+				level = 1
+			}
+		}
+
+	}
+	1148.1.1 = {
+		holding = city_holding
+	}
+	1178.1.1 = {
+		province_size = 3
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_town_market_2
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 3
+				buildings = {
+					burgage_plots_2
+					foreigners_quarter_1
+				}
+			}
+			district = {
+				type = temple_district
+				level = 3
+			}
+		}
+
+	}
+}
+####b_cegled
+3802 = { #CEGLED (inhabited for a long time but 1st mention in 1290; presence of settlements dating to the Arpad era)
+	holding = none
+	
+	1060.1.1 = {
+		holding = city_holding
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_local_shrine_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_kecskemet
+3804 = { #KECSKEMET
+	holding = none
+	#Small villages in XIIIth
+}
+###c_komarom
+####b_komarom
+3809 = { #KOMAROM
+	culture = slovien
+	rite = slavic_pagan
+	holding = tribal_holding
+
+	830.1.1 = {
+		rite = roman_rite
+	}
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = grain_district
+			}
+		}
+	}
+
+	935.1.1 = {
+		holding = castle_holding
+		#Date used to switch to feudal_government in title history
+	}
+	1000.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = grain_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_garrison_2
+					castle_larder_2
+				}
+			}
+			district = {
+				type = grain_district
+				level = 6
+				buildings = {
+					seasonal_labor_shared_1
+					beer_brewery_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+}
+####b_batorkeszi
+3916 = { #BATORKESZI (1st mention in 1156 but already occupied by avars; set as city in 1000 when culture changes to hungarian)
+	holding = none
+
+	
+	1000.1.1 = {
+		holding = city_holding
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_local_shrine_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+###c_esztergom
+####b_esztergom
+3808 = { #ESZTERGOM
+	culture = slovien
+	rite = slavic_pagan
+	holding = tribal_holding
+
+	830.1.1 = {
+		rite = roman_rite
+	}
+
+	867.1.1 = {
+		province_size = 2
+		districts = {
+			district = {
+				type = grain_district
+				level = 2
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				buildings = {
+				}
+			}
+		}
+
+	}
+	935.1.1 = {
+		holding = castle_holding
+		#Date used to switch to feudal_government in title history
+	}
+	1000.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1066.1.1 = {
+		province_size = 4
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = grain_district
+				level = 3
+				buildings = {
+					beer_brewery_2
+				}
+			}
+			district = {
+				type = walls_district
+				level = 2
+				buildings = {
+					city_watch_2
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 2
+				buildings = {
+					travellers_inns_2
+				}
+			}
+		}
+
+	}
+	1178.1.1 = {
+		province_size = 4
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_garrison_2
+					castle_court_2
+				}
+			}
+			district = {
+				type = grain_district
+				level = 6
+				buildings = {
+					seasonal_labor_shared_1
+					cooper_workshop_1
+				}
+			}
+			district = {
+				type = walls_district
+				level = 3
+				buildings = {
+					city_watch_2
+					gatehouses_2
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 3
+				buildings = {
+					burgage_plots_2
+				}
+			}
+		}
+
+	}
+
+}
+####b_beny
+3976 = { #BENY (1st mention in 1135; Roman fortress long before that)
+	holding = none
+}
+###c_szekesfehervar
+####b_szekesfehervar
+3805 = { #SZEKESFEHERVAR
+	culture = avar
+	rite = tengri_pagan
+	holding = tribal_holding
+
+	830.1.1 = {
+		rite = roman_rite
+	}
+
+	867.1.1 = {
+		province_size = 2
+		districts = {
+			district = {
+				type = grain_district
+			}
+		}
+
+	}
+	935.1.1 = {
+		holding = castle_holding
+		#Date used to switch to feudal_government in title history
+	}
+	1000.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1066.1.1 = {
+		province_size = 3
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = grain_district
+				level = 2
+			}
+			district = {
+				type = walls_district
+				level = 2
+				buildings = {
+					ramparts_1
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 2
+				buildings = {
+					burgage_plots_2
+				}
+			}
+		}
+
+	}
+	1178.1.1 = {
+		province_size = 4
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_great_hall_2
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = grain_district
+				level = 6
+				buildings = {
+					minor_forestry_2
+				}
+			}
+			district = {
+				type = walls_district
+				level = 3
+				buildings = {
+					city_watch_2
+					gatehouses_2
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 3
+				buildings = {
+					burgage_plots_2
+				}
+			}
+		}
+
+	}
+
+}
+####b_csakvar
+3806 = { #CSAKVAR (Unclear. inhabited during roman times, but it's fairly fuzzy after that)
+	holding = none
+}
+####b_kalocsa
+3807 = { #KALOCSA (church built there in early XIth ; old city in general)
+	holding = none
+	
+	1010.1.1 = {
+		holding = church_holding
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_hostels_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+###c_hewes
+####b_hewes
+523 = { #HEWES
+	culture = avar
+	rite = tengri_pagan
+	holding = tribal_holding
+	
+867.1.1 = {
+		districts = {
+			district = {
+				type = grain_district
+			}
+		}
+	}
+
+	900.1.1 = {
+		rite = roman_rite
+	}
+	935.1.1 = {
+		holding = castle_holding
+		#Date used to switch to feudal_government in title history
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = grain_district
+				level = 2
+			}
+			district = {
+				type = urban_housing_district
+				level = 2
+				buildings = {
+					communal_wells_1
+				}
+			}
+			district = {
+				type = walls_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_garrison_2
+					castle_great_hall_2
+				}
+			}
+			district = {
+				type = grain_district
+				level = 6
+				buildings = {
+					beer_brewery_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+}
+####b_tur
+3867 = { #TUR
+	holding = none
+}
+####b_szolnok
+3868 = { #SZOLNOK (notably inhabited by avars and other indigenous people)
+	holding = none
+	
+	950.1.1 = {
+		holding = city_holding
+		#set as city_holding when culture changes to hungarian
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					farming_fields_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_magistrate_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					farming_fields_1
+				}
+			}
+		}
+	}
+
+}
+####b_gyongospata
+3869 = { #GYONGOSPATA (castle built by hungarians in the Xth century)
+	holding = none
+	
+	950.1.1 = {
+		holding = castle_holding
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_great_hall_2
+					castle_citadel_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+	
+}
+####b_eger
+3948 = { #EGER
+	holding = none
+}
+##d_somogy
+###c_somogy
+####b_somogyvar
+3835 = { #SOMOGYVAR
+	culture = slovien
+	rite = slavic_pagan
+	holding = tribal_holding
+
+	830.1.1 = {
+		rite = roman_rite
+	}
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = honey_district
+			}
+		}
+	}
+
+	935.1.1 = {
+		holding = castle_holding
+		#Date used to switch to feudal_government in title history
+	}
+	1000.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = honey_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_court_2
+					castle_citadel_2
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = honey_district
+				level = 6
+				buildings = {
+					fishing_villages_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+}
+####b_kaposvar
+3836 = { #KAPOSVAR (inhabited consistently for a long time; 1st official mention in 1009 as Kapos)
+	holding = none
+	
+	935.1.1 = {
+		holding = city_holding
+		#Date used to switch ti feudal_government in title history
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_town_watch_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_csurgo
+3837 = { #CSURGO (1st mention in 1019, village donated to monks)
+	holding = none
+	
+	1019.1.1 = {
+		holding = church_holding
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_hospices_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_szigetvar
+3838 = { #SZIGETVAR (1st mention in XIVth)
+	holding = none
+}
+###c_kolon
+####b_kolon
+3827 = { #KOLON
+	culture = slovien
+	rite = slavic_pagan
+	holding = tribal_holding
+
+	830.1.1 = {
+		rite = roman_rite
+	}
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = wine_district
+			}
+		}
+	}
+
+	935.1.1 = {
+		holding = castle_holding
+		#Date used to switch to feudal_government in title history
+	}
+	1000.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = wine_district
+				level = 2
+			}
+			district = {
+				type = military_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_training_grounds_2
+					castle_citadel_2
+				}
+			}
+			district = {
+				type = wine_district
+				level = 6
+				buildings = {
+					seasonal_labor_shared_1
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_egerszeg
+3828 = { #EGERSZEG (1st mention in XIIIth, but somewhat inhabited before)
+	holding = none
+	
+	1066.1.1 = {
+		holding = city_holding
+		#Set as city_holding in 1066 to have a 2nd pre-built holding in the county
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_town_market_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_letenye
+3829 = { #LETENYE (1st mention in XIVth)
+	holding = none
+}
+###c_tolna
+####b_tolna
+3839 = { #TOLNA
+	culture = avar
+	rite = tengri_pagan
+	holding = tribal_holding
+
+	830.1.1 = {
+		rite = roman_rite
+	}
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+				level = 2
+			}
+		}
+	}
+
+	935.1.1 = {
+		holding = castle_holding
+		#Date used to switch to feudal_government in title history
+	}
+	1000.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = forestry_district
+				level = 4
+				buildings = {
+					charcoal_production_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_training_grounds_2
+					castle_great_hall_2
+				}
+			}
+			district = {
+				type = forestry_district
+				level = 6
+				buildings = {
+					sheep_pastures_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+}
+####b_simontornya
+3840 = { #SIMONTORNYA
+	holding = none
+}
+####b_dombovar
+3841 = { #DOMBOVAR (Used by romans, inhabited by hungarians, fortifications existed in the XIIth already)
+	holding = none
+	
+	935.1.1 = {
+		holding = city_holding
+		#Set as city as it seems it was populated enough, and we have a 2nd pre-built holding in the county
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_magistrate_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+###c_baranya
+####b_baranyavar
+3842 = { #BARANYAVAR
+	culture = avar
+	rite = tengri_pagan
+	holding = tribal_holding
+
+	830.1.1 = {
+		rite = roman_rite
+	}
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = cattle_district
+			}
+		}
+	}
+
+	935.1.1 = {
+		holding = castle_holding
+		#Date used to switch to feudal_government in title history
+	}
+	1000.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = cattle_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_great_hall_2
+					castle_garrison_2
+				}
+			}
+			district = {
+				type = cattle_district
+				level = 6
+				buildings = {
+					seasonal_labor_shared_1
+					minor_grain_farms_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_siklos
+3843 = { #SIKLOS (Market town some time in the Middle Ages)
+	holding = none
+}
+####b_pecs
+3844 = { #PECS (Old and important city)
+	holding = none
+	
+	867.1.1 = {
+		province_size = 2
+	}
+	935.1.1 = {
+		holding = castle_holding
+	}
+	1066.1.1 = {
+		province_size = 3
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = urban_housing_district
+				level = 2
+				buildings = {
+					suburb_2
+				}
+			}
+		}
+
+	}
+	1178.1.1 = {
+		province_size = 3
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_training_grounds_2
+					castle_citadel_2
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 3
+				buildings = {
+					burgage_plots_2
+				}
+			}
+			district = {
+				type = market_district
+				level = 3
+				buildings = {
+					day_market_2
+					merchant_lodging_houses_1
+				}
+			}
+		}
+
+	}
+}
+####b_mohacs
+3845 = { #MOHACS (1st mention in 1093, however already a proper settlement of the avars)
+	holding = none
+	
+	1066.1.1 = {
+		holding = church_holding
+		#was donated to the bishop of Pecs, so we can set it as church_holding
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					communal_woodland_1
+				}
+			}
+		}
+
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_hospices_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					communal_woodland_1
+				}
+			}
+		}
+	}
+
+}
+##d_nyitra
+###c_nyitra
+####b_nyitra
+3831 = { #NYITRA
+	culture = slovien
+	rite = slavic_pagan
+	holding = castle_holding
+
+	867.1.1 = {
+		province_size = 2
+		districts = {
+			district = {
+				type = grain_district
+				level = 2
+			}
+			district = {
+				type = military_district
+				buildings = {
+				}
+			}
+		}
+
+	}
+	875.1.1 = {
+		rite = roman_rite
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1066.1.1 = {
+		province_size = 2
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = grain_district
+				level = 3
+				buildings = {
+					beer_brewery_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+
+	}
+	1178.1.1 = {
+		province_size = 3
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_training_grounds_2
+					castle_great_hall_2
+				}
+			}
+			district = {
+				type = grain_district
+				level = 6
+				buildings = {
+					seasonal_labor_shared_1
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 3
+				buildings = {
+					suburb_2
+				}
+			}
+			district = {
+				type = military_district
+				level = 3
+			}
+		}
+
+	}
+
+}
+####b_pecsen
+3832 = { #PECSEN
+	holding = none
+}
+####b_bajmoc
+3833 = { #BAJMOC (1st mention in 1113, although slavic settlement and even a castle in the Xth century)
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+	
+	950.1.1 = {
+		holding = castle_holding
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_great_hall_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_great_hall_2
+					castle_citadel_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_sasvar
+3834 = { #SASVAR (1st mention in 1218)
+	holding = none
+}
+###c_gemer
+####b_gemer
+524 = { #GEMER
+	culture = slovien
+	rite = slavic_pagan
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = mine_district
+			}
+			district = {
+				type = villages_district
+			}
+		}
+	}
+	
+	875.1.1 = {
+		rite = roman_rite
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = mine_district
+				level = 2
+			}
+			district = {
+				type = military_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_garrison_2
+				}
+			}
+			district = {
+				type = mine_district
+				level = 4
+				buildings = {
+					weapon_armor_smith_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					roadside_inns_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+}
+####b_murany
+3858 = { #MURANY (1st mention in the XIIIth century)
+	holding = none
+	#1st mention in the XIIIth century
+}
+####b_rimaszombat
+3859 = { #RIMASZOMBAT
+	holding = none
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+	
+	1066.1.1 = {
+		holding = city_holding
+		#1st mention in 1271 but settlements from VIIth century
+		#Market town built probably in the 2nd half of XIth
+
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					pit_mining_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_magistrate_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					pit_mining_1
+				}
+			}
+		}
+	}
+
+}
+##d_ungvar
+###c_borsod
+####b_szendro
+3979 = { #SZENDRO (1st mention in 1317)
+	holding = none
+}
+##d_nyitra
+###c_orava
+####b_arva
+525 = { #ARVA
+	culture = slovien
+	rite = slavic_pagan
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = stone_district
+			}
+			district = {
+				type = villages_district
+				buildings = {
+					communal_woodland_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+	
+	900.1.1 = {
+		rite = roman_rite
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = stone_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					communal_woodland_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+	
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = stone_district
+				level = 4
+				buildings = {
+					stone_masons_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					communal_woodland_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+}
+####b_twardosczino
+3810 = { #TWARDOSCZINO (1st mention in 1111)
+	holding = none
+}
+###c_trenscen
+####b_trenscen
+3811 = { #TRENSCEN
+	culture = slovien
+	rite = slavic_pagan
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = mine_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+			}
+		}
+	}
+	875.1.1 = {
+		rite = roman_rite
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = mine_district
+				level = 3
+				buildings = {
+					mint_1
+				}
+			}
+
+			district = {
+				type = military_district
+				level = 2
+				buildings = {
+					mustering_grounds_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = mine_district
+				level = 4
+				buildings = {
+					bronze_artisan_workshop_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_puho
+3812 = { #PUHO (1st mention in 1243)
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				buildings = {
+				}
+			}
+		}
+	}
+	
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					meadowlands_pastures_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+				buildings = {
+					city_town_watch_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					village_butcher_1
+				}
+			}
+		}
+	}
+
+}
+####b_zsolna
+3813 = { #ZSOLNA
+	holding = none
+	#1st mention in 1208
+}
+####b_turoc
+3814 = { #TUROC (City first mentioned in XIIIth, but an early hillfort was built there, so it's safe to assume it was somewhat populated)
+	holding = castle_holding
+	
+	867.1.1 = {
+		special_district_slot = kremnica_mines_01_district
+
+		districts = {
+		}
+
+	}
+	935.1.1 = {
+		#holding = castle_holding
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					market_fairs_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+###c_lipto
+####b_liptoujvar
+3854 = { #LIPTOUJVAR
+	culture = slovien
+	rite = slavic_pagan
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = wool_district
+				buildings = {
+					textiles_wool_building_1
+				}
+			}
+			district = {
+				type = villages_district
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	875.1.1 = {
+		rite = roman_rite
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = wool_district
+				level = 2
+				buildings = {
+					textiles_wool_building_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_larder_2
+				}
+			}
+			district = {
+				type = wool_district
+				level = 4
+				buildings = {
+					textiles_wool_building_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+}
+####b_nemetlipsce
+3855 = { #NEMETLIPSCE
+	holding = none
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+	
+	1015.1.1 = {
+		holding = city_holding
+		#1st mention in 1015, market town
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+				buildings = {
+					city_town_watch_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+}
+###c_zolyom
+####b_zolyom
+3856 = { #ZOLYOM
+	culture = slovien
+	rite = slavic_pagan
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = horses_district
+			}
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	875.1.1 = {
+		rite = roman_rite
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = horses_district
+				level = 2
+			}
+			district = {
+				type = military_district
+				level = 2
+				buildings = {
+					mustering_grounds_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_great_hall_2
+				}
+			}
+			district = {
+				type = horses_district
+				level = 4
+				buildings = {
+					warhorse_training_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_breznobanya
+3857 = { #BREZNOBANYA
+	holding = none
+	#1st mention in XIIIth
+}
+###c_bars
+####b_bars
+3846 = { #BARS
+	culture = slovien
+	rite = slavic_pagan
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = millet_district
+			}
+			district = {
+				type = military_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	875.1.1 = {
+		rite = roman_rite
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = millet_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_larder_2
+				}
+			}
+			district = {
+				type = millet_district
+				level = 4
+				buildings = {
+					double_cropping_2
+				}
+			}
+			district = {
+				type = military_district
+				level = 3
+				buildings = {
+					militia_camps_1
+					armorer_1
+				}
+			}
+		}
+	}
+
+}
+####b_komorcbanya
+3847 = { #KOMORCBANYA (Major medieval mining town)
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+	
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+				buildings = {
+					city_town_watch_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+}
+###c_hont
+####b_hont
+3848 = { #HONT
+	culture = slovien
+	rite = slavic_pagan
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = grain_district
+			}
+			district = {
+				type = military_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	875.1.1 = {
+		rite = roman_rite
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = grain_district
+				level = 2
+			}
+			district = {
+				type = military_district
+				level = 2
+				buildings = {
+					archery_ranges_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_garrison_2
+				}
+			}
+			district = {
+				type = grain_district
+				level = 4
+				buildings = {
+					minor_forestry_1
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					roadside_inns_1
+				}
+			}
+		}
+	}
+
+}
+####b_nograd
+3849 = { #NOGRAD
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+				buildings = {
+					city_town_market_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+}
+####b_balassagyarmat
+3850 = { #BALASSAGYARMAT
+	holding = none
+}
+####b_koporna
+3851 = { #KOPORNA
+	holding = none
+}
+####b_losonc
+3852 = { #LOSONC (1st mention in 1247)
+	holding = none
+}
+####b_selmecbanya
+3853 = { #SELMECBANYA (1st mention in XIIIth)
+	holding = none
+}
+###c_poszony
+####b_poszony
+3815 = { #POSZONY
+	culture = slovien
+	rite = slavic_pagan
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = horses_district
+				level = 2
+			}
+			district = {
+				type = military_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	875.1.1 = {
+		rite = roman_rite
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1066.1.1 = {
+
+		province_size = 2
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_court_2
+				}
+			}
+			district = {
+				type = horses_district
+				level = 3
+				buildings = {
+					warhorse_training_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+
+	}
+	1178.1.1 = {
+		province_size = 3
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_court_2
+				}
+			}
+			district = {
+				type = horses_district
+				level = 4
+				buildings = {
+					warhorse_training_2
+				}
+			}
+			district = {
+				type = walls_district
+				level = 3
+				buildings = {
+					ramparts_2
+					moats_2
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 3
+				buildings = {
+					noble_townhouses_2
+				}
+			}
+		}
+
+	}
+}
+####b_smozolany
+3816 = { #SMOZOLANY (settlement in Great Moravian times)
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+				buildings = {
+					city_town_watch_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+				buildings = {
+					city_town_watch_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+}
+####b_somorja
+3934 = { #SOMORJA (Mention in XIIIth)
+	holding = none
+}
+##d_ungvar
+###c_ungvar
+####b_ungvar
+3897 = { #UNGVAR
+	culture = chrobatian # White Croats
+	rite = slavic_pagan
+	holding = tribal_holding
+	
+	867.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = forestry_district
+				level = 3
+				buildings = {
+				}
+			}
+		}
+	}
+
+	900.1.1 = {
+		rite = roman_rite
+	}
+	935.1.1 = {
+		holding = castle_holding
+		#Date used to switch to feudal_government in title history
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = forestry_district
+				level = 4
+				buildings = {
+					charcoal_production_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					roadside_inns_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_court_2
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = forestry_district
+				level = 6
+				buildings = {
+					charcoal_production_2
+					firewood_collection_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					roadside_inns_1
+				}
+			}
+		}
+	}
+
+}
+####b_nagyberezna
+3895 = { #NAGYBEREZNA (Established in XVth century)
+	holding = none
+}
+###c_zemplen
+####b_zemplen
+3885 = { #ZEMPLEN
+	culture = chrobatian # White Croats
+	rite = slavic_pagan
+	holding = tribal_holding
+	
+	867.1.1 = {
+		districts = {
+			district = {
+				type = millet_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	900.1.1 = {
+		rite = roman_rite
+	}
+	935.1.1 = {
+		holding = castle_holding
+		#Date used to switch to feudal_government in title history
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = millet_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_garrison_2
+					castle_court_2
+				}
+			}
+			district = {
+				type = millet_district
+				level = 6
+				buildings = {
+					double_cropping_2
+					sorghum_stalk_builder_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+}
+####b_szerencs
+3886 = { #SZERENCS (1st mention in 1241; Monastery apparently built in XIIth)
+	holding = none
+}
+####b_zynna
+3887 = { #ZYNNA (1st mention in 1249; Likely inhabited before for a very long time, and royal domain of the region in Arpad times)
+	holding = none
+	
+	935.1.1 = {
+		holding = city_holding
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_town_watch_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					communal_woodland_1
+					roadside_inns_1
+				}
+			}
+		}
+	}
+
+}
+####b_toporo
+3888 = { #TOPORO
+	holding = none
+}
+####b_varanno
+3896 = { #VARANNO (Vranov nad Toplou)
+	holding = none
+	
+	935.1.1 = {
+		holding = city_holding
+		#First mentions in XIIIth & XIVth, but already populous in slavic times
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					village_butcher_1
+					communal_woodland_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_local_shrine_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					village_butcher_1
+					communal_woodland_1
+				}
+			}
+		}
+	}
+
+}
+###c_borsod
+####b_borsod
+3870 = { #BORSOD
+	culture = slovien
+	rite = slavic_pagan
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = horses_district
+			}
+			district = {
+				type = villages_district
+			}
+		}
+	}
+	
+	900.1.1 = {
+		rite = roman_rite
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = horses_district
+				level = 2
+			}
+			district = {
+				type = military_district
+				level = 2
+				buildings = {
+					armorer_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_garrison_2
+					castle_larder_2
+				}
+			}
+			district = {
+				type = horses_district
+				level = 6
+				buildings = {
+					horse_studfarm_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_miskolc
+3871 = { #MISKOLC (Populated for a very long time, even though first mention dates back to XIIIth)
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					village_butcher_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_local_shrine_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					village_granaries_1
+					local_bailiffs_1
+				}
+			}
+		}
+	}
+
+}
+###c_saris
+####b_saris
+533 = { #SARIS
+	culture = chrobatian # White Croats
+	rite = slavic_pagan
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = mine_district
+			}
+			district = {
+				type = villages_district
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+	
+	900.1.1 = {
+		rite = roman_rite
+	}	
+	950.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = mine_district
+				level = 2
+			}
+			district = {
+				type = military_district
+				level = 2
+				buildings = {
+					archery_ranges_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_court_2
+					castle_great_hall_2
+				}
+			}
+			district = {
+				type = mine_district
+				level = 6
+
+				buildings = {
+					jewellers_workshop_2
+					minor_grazing_2
+				}}
+			district = {
+				type = military_district
+				level = 3
+				buildings = {
+					militia_camps_1
+					mustering_grounds_1
+				}
+			}
+		}
+	}
+
+}
+####b_barfta
+3860 = { #BARFTA
+	holding = none
+}
+###c_spis
+####b_spis
+3862 = { #SPIS
+	culture = slovien
+	rite = slavic_pagan
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = horses_district
+			}
+			district = {
+				type = military_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	875.1.1 = {
+		rite = roman_rite
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = horses_district
+				level = 3
+				buildings = {
+					warhorse_training_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_citadel_2
+				}
+			}
+			district = {
+				type = horses_district
+				level = 6
+				buildings = {
+					horse_studfarm_2
+				}
+			}
+			district = {
+				type = military_district
+				level = 3
+				buildings = {
+					armorer_1
+					militia_camps_1
+				}
+			}
+		}
+	}
+
+}
+####b_kesmark
+3861 = { #KESMARK (Earliest settlement would be a convent in 1190)
+	holding = none
+}
+###c_abauj
+####b_abauj
+538 = { #ABAUJ
+	culture = chrobatian # White Croats
+	rite = slavic_pagan
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = wool_district
+			}
+			district = {
+				type = military_district
+				buildings = {
+				}
+			}
+		}
+	}
+	
+	875.1.1 = {
+		rite = roman_rite
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = wool_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					village_butcher_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_garrison_2
+				}
+			}
+			district = {
+				type = wool_district
+				level = 6
+				buildings = {
+					wool_tannery_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					village_butcher_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+}
+####b_kassa
+3876 = { #KASSA (Fairly populated with buildings & fortifications by slavs as soon as the IXth)
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_local_shrine_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_torna
+3978 = { #TORNA (1st mention of Torna castle in 1387)
+	holding = none
+}
+##d_transcarpathia
+###c_marmaros
+####b_maramarossziget
+539 = { #MARAMAROSSZIGET
+	culture = chrobatian # White Croats
+	rite = slavic_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = horses_district
+			}
+		}
+	}
+	
+	900.1.1 = {
+		rite = roman_rite
+	}
+	935.1.1 = {
+		holding = castle_holding
+		#Date used to switch to feudal_government in title history
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = horses_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_great_hall_2
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = horses_district
+				level = 6
+				buildings = {
+					# textiles_wool_building_2
+					warhorse_training_2
+					horse_studfarm_2
+				}
+			}
+			district = {
+				type = military_district
+				level = 3
+				buildings = {
+					armorer_1
+					militia_camps_1
+				}
+			}
+		}
+	}
+
+}
+####b_tecso
+3914 = { #TECSO (Tiachiv)
+	holding = none
+	
+	1066.1.1 = {
+		holding = city_holding
+		#1st mention in 1211
+		#Set as city_holding in 1066 to fill some holding slots
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_town_watch_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_borsa
+3915 = { #BORSA
+	holding = none
+	#1st mention in XIVth
+}
+####b_huszt
+3917 = { #HUSZT (Khust)
+	holding = none
+	
+	1066.1.1 = {
+		holding = castle_holding
+		#Supposedly built in 1090
+		#Set in 1066 instead to have some holdings filled
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_training_grounds_2
+					castle_larder_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_okormezo
+3918 = { #OKORMEZO (Mizhhirya, established in XVth)
+	holding = none
+}
+###c_bereg
+####b_beregszasz
+537 = { #BEREGSZASZ
+	culture = chrobatian # White Croats
+	rite = slavic_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = millet_district
+			}
+		}
+	}
+	
+	900.1.1 = {
+		rite = roman_rite
+	}
+	935.1.1 = {
+		holding = castle_holding
+		#Date used to switch ti feudal_government in title history
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = millet_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_training_grounds_2
+					castle_court_2
+				}
+			}
+			district = {
+				type = millet_district
+				level = 6
+				buildings = {
+					seasonal_labor_shared_1
+					sorghum_stalk_builder_2
+				}
+			}
+			district = {
+				type = military_district
+				level = 3
+				buildings = {
+					mustering_grounds_1
+					archery_ranges_1
+				}
+			}
+		}
+	}
+
+}
+####b_nagyszolos
+3913 = { #NAGYSZOLOS (Vynohradiv)
+	holding = none
+	#1st mention in 1262
+}
+####b_munkacz
+3893 = { #MUNKACZ (Mukachevo; existed in 1397, area already likely settled in late IXth)
+	holding = none
+	
+	935.1.1 = {
+		holding = city_holding
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_magistrate_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					market_fairs_1
+					blacksmiths_forge_1
+				}
+			}
+		}
+	}
+
+}
+####b_alsoverecke
+3894 = { #ALSOVERECKE (Nyzhni Vorota; 1st mention in XIIIth)
+	holding = none
+}
+####b_borsova
+3898 = { #BORSOVA
+	holding = none
+}
+##d_transylvania
+###c_feher
+####b_feher
+519 = { #FEHER
+	culture = vlach
+	rite = byzantine_rite
+	holding = tribal_holding
+	
+	867.1.1 = {
+		districts = {
+			district = {
+				type = mine_district
+				level = 2
+			}
+
+			district = {
+				type = tribal_economy_prestige_district
+				buildings = {
+				}
+			}
+		}
+	}
+	900.1.1 = {
+		rite = roman_rite
+	}
+	935.1.1 = {
+		holding = castle_holding
+		#Date used to switch to feudal_government in title history
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = mine_district
+				level = 3
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = mine_district
+				level = 6
+				buildings = {
+					mint_2
+					jewellers_workshop_2
+				}
+			}
+
+			district = {
+				type = military_district
+				level = 3
+				buildings = {
+					armorer_1
+					militia_camps_1
+				}
+			}
+		}
+	}
+
+}
+####b_kukullovar
+3935 = { #KUKULLOVAR
+	holding = none
+	#1st mention in 1177
+}
+####b_abrudbanya
+3936 = { #ABRUDBANYA
+	holding = castle_holding
+	
+	867.1.1 = {
+		special_district_slot = verespatak_mines_01_district
+
+		districts = {
+		}
+
+	}
+	1066.1.1 = {
+		#holding = castle_holding
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					market_fairs_1
+				}
+			}
+		}
+
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_court_2
+					castle_larder_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					roadside_inns_1
+				}
+			}
+		}
+	}
+	
+	1271.1.1 = {
+		holding = city_holding
+		#1st mention in 1271, but likely originated before that
+	}
+}
+####b_nagyszeben
+3937 = { #NAGYSZEBEN (Sibiu; resettled in late XIIth)
+	holding = none
+	
+	1066.1.1 = {
+		holding = church_holding
+		#settlement set in 1066 to have pre-built holdings
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_religious_fairs_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+}
+####b_alvinc
+3938 = { #ALVINC (Vintu de Jos)
+	holding = none
+}
+####b_szaszkezd
+3939 = { #SZASZKEZD (Saschiz; 1st mention in 1308, but likely inhabited before)
+	holding = none
+}
+###c_szekelyfold
+####b_szekelyudvarhely
+540 = { #SZEKELYUDVARHELY
+	culture = vlach
+	rite = byzantine_rite
+	holding = tribal_holding
+	
+	867.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+				level = 2
+			}
+		}
+	}
+
+	890.1.1 = {
+		rite = roman_rite
+	}
+	935.1.1 = {
+		holding = castle_holding
+		#Date used to switch to feudal_government in title history
+	}
+	950.1.1 = {
+		culture = hungarian
+		}
+	1054.7.16 = {
+		rite = roman_rite
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = forestry_district
+				level = 4
+				buildings = {
+					charcoal_production_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_training_grounds_2
+					castle_larder_2
+				}
+			}
+			district = {
+				type = forestry_district
+				level = 6
+				buildings = {
+					hunting_lodges_2
+				}
+			}
+			district = {
+				type = military_district
+				level = 3
+				buildings = {
+					mustering_grounds_1
+					archery_ranges_1
+				}
+			}
+		}
+	}
+
+}
+####b_marosvasarhely
+3929 = { #MAROSVASARHELY (T�rgu Mures; 1st mention in XIVth)
+	holding = none
+}
+####b_csikszereda
+3930 = { #CSIKSZEREDA (Seemingly already populated and used in medieval times)
+	holding = none
+	
+	1066.1.1 = {
+		holding = city_holding
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					village_butcher_1
+				}
+			}
+		}
+
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_town_watch_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_gyergyoszentmiklos
+3946 = { #GYERGYOSZENTMIKLOS (AKA Gheorgheni; 1st mention in XIVth)
+	holding = none
+}
+###c_barcasag
+####b_brasso
+3942 = { #BRASSO
+	culture = vlach
+	rite = byzantine_rite
+	holding = tribal_holding
+	
+	867.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+				level = 2
+			}
+		}
+	}
+
+	890.1.1 = {
+		rite = roman_rite
+	}
+	935.1.1 = {
+		holding = castle_holding
+		#Date used to switch to feudal_government in title history
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = forestry_district
+				level = 4
+				buildings = {
+					charcoal_production_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					meadowlands_pastures_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_citadel_2
+				}
+			}
+			district = {
+				type = forestry_district
+				level = 6
+				buildings = {
+					charcoal_production_2
+					forest_glass_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					meadowlands_pastures_1
+				}
+			}
+		}
+	}
+
+}
+####b_balvanyos
+3943 = { #BALVANYOS
+	holding = none
+	#1st mention in XIVth
+}
+####b_sepsiszentgyorgy
+3944 = { #SEPSISZENTGYORGY (Sf�ntu Gheorghe)
+	holding = none
+	
+	1066.1.1 = {
+		holding = city_holding
+		#1st mention in XIVth, but likely one of the oldest cities of the region
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_magistrate_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_kovaszna
+3945 = { #KOVASZNA (Covasna)
+	holding = none
+	#1st mention in XVIth
+}
+###c_fogaras
+####b_fogaras
+3940 = { #FOGARAS
+	culture = vlach
+	rite = byzantine_rite
+	holding = tribal_holding
+	
+	867.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = forestry_district
+				level = 4
+				buildings = {
+				}
+			}
+		}
+	}
+
+	890.1.1 = {
+		rite = roman_rite
+	}
+	935.1.1 = {
+		holding = castle_holding
+		#Date used to switch ti feudal_government in title history
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = forestry_district
+				level = 4
+				buildings = {
+					hunting_lodges_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					roadside_inns_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_training_grounds_2
+					castle_court_2
+				}
+			}
+			district = {
+				type = forestry_district
+				level = 6
+				buildings = {
+					charcoal_production_2
+					firewood_collection_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					roadside_inns_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+}
+####b_torcsvar
+3941 = { #TORCSVAR (Bran Castle; Earliest iteration of the castle in XIIIth century)
+	holding = none
+}
+###c_torda
+####b_torda
+3924 = { #TORDA
+	culture = vlach
+	rite = byzantine_rite
+	holding = tribal_holding
+
+	867.1.1 = {
+		special_district_slot = turda_mines_01_district
+
+		districts = {
+			district = {
+				type = mine_district
+			}
+		}
+
+	}
+	890.1.1 = {
+		rite = roman_rite
+	}
+	935.1.1 = {
+		holding = castle_holding
+		districts = {
+			district = {
+				type = turda_mines_01_district
+				level = 1
+			}
+			district = {
+				type = mine_district
+			}
+		}
+		#Date used to switch ti feudal_government in title history
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = turda_mines_01_district
+				level = 1
+			}
+			district = {
+				type = mine_district
+				level = 3
+				buildings = {
+					minor_forestry_1
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_court_2
+					castle_garrison_2
+				}
+			}
+			district = {
+				type = turda_mines_01_district
+				level = 1
+			}
+			district = {
+				type = mine_district
+				level = 6
+				buildings = {
+					minor_forestry_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_banffyhunyad
+3925 = { #BANFFYHUNYAD (Huedin)
+	holding = none
+	#Founded in XIVth
+}
+####b_koloszvar
+3926 = { #KOLOSZVAR (Cluj-Napoca)
+	holding = none
+	
+	1000.1.1 = {
+		holding = city_holding
+		#Was already a city when the Hungarians swooped in
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					communal_plantations_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_town_market_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					pit_mining_1
+				}
+			}
+		}
+	}
+
+}
+####b_szaszregen
+3927 = { #SZASZREGEN (Reghin)
+	holding = none
+	
+	1066.1.1 = {
+		holding = church_holding
+		#1st mention in 1228, but possibly founded in late XIth
+		#Set as church holding in 1066 to have all 3 holding types pre-built
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_hostels_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_aranyosbanya
+3928 = { #ARANYOSBANYA (Baia de Aries)
+	holding = none
+	#1st mention in XIVth
+}
+###c_beszterce
+####b_beszterce
+3919 = { #BESZTERCE
+	culture = vlach
+	rite = byzantine_rite
+	holding = tribal_holding
+	
+	867.1.1 = {
+		districts = {
+			district = {
+				type = stone_district
+			}
+		}
+	}
+
+	890.1.1 = {
+		rite = roman_rite
+	}
+	935.1.1 = {
+		holding = castle_holding
+		#Date used to switch ti feudal_government in title history
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = stone_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_great_hall_2
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = stone_district
+				level = 6
+				buildings = {
+					# textiles_wool_building_2
+					stone_masons_2
+					stone_statue_workshop_2
+				}
+			}
+			district = {
+				type = military_district
+				level = 3
+				buildings = {
+					armorer_1
+					militia_camps_1
+				}
+			}
+		}
+	}
+	
+}
+####b_radna
+3920 = { #RADNA (Rodna; likely from the XIVth)
+	holding = none
+}
+####b_des
+3921 = { #DES (Sic)
+	holding = none
+}
+####b_szek
+3922 = { #SZEK
+	holding = none
+	
+	1066.1.1 = {
+		holding = city_holding
+		#Arbitrarily set as city in 1066 to have a 2nd holding in the county
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					village_butcher_1
+				}
+			}
+		}
+
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_town_watch_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					village_butcher_1
+				}
+			}
+		}
+	}
+
+}
+####b_laposbanya
+3923 = { #LAPOSBANYA (Tautii-Magheraus)
+	holding = none
+	#1st mention in XVth
+}
+###c_hunyad
+####b_vajdahunyad
+3931 = { #VAJDAHUNYAD
+	culture = vlach
+	rite = byzantine_rite
+	holding = tribal_holding
+	
+	867.1.1 = {
+		districts = {
+			district = {
+				type = cattle_district
+			}
+		}
+	}
+
+	890.1.1 = {
+		rite = roman_rite
+	}
+	935.1.1 = {
+		holding = castle_holding
+		#Date used to switch ti feudal_government in title history
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = cattle_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = military_district
+				level = 2
+				buildings = {
+					archery_ranges_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_court_2
+					castle_citadel_2
+				}
+			}
+			district = {
+				type = cattle_district
+				level = 6
+				buildings = {
+				}
+			}
+			district = {
+				type = military_district
+				level = 3
+				buildings = {
+					militia_camps_1
+					armorer_1
+				}
+			}
+		}
+	}
+
+}
+####b_harszoc
+3932 = { #HARSZOC
+	holding = none
+	
+	1066.1.1 = {
+		holding = church_holding
+		#Old church built there in the XIIIth, on the site of a roman temple
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					village_butcher_1
+				}
+			}
+		}
+
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_hospices_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					village_butcher_1
+				}
+			}
+		}
+	}
+
+}
+####b_deva
+3933 = { #DEVA
+	holding = none
+	#1st mention in XIIIth
+}
+##d_bihar
+###c_bihar
+####b_nagyvarad
+520 = { #NAGYVARAD
+	culture = avar
+	rite = tengri_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = cattle_district
+				level = 3
+				buildings = {
+					butchery_2
+				}
+			}
+		}
+	}
+	
+	890.1.1 = {
+		rite = roman_rite
+	}
+	935.1.1 = {
+		holding = castle_holding
+		#Date used to switch ti feudal_government in title history
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = cattle_district
+				level = 4
+				buildings = {
+					butchery_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_training_grounds_2
+					castle_citadel_2
+				}
+			}
+			district = {
+				type = cattle_district
+				level = 6
+				buildings = {
+					butchery_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+}
+####b_gyozeg
+3899 = { #GYOZEG
+	holding = none
+}
+####b_debrecen
+3900 = { #DEBRECEN
+	holding = none
+	
+	1000.1.1 = {
+		holding = city_holding
+		#Founded after hungarian invasion
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_town_market_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_belenyes
+3901 = { #BELENYES (Beius; 1st mention in XIIIth)
+	holding = none
+}
+####b_zolonta
+3902 = { #ZOLONTA (Salonta; 1st mention in early XIIth)
+	holding = none
+}
+####b_elesd
+3947 = { #ELESD (Started getting properly settled in XIIIth, seems like)
+	holding = none
+}
+###c_zarand
+####b_zarand
+3903 = { #ZARAND
+	culture = avar
+	rite = tengri_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = horses_district
+			}
+		}
+	}
+	
+	890.1.1 = {
+		rite = roman_rite
+	}
+	935.1.1 = {
+		holding = castle_holding
+		#Date used to switch to feudal_government in title history
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = horses_district
+				level = 2
+			}
+			district = {
+				type = military_district
+				level = 2
+				buildings = {
+					mustering_grounds_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_training_grounds_2
+					castle_great_hall_2
+				}
+			}
+			district = {
+				type = horses_district
+				level = 6
+				buildings = {
+					horse_studfarm_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_nagyhalmagy
+3904 = { #NAGYHALMAGY (Halmagiu; 1st mention in late XIVth)
+	holding = none
+}
+####b_pankota
+3975 = { #PANKOTA (P�ncota)
+	holding = none
+	
+	1066.1.1 = {
+		holding = city_holding
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_local_shrine_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+###c_bekes
+####b_bekes
+3873 = { #BEKES
+	culture = avar
+	rite = tengri_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = forestry_district
+				level = 3
+				buildings = {
+				}
+			}
+		}
+	}
+	
+	890.1.1 = {
+		rite = roman_rite
+	}
+	935.1.1 = {
+		holding = castle_holding
+		#Date used to switch to feudal_government in title history
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = forestry_district
+				level = 4
+				buildings = {
+					charcoal_production_2
+				}
+			}
+			district = {
+				type = military_district
+				level = 2
+				buildings = {
+					archery_ranges_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_citadel_2
+				}
+			}
+			district = {
+				type = forestry_district
+				level = 6
+				buildings = {
+					charcoal_production_2
+					firewood_collection_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_svarvas
+3874 = { #SVARVAS (Szarvas, 1st mention in XIIIth, although likely existed before)
+	holding = none
+}
+####b_oroshaza
+3875 = { #OROSHAZA
+	holding = none
+	#1st mention in XVth
+}
+###c_szabolcs
+####b_szabolcs
+3889 = { #SZABOLCS
+	culture = avar
+	rite = tengri_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = forestry_district
+				level = 3
+				buildings = {
+				}
+			}
+		}
+	}
+	
+	890.1.1 = {
+		rite = roman_rite
+	}
+	935.1.1 = {
+		holding = castle_holding
+		#Date used to switch ti feudal_government in title history
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = forestry_district
+				level = 4
+				buildings = {
+					hunting_lodges_2
+				}
+			}
+			district = {
+				type = military_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_court_2
+					castle_citadel_2
+				}
+			}
+			district = {
+				type = forestry_district
+				level = 6
+				buildings = {
+					charcoal_production_2
+					firewood_collection_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_nyir
+3890 = { #NYIR (Ny�regyh�za; 1st mention in early XIIIth)
+	holding = none
+}
+####b_nagyboszormeny
+3891 = { #NAGYBOSZORMENY (Berekb�sz�rm�ny)
+	holding = none
+}
+####b_szobszlo
+3892 = { #SZOBSZLO (Hajd�szoboszl�; Region inhabitted for a long time)
+	holding = none
+	
+	935.1.1 = {
+		holding = city_holding
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_town_watch_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+###c_szatmar
+####b_szatmar
+3907 = { #SZATMAR
+	culture = avar
+	rite = tengri_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = forestry_district
+				level = 4
+				buildings = {
+				}
+			}
+		}
+	}
+	
+	890.1.1 = {
+		rite = roman_rite
+	}
+	935.1.1 = {
+		holding = castle_holding
+		#Date used to switch to feudal_government in title history
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = forestry_district
+				level = 4
+				buildings = {
+					hunting_lodges_2
+				}
+			}
+			district = {
+				type = military_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_garrison_2
+					castle_citadel_2
+				}
+			}
+			district = {
+				type = forestry_district
+				level = 6
+				buildings = {
+					charcoal_production_2
+					firewood_collection_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+}
+####b_nagybanya
+3908 = { #NAGYBANYA (Baia Mare; 1st mention in XIVth)
+	holding = none
+}
+####b_szilagy
+3909 = { #SZILAGY (Post-CK timeframe settlement)
+	holding = none
+}
+####b_kraszna
+3910 = { #KRASZNA
+	holding = none
+}
+####b_tasnad
+3911 = { #TASNAD (1st mention in XIIth)
+	holding = none
+	
+	1066.1.1 = {
+		holding = church_holding
+		#Set as church holding in 1066 to have pre-built holdings
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					communal_woodland_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_hostels_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					communal_woodland_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+}
+####b_nagykaroly
+3912 = { #NAGYKAROLY (Carei, 1st mention in XIIth)
+	holding = none
+}
+##d_temes
+###c_temes
+####b_temesvar
+517 = { #TEMESVAR
+	culture = avar
+	rite = tengri_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = millet_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				buildings = {
+				}
+			}
+		}
+	}
+	
+	890.1.1 = {
+		rite = roman_rite
+	}
+	935.1.1 = {
+		holding = castle_holding
+		#Date used to switch ti feudal_government in title history
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = millet_district
+				level = 2
+			}
+			district = {
+				type = military_district
+				level = 2
+				buildings = {
+					mustering_grounds_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_training_grounds_2
+					castle_great_hall_2
+				}
+			}
+			district = {
+				type = millet_district
+				level = 6
+				buildings = {
+					seasonal_labor_shared_1
+					double_cropping_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					village_butcher_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+	
+}
+####b_lugos
+3880 = { #LUGOS (Lugoj; unclear foundation, possibly between XIIIth-XIVth)
+	holding = none
+}
+####b_boksanbanya
+3973 = { #BOKSANBANYA (Boc?a; 1st mention in XIVth; However, romans exploited minerals in the area, possible that it was still being exploited after them)
+	holding = none
+	
+	1066.1.1 = {
+		holding = city_holding
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_town_watch_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+###c_arad
+####b_arad
+3905 = { #ARAD
+	culture = avar
+	rite = tengri_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = cattle_district
+			}
+		}
+	}
+
+	890.1.1 = {
+		rite = roman_rite
+	}
+	935.1.1 = {
+		holding = castle_holding
+		#Date used to switch to feudal_government in title history
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = cattle_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_court_2
+					castle_larder_2
+				}
+			}
+			district = {
+				type = cattle_district
+				level = 6
+				buildings = {
+					butchery_2
+					cheesemaker_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_lippa
+3906 = { #LIPPA (Lipova)
+	holding = none
+	
+	1000.1.1 = {
+		holding = city_holding
+		#Strategical place, so it makes sense it was somewhat populated/used early
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_town_market_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+###c_krasso
+####b_krasso
+3882 = { #KRASSO
+	culture = avar
+	rite = tengri_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = horses_district
+			}
+		}
+	}
+
+	890.1.1 = {
+		rite = magyar_pagan
+		culture = mogyer
+	}
+	935.1.1 = {
+		holding = castle_holding
+		#Date used to switch to feudal_government in title history
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = horses_district
+				level = 2
+			}
+			district = {
+				type = military_district
+				level = 2
+				buildings = {
+					armorer_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		culture = hungarian
+		rite = roman_rite
+
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_garrison_2
+					castle_larder_2
+				}
+			}
+			district = {
+				type = horses_district
+				level = 6
+				buildings = {
+					horse_studfarm_2
+				}
+			}
+			district = {
+				type = military_district
+				level = 3
+				buildings = {
+					militia_camps_1
+					mustering_grounds_1
+				}
+			}
+		}
+
+	}
+}
+####b_ersomlyo
+3883 = { #ERSOMLYO
+	holding = none
+}
+####b_fehertemplom
+3884 = { #FEHERTEMPLOM (Bela Crkva; seems to be from the XIVth at the earliest)
+	holding = none
+}
+###c_keve
+####b_kevevar
+3877 = { #KEVEVAR
+	culture = avar
+	rite = tengri_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+				level = 2
+			}
+		}
+	}
+	
+	890.1.1 = {
+		rite = magyar_pagan
+		culture = mogyer
+	}
+	935.1.1 = {
+		holding = castle_holding
+		#Date used to switch ti feudal_government in title history
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = forestry_district
+				level = 4
+				buildings = {
+					charcoal_production_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					farming_fields_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		culture = hungarian
+		rite = roman_rite
+
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_garrison_2
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = forestry_district
+				level = 6
+				buildings = {
+					charcoal_production_2
+					forest_glass_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					village_butcher_1
+					farming_fields_1
+				}
+			}
+		}
+
+	}
+}
+####b_pancsova
+3878 = { #PANCSOVA (Pancevo; 1st mention as an important market town in mid XIIth)
+	holding = none
+}
+####b_becse
+3879 = { #BECSE (Already inhabited with several villages by the VIIIth century; 1st actual mention in 1091)
+	holding = none
+	
+	1066.1.1 = {
+		holding = city_holding
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_magistrate_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+###c_csanad
+####b_csanad
+521 = { #CSANAD
+	culture = avar
+	rite = tengri_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = honey_district
+			}
+		}
+	}
+	
+	890.1.1 = {
+		rite = roman_rite
+	}
+	935.1.1 = {
+		holding = castle_holding
+		#Date used to switch to feudal_government in title history
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = honey_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					village_butcher_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_court_2
+					castle_great_hall_2
+				}
+			}
+			district = {
+				type = honey_district
+				level = 6
+				buildings = {
+					honey_waxworks_2
+					honey_apothecary_2
+				}
+			}
+			district = {
+				type = military_district
+				level = 3
+				buildings = {
+					militia_camps_1
+					mustering_grounds_1
+				}
+			}
+		}
+	}
+
+}
+####b_szeged
+3872 = { #SZEGED (1st mention in XIIth but the area and the city were already known even during Antiquity)
+	holding = none
+	
+	1066.1.1 = {
+		holding = city_holding
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					roadside_inns_1
+				}
+			}
+		}
+	
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_town_market_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_nagylak
+3974 = { #NAGYLAK
+	holding = none
+}
+##d_bacs
+###c_bacs
+####b_bacs
+518 = { #BACS
+	culture = avar
+	rite = tengri_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = grain_district
+			}
+		}
+	}
+	
+	890.1.1 = {
+		rite = roman_rite
+	}
+	935.1.1 = {
+		holding = castle_holding
+		#Date used to switch to feudal_government in title history
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = grain_district
+				level = 2
+			}
+			district = {
+				type = military_district
+				level = 2
+				buildings = {
+					mustering_grounds_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_great_hall_2
+					castle_citadel_2
+				}
+			}
+			district = {
+				type = grain_district
+				level = 6
+				buildings = {
+					beer_brewery_2
+					cooper_workshop_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					communal_woodland_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+}
+####b_titel
+3830 = { #TITEL
+	holding = none
+	
+	1066.1.1 = {
+		holding = church_holding
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					communal_woodland_1
+				}
+			}
+		}
+
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_reliquary_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					communal_woodland_1
+				}
+			}
+		}
+	}
+
+}
+###c_bodrog
+####b_bodrog
+3863 = { #BODROG
+	culture = avar
+	rite = tengri_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = grain_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				buildings = {
+				}
+			}
+		}
+	}
+	
+	890.1.1 = {
+		rite = roman_rite
+	}
+	935.1.1 = {
+		holding = castle_holding
+		#Date used to switch to feudal_government in title history
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = grain_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_great_hall_2
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = grain_district
+				level = 6
+				buildings = {
+					seasonal_labor_shared_1
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_zenta
+3864 = { #ZENTA (Senta; 1st mention in XIIIth, but it's a good area populated since Antiquity, fair to assume there were some notable settlements in the area)
+	holding = none
+	
+	1066.1.1 = {
+		holding = city_holding
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					village_butcher_1
+				}
+			}
+		}
+
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_local_shrine_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					local_bailiffs_1
+					village_butcher_1
+				}
+			}
+		}
+	}
+
+}
+###c_csongrad
+####b_csongrad
+3865 = { #CSONGRAD
+	culture = avar
+	rite = tengri_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = forestry_district
+				level = 3
+				buildings = {
+				}
+			}
+		}
+	}
+	
+	890.1.1 = {
+		rite = roman_rite
+	}
+	935.1.1 = {
+		holding = castle_holding
+		#Date used to switch ti feudal_government in title history
+	}
+	950.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = forestry_district
+				level = 4
+				buildings = {
+					hunting_lodges_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_garrison_2
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = forestry_district
+				level = 6
+				buildings = {
+					hunting_lodges_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_kiskunhalas
+3866 = { #KISKUNHALAS (relevant since the IXth)
+	holding = none
+	
+	1066.1.1 = {
+		holding = church_holding
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					roadside_inns_1
+				}
+			}
+		}
+
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_hostels_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					roadside_inns_1
+				}
+			}
+		}
+	}
+
+}
+##d_gyor
+###c_gyor
+####b_gyor
+3823 = { #GYOR
+	culture = slovien
+	rite = slavic_pagan
+	holding = tribal_holding
+
+	830.1.1 = {
+		rite = roman_rite
+	}
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = cattle_district
+			}
+		}
+	}
+
+	935.1.1 = {
+		holding = castle_holding
+		#Date used to switch ti feudal_government in title history
+	}
+	1000.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = cattle_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_great_hall_2
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = cattle_district
+				level = 5
+				buildings = {
+					cattle_tannery_1
+					butchery_1
+				}
+			}
+			district = {
+				type = military_district
+				level = 3
+				buildings = {
+					mustering_grounds_1
+					archery_ranges_1
+				}
+			}
+		}
+	}
+
+}
+####b_moson
+3822 = { #MOSON (Mosonmagyar�v�r; fortified settlement with castle/fortress in the XIth)
+	holding = none
+	
+	1066.1.1 = {
+		holding = castle_holding
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_garrison_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					meadowlands_pastures_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+}
+###c_sopron
+####b_sopron
+3817 = { #SOPRON
+	culture = slovien
+	rite = slavic_pagan
+	holding = tribal_holding
+
+	830.1.1 = {
+		rite = roman_rite
+	}
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = mine_district
+			}
+		}
+	}
+
+	935.1.1 = {
+		holding = castle_holding
+		#Date used to switch to feudal_government in title history
+	}
+	1000.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = mine_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_great_hall_2
+				}
+			}
+			district = {
+				type = mine_district
+				level = 5
+				buildings = {
+					weapon_armor_smith_2
+					tool_smith_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_kapuvar
+3818 = { #KAPUVAR (1st mention in XIIth, but looks like it was already being developped in the Xth or XIth)
+	holding = none
+	
+	1066.1.1 = {
+		holding = city_holding
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					village_butcher_1
+				}
+			}
+		}
+
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_local_shrine_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					village_butcher_1
+					village_granaries_1
+				}
+			}
+		}
+	}
+
+}
+####b_koszeg
+3819 = { #KOSZEG
+	holding = none
+	#1st mention in XIIIth
+}
+###c_vas
+####b_vasvar
+3820 = { #VASVAR
+	culture = slovien
+	rite = slavic_pagan
+	holding = tribal_holding
+
+	830.1.1 = {
+		rite = roman_rite
+	}
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = millet_district
+			}
+		}
+	}
+
+	935.1.1 = {
+		holding = castle_holding
+		#Date used to switch to feudal_government in title history
+	}
+	1000.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = millet_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = millet_district
+				level = 5
+				buildings = {
+					double_cropping_2
+					local_flax_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_kormend
+3821 = { #KORMEND (1st mention in the XIIIth)
+	holding = none
+}
+####b_szentgotthard
+3977 = { #SZENTGOTTHARD (Original abbey founded in XIIth)
+	holding = none
+}
+###c_veszprem
+####b_veszprem
+3826 = { #VESZPREM
+	culture = slovien
+	rite = slavic_pagan
+	holding = tribal_holding
+
+	830.1.1 = {
+		rite = roman_rite
+	}
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = fish_district
+			}
+		}
+	}
+
+	935.1.1 = {
+		holding = castle_holding
+		#Date used to switch to feudal_government in title history
+	}
+	1000.1.1 = {
+		culture = hungarian
+	}
+	1054.7.16 = {
+		rite = roman_rite
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = fish_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = fish_district
+				level = 5
+				buildings = {
+					netmakers_2
+					fish_saltery_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_pannonhalma
+3824 = { #PANNONHALMA (Major monastery built here)
+	holding = none
+
+	996.1.1 = {
+		holding = church_holding
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_religious_fairs_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_vasarhely
+3825 = { #VASARHELY (Doesn't seem to have very important before the XVth)
+	holding = none
+}
+##d_syrmia
+###c_szerem
+####b_szerem
+3739 = { #SZEREM
+	culture = serbian
+	rite = byzantine_rite
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = grain_district
+			}
+			district = {
+				type = villages_district
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = grain_district
+				level = 2
+				buildings = {}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_great_hall_2
+					castle_garrison_2
+				}
+			}
+			district = {
+				type = grain_district
+				level = 6
+				buildings = {
+					seasonal_labor_shared_1
+					minor_forestry_1
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+}
+####b_ilok
+3611 = { #ILOK
+	holding = none
+	#1st mention in XIIIth
+}
+####b_zemun
+3613 = { #ZEMUN (Seems to have already been a city before the XIIth)
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+	
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					farming_fields_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_town_watch_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					farming_fields_1
+				}
+			}
+		}
+	}
+
+}

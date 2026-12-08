@@ -4903,6 +4903,7 @@
 	}
 
 	1054.7.16 = {
+		culture = bavarian
 		rite = roman_rite
 	}
 

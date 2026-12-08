@@ -2858,6 +2858,251 @@
 	}
 }
 
+anglo_saxon_867_1 = {
+	name = "E_thelwulf" # Ealdorman of Berkshire
+	dynasty = anglo_saxon_aethelwulf
+	rite = roman_rite
+	culture = anglo_saxon
+	trait = education_martial_3
+	trait = brave
+	810.1.1 = {
+		birth = yes
+	}
+	871.1.4 = {
+		death = {
+			death_reason = death_battle
+		}
+	}
+}
+
+anglo_saxon_867_2 = {
+	name = "Wulfhere" # Ealdorman of Wiltshire
+	dynasty = anglo_saxon_wulfhere
+	rite = roman_rite
+	culture = anglo_saxon
+	trait = education_stewardship_2
+	825.1.1 = {
+		birth = yes
+	}
+	880.1.1 = {
+		death = yes
+	}
+}
+
+anglo_saxon_867_3 = {
+	name = "Alfred" # Ealdorman of Surrey
+	dynasty = anglo_saxon_alfred
+	rite = roman_rite
+	culture = anglo_saxon
+	trait = education_stewardship_2
+	830.1.1 = {
+		birth = yes
+	}
+	860.1.1 = {
+		add_spouse = anglo_saxon_867_4
+	}
+	888.1.1 = {
+		death = yes
+	}
+}
+
+anglo_saxon_867_4 = {
+	name = "WE_rburg" # wife of Ealdorman Alfred
+	female = yes
+	rite = roman_rite
+	culture = anglo_saxon
+	trait = education_diplomacy_1
+	840.1.1 = {
+		birth = yes
+	}
+	900.1.1 = {
+		death = yes
+	}
+}
+
+anglo_saxon_867_5 = {
+	name = "E_thelwald" # son of Ealdorman Alfred
+	dynasty = anglo_saxon_alfred
+	father = anglo_saxon_867_3
+	rite = roman_rite
+	culture = anglo_saxon
+	858.1.1 = {
+		birth = yes
+	}
+	900.1.1 = {
+		death = yes
+	}
+}
+
+anglo_saxon_867_6 = {
+	name = "Ealdred" # princeps in Essex
+	dynasty = anglo_saxon_ealdred
+	rite = roman_rite
+	culture = anglo_saxon
+	trait = education_stewardship_1
+	825.1.1 = {
+		birth = yes
+	}
+	880.1.1 = {
+		death = yes
+	}
+}
+
+anglo_saxon_867_7 = {
+	name = "Wulfred" # Ealdorman of Hampshire
+	dynasty = anglo_saxon_wulfred
+	rite = roman_rite
+	culture = anglo_saxon
+	trait = education_martial_2
+	835.1.1 = {
+		birth = yes
+	}
+	896.1.1 = {
+		death = yes
+	}
+}
+
+anglo_saxon_867_8 = {
+	name = "Eadwulf" # dux, later king's thegn in Sussex
+	dynasty = anglo_saxon_eadwulf
+	rite = roman_rite
+	culture = anglo_saxon
+	trait = education_martial_1
+	830.1.1 = {
+		birth = yes
+	}
+	896.1.1 = {
+		death = yes
+	}
+}
+
+anglo_saxon_867_9 = {
+	name = "Humberht" # princeps of the Tomsaete
+	dynasty = anglo_saxon_humberht
+	rite = roman_rite
+	culture = anglo_saxon
+	trait = education_stewardship_2
+	805.1.1 = {
+		birth = yes
+	}
+	868.1.1 = {
+		death = yes
+	}
+}
+
+anglo_saxon_867_10 = {
+	name = "Beornnoth" # Mercian ealdorman
+	dynasty = anglo_saxon_beornnoth
+	rite = roman_rite
+	culture = anglo_saxon
+	trait = education_martial_2
+	815.1.1 = {
+		birth = yes
+	}
+	875.1.1 = {
+		death = yes
+	}
+}
+
+anglo_saxon_867_11 = {
+	name = "Eanberht" # Mercian ealdorman
+	dynasty = anglo_saxon_eanberht
+	rite = roman_rite
+	culture = anglo_saxon
+	trait = education_diplomacy_2
+	815.1.1 = {
+		birth = yes
+	}
+	875.1.1 = {
+		death = yes
+	}
+}
+
+anglo_saxon_867_12 = {
+	name = "Eadred" # Mercian ealdorman
+	dynasty = anglo_saxon_eadred
+	rite = roman_rite
+	culture = anglo_saxon
+	trait = education_martial_1
+	820.1.1 = {
+		birth = yes
+	}
+	875.1.1 = {
+		death = yes
+	}
+}
+
+anglo_saxon_867_13 = {
+	name = "Dryhtwald" # Ealdorman of Kent, attested 863-868
+	dynasty = anglo_saxon_dryhtwald
+	rite = roman_rite
+	culture = anglo_saxon
+	trait = education_martial_2
+	820.1.1 = {
+		birth = yes
+	}
+	870.1.1 = {
+		death = yes
+	}
+}
+
+anglo_saxon_867_14 = {
+	name = "Ealhthryth" # daughter of Ealdorman Alfred, named in his will
+	female = yes
+	dynasty = anglo_saxon_alfred
+	rite = roman_rite
+	culture = anglo_saxon
+	father = anglo_saxon_867_3
+	mother = anglo_saxon_867_4
+	862.1.1 = {
+		birth = yes
+	}
+	900.1.1 = {
+		death = yes
+	}
+}
+
+anglo_saxon_867_15 = {
+	name = "Ealhhun" # Bishop of Worcester (845-872)
+	rite = roman_rite
+	culture = anglo_saxon
+	trait = education_learning_3
+	815.1.1 = {
+		birth = yes
+	}
+	872.1.1 = {
+		death = yes
+	}
+}
+
+anglo_saxon_867_16 = {
+	name = "Beornheard" # Mercian ealdorman under Burghred
+	dynasty = anglo_saxon_beornheard
+	rite = roman_rite
+	culture = anglo_saxon
+	trait = education_martial_2
+	820.1.1 = {
+		birth = yes
+	}
+	875.1.1 = {
+		death = yes
+	}
+}
+
+anglo_saxon_867_17 = {
+	name = "Wulflaf" # Mercian ealdorman under Burghred
+	dynasty = anglo_saxon_wulflaf
+	rite = roman_rite
+	culture = anglo_saxon
+	trait = education_stewardship_2
+	825.1.1 = {
+		birth = yes
+	}
+	880.1.1 = {
+		death = yes
+	}
+}
+
 163103 = {
 	name = "E_lla"
 	dna = "163103_aella_northumberland"
@@ -7153,7 +7398,7 @@
 	}
 }
 205253 = {
-	name = "Osberht"
+	name = "Osberht" # Deposed by Aella in 862, fell beside him at York
 	dynasty = 814
 	rite = roman_rite
 	culture = anglo_saxon
@@ -7161,8 +7406,10 @@
 	805.1.1 = {
 		birth = "805.1.1"
 	}
-	866.1.1 = {
-		death = "866.1.1"
+	867.3.21 = {
+		death = {
+			death_reason = death_battle
+		}
 	}
 }
 205254 = {
