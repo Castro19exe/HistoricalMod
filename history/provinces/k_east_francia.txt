@@ -3945,7 +3945,7 @@
 ###c_wittenberg
 ####b_wittenberg
 3173 = { #WITTENBERG
-	culture = polabian
+	culture = sorbian
 	rite = slavic_pagan
 	holding = tribal_holding
 
@@ -3981,7 +3981,6 @@
 	}
 
 	1150.1.1 = {
-		culture = saxon
 		rite = roman_rite
 	}
 

@@ -2145,24 +2145,27 @@ culture = lombard
 }
 ####b_ostia
 2576 = { #OSTIA
-	holding = church_holding
+	holding = city_holding
 	special_district_slot = pam_lateran_basilica_01_district
 
 	867.1.1 = {
 		districts = {
 			district = {
 				type = villages_district
+				buildings = {
+					village_butcher_1
+				}
 			}
 		}
 	}
-	
+
 	1066.1.1 = {
 		districts = {
 			district = {
-				type = temple_holding_district
+				type = city_holding_district
 				level = 2
 				buildings = {
-					temple_religious_fairs_2
+					city_magistrate_2
 				}
 			}
 			district = {
@@ -2179,11 +2182,10 @@ culture = lombard
 	1178.1.1 = {
 		districts = {
 			district = {
-				type = temple_holding_district
+				type = city_holding_district
 				level = 3
 				buildings = {
-					temple_religious_fairs_2
-					temple_hostels_2
+					city_magistrate_2
 				}
 			}
 			district = {

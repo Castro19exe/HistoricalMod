@@ -52,17 +52,11 @@ order_serjeants = { # for all Christian knightly orders
 	}
 
 	stack = 100
-	illustration = {
-		trigger = {
-			should_use_asian_maa_graphics = yes
-		}
 
-		reference = heavy_infantry_asia
-	}
+	illustration = { trigger = { should_use_asian_maa_graphics = yes } reference = heavy_infantry_asia }
 
-	illustration = {
-		reference = heavy_infantry
-	}
+	illustration = { reference = order_serjeants }
+
 	ai_quality = {
 		value = 80
 	}
@@ -119,17 +113,10 @@ order_knights = {
 
 	stack = 50
 
-	illustration = {
-		trigger = {
-			should_use_asian_maa_graphics = yes
-		}
+	illustration = { trigger = { should_use_asian_maa_graphics = yes } reference = heavy_cavalry_asia }
 
-		reference = heavy_cavalry_asia
-	}
-
-	illustration = {
-		reference = heavy_cavalry
-	}
+	illustration = { reference = order_knights }
+	
 	ai_quality = {
 		value = 40
 	}

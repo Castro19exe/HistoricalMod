@@ -4541,6 +4541,8 @@ e_britannia = {
 
 				cultural_names = {
 					#This name is actually Anglo-Saxon, but the original Welsh name, Ergyng, is long dead by 867. Arcenefelde is the archaic term for the area after the conquest, and the name used by/to refer to the Welsh-speaking portions of the county, with Herefordshire referring to the Anglo-Saxons/English.
+					name_list_anglo_saxon = Herefordscir
+					name_list_old_saxon = Herefordscir
 					name_list_welsh = cn_arcenefelde
 					name_list_cumbrian = cn_arcenefelde
 				}
@@ -4560,12 +4562,28 @@ e_britannia = {
 					province = 1633
 
 					color = { 110 45 35 }
+
+					cultural_names = {
+						name_list_anglo_saxon = Wicgamor
+						name_list_old_saxon = Wicgamor
+						name_list_welsh = Chorsydd
+						name_list_cumbrian = Chorsydd
+						name_list_cornish = Chorsydd
+						name_list_breton = Chorsydd	
+					}
 				}
 
 				b_clifford = {
 					province = 1634
 					
 					color = { 110 45 35 }
+
+					cultural_names = {
+						name_list_welsh = Clogwyn
+						name_list_cumbrian = Clogwyn
+						name_list_cornish = Clogwyn
+						name_list_breton = Clogwyn
+					}
 				}
 			}
 		}
@@ -24020,6 +24038,10 @@ e_wendish_empire = {
 
 				cultural_names = {
 					name_list_polabian = cn_kissinia
+					name_list_norse = Raudstok
+					name_list_swedish = Raudstok
+					name_list_norwegian = Raudstok
+					name_list_danish = Raudstok
 				}
 
 				b_rostock = {
@@ -54169,15 +54191,39 @@ e_france = {
 			c_neuchatel = {
 				color = { 135 55 45 }
 
+				cultural_names = {
+					name_list_bavarian = "Neuenburg am See"
+					name_list_franconian = "Neuenburg am See"
+					name_list_saxon = "Neuenburg am See"
+					name_list_swabian = "Neuenburg am See"
+					name_list_thuringian = "Neuenburg am See"
+				}
+
 				b_neuchatel = {
 					province = 2460
 
 					color = { 135 55 45 }
+
+					cultural_names = {
+						name_list_bavarian = "Neuenburg am See"
+						name_list_franconian = "Neuenburg am See"
+						name_list_saxon = "Neuenburg am See"
+						name_list_swabian = "Neuenburg am See"
+						name_list_thuringian = "Neuenburg am See"
+					}
 				}
 				b_pontarlier = {
 					province = 2074
 
 					color = { 135 55 45 }
+
+					cultural_names = {
+						name_list_bavarian = Bünterlin
+						name_list_franconian = Bünterlin
+						name_list_german = Bünterlin
+						name_list_saxon = Bünterlin
+						name_list_swabian = Bünterlin
+					}
 				}
 			}
 		}

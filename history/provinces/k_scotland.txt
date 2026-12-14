@@ -694,7 +694,7 @@
 		}
 	}
 	1080.1.1 = { 
-		culture = norse_gaelic # Vikings had settled and intermarried with the local gaelic population
+		culture = norse_gael # Vikings had settled and intermarried with the local gaelic population
 	}
 	1178.1.1 = {
 		districts = {
@@ -1310,7 +1310,7 @@
 		}
 	}
 	1080.1.1 = { 
-		culture = norse_gaelic # Vikings had settled and intermarried with the local gaelic population
+		culture = norse_gael # Vikings had settled and intermarried with the local gaelic population
 	}
 
 	1178.1.1 = {
@@ -1469,7 +1469,7 @@
 		}
 	}
 	1080.1.1 = { 
-		culture = norse_gaelic # Vikings had settled and intermarried with the local gaelic population
+		culture = norse_gael # Vikings had settled and intermarried with the local gaelic population
 	}
 
 	1178.1.1 = {
@@ -1590,7 +1590,9 @@
 			}
 		}
 	}
-
+	1080.1.1 = { 
+		culture = norse_gael # Vikings had settled and intermarried with the local gaelic population
+	}
 	1178.1.1 = {
 		districts = {
 			district = {

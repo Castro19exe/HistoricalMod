@@ -1141,8 +1141,8 @@
 }
 ####b_kandava
 112 = { #KANDAVA
-	culture = estonian
-	rite = finnish_pagan
+	culture = latgalian
+	rite = baltic_pagan
 	holding = tribal_holding
 
 	867.1.1 = {

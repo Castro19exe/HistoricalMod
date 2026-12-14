@@ -202,16 +202,13 @@
 		}
 	}
 
-	1106.1.1 = {
-		holding = church_holding # Southwark Priory
-	}
 	1178.1.1 = {
 		districts = {
 			district = {
-				type = temple_holding_district
+				type = city_holding_district
 				level = 3
 				buildings = {
-					temple_hospices_2
+					city_town_market_2
 				}
 			}
 			district = {

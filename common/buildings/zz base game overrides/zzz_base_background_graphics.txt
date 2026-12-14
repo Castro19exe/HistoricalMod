@@ -12,13 +12,13 @@ walls_00 = {
 	is_enabled = {
         OR = {
             fort_level < 1
-            AND = {
-                fort_level > 0
-                NOR = {
-                    has_building_or_higher = "tribe_01"
-                    has_building_or_higher = "pb_walls_01"
-                }
-            }
+			# AND = {
+			# 	fort_level > 0
+			# 	NOR = {
+			# 		has_building_or_higher = "tribe_01"
+			# 		has_building_or_higher = "pb_walls_01"
+			# 	}
+			# }
             # Using the no_wall holding graphics for cities with special walls so that they don't have double walls
             has_building_or_higher = "city_wall_of_toledo_01"			
             has_building_or_higher = "roman_wall_of_lugo_01"
@@ -69,13 +69,7 @@ walls_01_tribal = {
 		has_building_or_higher = "tribe_01"
 		fort_level > 0
 		NOR = {
-			has_building_or_higher = "pb_walls_01"
-			has_building_or_higher = "palisades_01"
-			has_building_or_higher = "curtain_walls_01"
-			has_building_or_higher = "hill_forts_01"
-			has_building_or_higher = "ramparts_01"
-			has_building_or_higher = "watchtowers_01"
-			has_building_or_higher = "temple_citadel_01"
+			# has_building_or_higher = "pb_walls_01"
 			has_building_or_higher = "theodosian_walls_01"
 			has_building_or_higher = "walls_of_benin_01"
 			has_building_or_higher = "walls_of_genoa_01"
@@ -277,14 +271,20 @@ walls_01 = {
 	is_enabled = {
 		OR = {
 			# These buildings will trigger the visual "upgrade" to this wall asset
-			has_building_or_higher = "pb_walls_01"
+			# has_building_or_higher = "pb_walls_01"
+			root = {
+				not = { has_building_or_higher = "tribe_01" }
+				scope:holder = { not = { government_has_flag = government_is_nomadic } }
+				fort_level > 0
+				fort_level <= 5
+			}
 			scope:holder = {
 				government_has_flag = government_is_nomadic
 				root = { fort_level = 1 }
 			}
 		}
 		NOR = {
-			has_building_or_higher = "pb_walls_02"
+			# has_building_or_higher = "pb_walls_02"
 			has_building_or_higher = "theodosian_walls_01"
 			has_building_or_higher = "walls_of_benin_01"
 			has_building_or_higher = "walls_of_genoa_01"
@@ -503,14 +503,20 @@ walls_02 = {
 	is_enabled = {
 		OR = {
 			# These buildings will trigger the visual "upgrade" to this wall asset
-			has_building_or_higher = "pb_walls_02"
+			# has_building_or_higher = "pb_walls_02"
+			root = {
+				not = { has_building_or_higher = "tribe_01" }
+				scope:holder = { not = { government_has_flag = government_is_nomadic } }
+				fort_level > 5
+				fort_level <= 10
+			}
 			scope:holder = {
 				government_has_flag = government_is_nomadic
 				root = { fort_level = 2 }
 			}
 		}
 		NOR = {
-			has_building_or_higher = "pb_walls_03"
+			# has_building_or_higher = "pb_walls_03"
 			has_building_or_higher = "theodosian_walls_01"
 			has_building_or_higher = "walls_of_benin_01"
 			has_building_or_higher = "walls_of_genoa_01"
@@ -752,7 +758,13 @@ walls_03 = {
 		}
 		OR = {
 			# These buildings will trigger the visual "upgrade" to this wall asset
-			has_building_or_higher = "pb_walls_03"
+			# has_building_or_higher = "pb_walls_03"
+			root = {
+				not = { has_building_or_higher = "tribe_01" }
+				scope:holder = { not = { government_has_flag = government_is_nomadic } }
+				fort_level > 10
+				fort_level <= 15
+			}
 			has_building_or_higher = "walls_of_benin_01"
 			has_building_or_higher = "walls_of_genoa_01"
 			has_building_or_higher = "aurelian_walls_01"
@@ -762,7 +774,7 @@ walls_03 = {
 			}
 		}
 		NOR = {
-			has_building_or_higher = "pb_walls_04"
+			# has_building_or_higher = "pb_walls_04"
 			has_building_or_higher = "theodosian_walls_01"
 			has_building_or_higher = "city_wall_of_toledo_01"
 			has_building_or_higher = "roman_wall_of_lugo_01"
@@ -1009,7 +1021,12 @@ walls_04 = {
 		}
 		OR = {
 			# These buildings will trigger the visual "upgrade" to this wall asset
-			has_building_or_higher = "pb_walls_04"
+			# has_building_or_higher = "pb_walls_04"
+			root = {
+				not = { has_building_or_higher = "tribe_01" }
+				scope:holder = { not = { government_has_flag = government_is_nomadic } }
+				fort_level > 15
+			}
 			has_building_or_higher = "theodosian_walls_01"
 			scope:holder = {
 				government_has_flag = government_is_nomadic
