@@ -37,8 +37,6 @@
 		holding = castle_holding	#city foundation
 	}
 	1066.1.1 = {
-		culture = swedish
-
 		province_size = 2
 		districts = {
 			district = {
@@ -74,6 +72,7 @@
 
 	}
 	1090.1.1 = {
+		culture = swedish
 		rite = roman_rite
 	}
 	1178.1.1 = {
@@ -190,7 +189,6 @@
 	}
 
 	1066.1.1 = {
-		culture = swedish
 		holding = castle_holding
 		districts = {
 			district = {
@@ -216,6 +214,7 @@
 
 	}
 	1085.1.1 = {
+		culture = swedish
 		rite = roman_rite
 	}
 
@@ -465,7 +464,6 @@
 	}
 
 	1066.1.1 = {
-		culture = swedish
 		holding = castle_holding
 		districts = {
 			district = {
@@ -488,6 +486,7 @@
 
 	}
 	1090.1.1 = {
+		culture = swedish
 		rite = roman_rite
 	}
 
@@ -2129,7 +2128,6 @@
 	}
 
 	1066.1.1 = {
-		culture = swedish
 		holding = castle_holding
 		districts = {
 			district = {
@@ -2151,6 +2149,7 @@
 
 	}
 	1123.1.1 = {
+		culture = swedish
 		rite = roman_rite
 		#Around the time of the "crusade" against Sm�land
 	}
@@ -2257,8 +2256,6 @@
 	}
 
 	1066.1.1 = {
-		culture = swedish
-		rite = roman_rite
 		holding = castle_holding
 		districts = {
 			district = {
@@ -2278,6 +2275,11 @@
 			}
 		}
 
+	}
+	1123.1.1 = {
+		culture = swedish
+		rite = roman_rite
+		#Around the time of the "crusade" against Sm�land
 	}
 
 	1178.1.1 = {
@@ -2373,8 +2375,6 @@
 	}
 
 	1066.1.1 = {
-		culture = swedish
-		rite = roman_rite
 		holding = castle_holding
 		districts = {
 			district = {
@@ -2395,6 +2395,11 @@
 			}
 		}
 
+	}
+	1123.1.1 = {
+		culture = swedish
+		rite = roman_rite
+		#Around the time of the "crusade" against Sm�land
 	}
 
 	1178.1.1 = {
@@ -2585,7 +2590,6 @@
 	}
 
 	1066.1.1 = {
-		culture = swedish
 		holding = castle_holding
 		districts = {
 			district = {
@@ -2608,6 +2612,7 @@
 
 	}
 	1085.1.1 = {
+		culture = swedish
 		rite = roman_rite
 	}
 
@@ -2674,7 +2679,6 @@
 	}
 
 	1066.1.1 = {
-		culture = swedish
 		holding = castle_holding
 		districts = {
 			district = {
@@ -2700,6 +2704,7 @@
 
 	}
 	1090.1.1 = {
+		culture = swedish
 		rite = roman_rite
 	}
 
@@ -2764,7 +2769,6 @@
 	}
 
 	1066.1.1 = {
-		culture = swedish
 		districts = {
 			district = {
 				type = tribal_holding_district
@@ -2781,6 +2785,7 @@
 	}
 
 	1178.1.1 = {
+		culture = swedish
 		districts = {
 			district = {
 				type = forestry_district

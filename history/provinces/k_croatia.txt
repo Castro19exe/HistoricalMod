@@ -345,7 +345,7 @@
 }
 ####b_sibenik
 3550 = { #SIBENIK
-	holding = none
+	holding = church_holding
 
 	867.1.1 = {
 		districts = {
@@ -360,7 +360,6 @@
 	}
 	
 	1066.1.1 = {
-		holding = church_holding
 		#1st mentionned under its name in 1066, couldn't pass that coincidence !
 		#Set as church_holding so we have all 3 types in the county
 		districts = {
@@ -865,7 +864,6 @@
 3541 = { #DREZNIK
 	holding = none
 }
-
 ###c_cherso
 ####b_cres
 2521 = { #CRES (Cherso)
@@ -1159,7 +1157,7 @@
 }
 ####b_cazma
 3533 = { #CAZMA
-	holding = none
+	holding = church_holding
 
 	867.1.1 = {
 		districts = {

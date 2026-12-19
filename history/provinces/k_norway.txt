@@ -1754,11 +1754,7 @@
 			}
 		}
 	}
-
-	1020.1.1 = {
-		culture = norwegian
-	}
-
+	
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -1781,6 +1777,7 @@
 	}
 
 	1070.1.1 = {
+		culture = norwegian
 		rite = roman_rite
 	}
 
@@ -1829,10 +1826,6 @@
 		}
 	}
 
-	1020.1.1 = {
-		culture = norwegian
-		#religion = catholic
-	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -1849,6 +1842,7 @@
 	}
 
 	1070.1.1 = {
+		culture = norwegian
 		rite = roman_rite
 	}
 
@@ -1892,9 +1886,6 @@
 		}
 	}
 
-	1020.1.1 = {
-		culture = norwegian
-	}
 	1066.1.1 = {
 		districts = {
 			district = {
@@ -1908,6 +1899,7 @@
 	}
 
 	1070.1.1 = {
+		culture = norwegian
 		rite = roman_rite
 	}
 
@@ -1960,10 +1952,6 @@
 		}
 	}
 
-	930.1.1 = {
-		culture = icelandic
-	}
-
 	1000.1.1 = {
 		rite = roman_rite
 	}
@@ -1989,6 +1977,10 @@
 				}
 			}
 		}
+	}
+
+	1090.1.1 = {
+		culture = icelandic
 	}
 
 	1178.1.1 = {
@@ -2044,10 +2036,6 @@
 		}
 	}
 
-	930.1.1 = {
-		culture = icelandic
-	}
-
 	1000.1.1 = {
 		rite = roman_rite
 	}
@@ -2064,6 +2052,10 @@
 				type = forestry_district
 			}
 		}
+	}
+
+	1090.1.1 = {
+		culture = icelandic
 	}
 
 	1178.1.1 = {
@@ -2111,9 +2103,6 @@
 		}
 	}
 
-	930.1.1 = {
-		culture = icelandic
-	}
 
 	1000.1.1 = {
 		rite = roman_rite
@@ -2138,6 +2127,10 @@
 				}
 			}
 		}
+	}
+
+	1090.1.1 = {
+		culture = icelandic
 	}
 
 	1178.1.1 = {
@@ -2181,9 +2174,6 @@
 		}
 	}
 
-	930.1.1 = {
-		culture = icelandic
-	}
 
 	1000.1.1 = {
 		rite = roman_rite
@@ -2207,6 +2197,10 @@
 				}
 			}
 		}
+	}
+
+	1090.1.1 = {
+		culture = icelandic
 	}
 
 	1178.1.1 = {

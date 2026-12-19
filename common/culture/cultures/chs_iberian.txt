@@ -7,6 +7,7 @@
 	heritage = heritage_iberian
 	language = language_arabic
 	martial_custom = martial_custom_male_only
+	head_determination = head_determination_domain
 	traditions = {
 		tradition_hit_and_run
 	}
@@ -38,8 +39,10 @@
 	unit_gfx = { iberian_muslim_unit_gfx }
 
 	ethnicities = {
-		10 = arab
-		10 = mediterranean
+		50 = arab
+		42 = mediterranean
+		5 = mediterranean_fair_hair
+		3 = mediterranean_ginger
 	}
 }
 
@@ -50,12 +53,14 @@ basque = {
 	heritage = heritage_iberian
 	language = language_basque
 	martial_custom = martial_custom_male_only
+	head_determination = head_determination_domain
 	traditions = {
 		tradition_isolationist
 		tradition_stalwart_defenders
 		tradition_mountaineers
 		tradition_wedding_ceremonies
 	}
+
 	dlc_tradition = {
 		trait = tradition_fp2_ritualised_friendship
 		requires_dlc_flag = the_fate_of_iberia
@@ -69,11 +74,9 @@ basque = {
 	unit_gfx = { iberian_christian_unit_gfx }
 	
 	ethnicities = {
-		5 = mediterranean
-		1 = caucasian_blond
-		1 = caucasian_ginger
-		2 = caucasian_brown_hair
-		1 = caucasian_dark_hair
+		75 = mediterranean
+		17 = mediterranean_fair_hair
+		8 = mediterranean_ginger
 	}
 }
 
@@ -86,6 +89,7 @@ castilian = {
 	heritage = heritage_iberian
 	language = language_iberian
 	martial_custom = martial_custom_male_only
+	head_determination = head_determination_domain
 	traditions = {
 		tradition_martial_admiration
 		tradition_castle_keepers
@@ -110,10 +114,9 @@ castilian = {
 	unit_gfx = { iberian_christian_unit_gfx }
 	
 	ethnicities = {
-		7 = mediterranean
-		1 = caucasian_blond
-		1 = caucasian_brown_hair
-		1 = caucasian_dark_hair
+		85 = mediterranean
+		10 = mediterranean_fair_hair
+		5 = mediterranean_ginger
 	}
 }
 
@@ -126,6 +129,7 @@ catalan = {
 	heritage = heritage_iberian
 	language = language_occitano_romance
 	martial_custom = martial_custom_male_only
+	head_determination = head_determination_domain
 	traditions = {
 		tradition_visigothic_codes
 		tradition_maritime_mercantilism
@@ -146,10 +150,9 @@ catalan = {
 	unit_gfx = { iberian_christian_unit_gfx }
 	
 	ethnicities = {
-		6 = mediterranean
-		1 = caucasian_blond
-		2 = caucasian_brown_hair
-		1 = caucasian_dark_hair
+		85 = mediterranean
+		10 = mediterranean_fair_hair
+		5 = mediterranean_ginger
 	}
 }
 
@@ -162,6 +165,7 @@ portuguese = {
 	heritage = heritage_iberian
 	language = language_iberian
 	martial_custom = martial_custom_male_only
+	head_determination = head_determination_domain
 	traditions = {
 		tradition_chivalry
 		tradition_fervent_temple_builders
@@ -181,10 +185,9 @@ portuguese = {
 	unit_gfx = { iberian_christian_unit_gfx }
 	
 	ethnicities = {
-		7 = mediterranean
-		1 = caucasian_blond
-		1 = caucasian_brown_hair
-		1 = caucasian_dark_hair
+		85 = mediterranean
+		10 = mediterranean_fair_hair
+		5 = mediterranean_ginger
 	}
 }
 
@@ -197,6 +200,7 @@ galician = {
 	heritage = heritage_iberian
 	language = language_iberian
 	martial_custom = martial_custom_male_only
+	head_determination = head_determination_domain
 	traditions = {
 		tradition_monastic_communities
 		tradition_highland_warriors
@@ -216,10 +220,9 @@ galician = {
 	unit_gfx = { iberian_christian_unit_gfx }
 	
 	ethnicities = {
-		7 = mediterranean
-		1 = caucasian_blond
-		1 = caucasian_brown_hair
-		1 = caucasian_dark_hair
+		75 = mediterranean
+		17 = mediterranean_fair_hair
+		8 = mediterranean_ginger
 	}
 }
 
@@ -232,6 +235,7 @@ asturleonese = {
 	heritage = heritage_iberian
 	language = language_iberian
 	martial_custom = martial_custom_male_only
+	head_determination = head_determination_domain
 	traditions = {
 		tradition_hit_and_run
 		tradition_mountaineers
@@ -251,10 +255,9 @@ asturleonese = {
 	unit_gfx = { iberian_christian_unit_gfx }
 	
 	ethnicities = {
-		7 = mediterranean
-		1 = caucasian_blond
-		1 = caucasian_brown_hair
-		1 = caucasian_dark_hair
+		75 = mediterranean
+		17 = mediterranean_fair_hair
+		8 = mediterranean_ginger
 	}
 }
 
@@ -267,7 +270,9 @@ aragonese = {
 	heritage = heritage_iberian
 	language = language_occitano_romance
 	martial_custom = martial_custom_male_only
+	head_determination = head_determination_domain
 	traditions = {
+		tradition_visigothic_codes
 		tradition_martial_admiration
 		tradition_mountaineers
 	}
@@ -290,9 +295,8 @@ aragonese = {
 	unit_gfx = { iberian_christian_unit_gfx }
 	
 	ethnicities = {
-		7 = mediterranean
-		1 = caucasian_blond
-		1 = caucasian_brown_hair
-		1 = caucasian_dark_hair
+		85 = mediterranean
+		10 = mediterranean_fair_hair
+		5 = mediterranean_ginger
 	}
 }

@@ -91,7 +91,6 @@ norwegian = {
 }
 
 icelandic = {
-	#color = { 0.71 0.83 0.94 }
 	color = { 140 200 240 }
 	created = 1090.1.1
 	parents = { norse }
@@ -402,7 +401,7 @@ gute = {
 }
 
 gutish = {
-	color = { 0.612 0.859 0.988 }
+	color = { 0.71 0.83 0.94 }
 	created = 1000.1.1
 	parents = { gute }
 	
@@ -428,7 +427,7 @@ gutish = {
 		fallback = tradition_runestones
 	}
 	
-	name_list = name_list_norse
+	name_list = name_list_swedish
 	
 	coa_gfx = { swedish_coa_gfx western_coa_gfx }
 	building_gfx = { northern_building_gfx }

@@ -431,6 +431,12 @@
 			district = {
 				type = grain_district
 			}
+			district = {
+				type = tribal_military_district
+				level = 1
+				buildings = {
+				}
+			}
 		}
 
 	}
@@ -1147,6 +1153,12 @@
 			district = {
 				type = cattle_district
 			}
+			district = {
+				type = tribal_military_district
+				level = 1
+				buildings = {
+				}
+			}
 		}
 	}
 
@@ -1218,13 +1230,13 @@
 		province_size = 2
 	}
 	935.1.1 = {
-		holding = castle_holding
+		holding = city_holding
 	}
 	1066.1.1 = {
 		province_size = 3
 		districts = {
 			district = {
-				type = castle_holding_district
+				type = city_holding_district
 				level = 2
 			}
 			district = {
@@ -1241,11 +1253,11 @@
 		province_size = 3
 		districts = {
 			district = {
-				type = castle_holding_district
+				type = city_holding_district
 				level = 3
 				buildings = {
-					castle_training_grounds_2
-					castle_citadel_2
+					city_town_watch_2
+					city_council_hall_2
 				}
 			}
 			district = {
@@ -1537,11 +1549,10 @@
 ####b_murany
 3858 = { #MURANY (1st mention in the XIIIth century)
 	holding = none
-	#1st mention in the XIIIth century
 }
 ####b_rimaszombat
 3859 = { #RIMASZOMBAT
-	holding = none
+	holding = city_holding
 
 	867.1.1 = {
 		districts = {
@@ -1549,10 +1560,6 @@
 	}
 	
 	1066.1.1 = {
-		holding = city_holding
-		#1st mention in 1271 but settlements from VIIth century
-		#Market town built probably in the 2nd half of XIth
-
 		districts = {
 			district = {
 				type = city_holding_district
@@ -3148,6 +3155,12 @@
 			district = {
 				type = horses_district
 			}
+			district = {
+				type = tribal_military_district
+				level = 1
+				buildings = {
+				}
+			}
 		}
 	}
 	
@@ -3313,6 +3326,12 @@
 			district = {
 				type = millet_district
 			}
+			district = {
+				type = tribal_military_district
+				level = 1
+				buildings = {
+				}
+			}
 		}
 	}
 	
@@ -3321,7 +3340,7 @@
 	}
 	935.1.1 = {
 		holding = castle_holding
-		#Date used to switch ti feudal_government in title history
+		#Date used to switch to feudal_government in title history
 	}
 	950.1.1 = {
 		culture = hungarian
@@ -4000,6 +4019,12 @@
 		districts = {
 			district = {
 				type = mine_district
+			}
+			district = {
+				type = tribal_military_district
+				level = 1
+				buildings = {
+				}
 			}
 		}
 
@@ -4709,6 +4734,12 @@
 				buildings = {
 				}
 			}
+			district = {
+				type = tribal_military_district
+				level = 1
+				buildings = {
+				}
+			}
 		}
 	}
 	
@@ -5092,7 +5123,7 @@
 	}
 	935.1.1 = {
 		holding = castle_holding
-		#Date used to switch ti feudal_government in title history
+		#Date used to switch to feudal_government in title history
 	}
 	950.1.1 = {
 		culture = hungarian
@@ -5399,6 +5430,12 @@
 				type = forestry_district
 				level = 2
 			}
+			district = {
+				type = tribal_military_district
+				level = 1
+				buildings = {
+				}
+			}
 		}
 	}
 	
@@ -5408,7 +5445,7 @@
 	}
 	935.1.1 = {
 		holding = castle_holding
-		#Date used to switch ti feudal_government in title history
+		#Date used to switch to feudal_government in title history
 	}
 	1066.1.1 = {
 		districts = {
@@ -6016,7 +6053,7 @@
 
 	935.1.1 = {
 		holding = castle_holding
-		#Date used to switch ti feudal_government in title history
+		#Date used to switch to feudal_government in title history
 	}
 	1000.1.1 = {
 		culture = hungarian
@@ -6135,6 +6172,12 @@
 		districts = {
 			district = {
 				type = mine_district
+			}
+			district = {
+				type = tribal_military_district
+				level = 1
+				buildings = {
+				}
 			}
 		}
 	}

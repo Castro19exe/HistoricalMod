@@ -24169,8 +24169,13 @@ e_wendish_empire = {
 					name_list_danish = Rygen
 				}
 
-				b_rugen = {
+				b_rugen = {  # Bergen
 					province = 2811
+
+					color = { 163 162 145 }
+				}
+				b_bergen = { # Temple of Arkona
+					province = 13328
 
 					color = { 163 162 145 }
 
@@ -24179,11 +24184,6 @@ e_wendish_empire = {
 						name_list_polish = cn_arkona
 						name_list_pommeranian = cn_arkona
 					}
-				}
-				b_bergen = {
-					province = 13328
-
-					color = { 163 162 145 }
 				}
 			}
 

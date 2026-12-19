@@ -1,4 +1,5 @@
 ﻿l_english:
+ knight_culture_player_consonant: "[GetPlayer.Custom( 'KnightCultureConsonant' )]"
  knight_culture_player:0 "[GetPlayer.Custom( 'KnightCulture' )]"
  knight_culture_player_plural:0 "[GetPlayer.Custom( 'KnightCulturePlural' )]"
  knight_culture_player_no_tooltip:0 "[GetPlayer.Custom( 'KnightCultureNoTooltip' )]"
@@ -77,7 +78,12 @@
  knight_bushi_no_tooltip_lowercase_plural_possessive: "bushi"
  knight_bushi_no_tooltip_lowercase_adjective: "bushi"
 
- knight_thane_no_tooltip_lowercase:0 "theGN"
+ knight_enforcer_no_tooltip_lowercase: "enforcer"
+ knight_enforcer_no_tooltip_lowercase_plural: "enforcers"
+ knight_enforcer_no_tooltip_lowercase_plural_possessive: "enforcers'"
+ knight_enforcer_no_tooltip_lowercase_adjective: "enforcer"
+ 
+ knight_thane_no_tooltip_lowercase:0 "thegn"
  knight_thane_no_tooltip_lowercase_plural:0 "thegns"
  knight_thane_no_tooltip_lowercase_plural_possessive:0 "thegns'"
  knight_thane_no_tooltip_lowercase_adjective:0 "thegn"
@@ -106,6 +112,9 @@
 
  knight_bushi: "[Concept( 'knight', '$knight_bushi_no_tooltip|q$' )|E]"
  knight_bushi_plural: "[Concept( 'knight', '$knight_bushi_no_tooltip_plural|q$' )|E]"
+
+ knight_enforcer: "[Concept( 'knight', '$knight_enforcer_no_tooltip|q$' )|E]"
+ knight_enforcer_plural: "[Concept( 'knight', '$knight_enforcer_no_tooltip_plural|q$' )|E]"
 
  knight_thane:0 "[Concept( 'knight', '$knight_thane_no_tooltip|q$' )|E]"
  knight_thane_plural:0 "[Concept( 'knight', '$knight_thane_no_tooltip_plural|q$' )|E]"

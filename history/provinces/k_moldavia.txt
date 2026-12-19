@@ -318,6 +318,12 @@
 			district = {
 				type = wool_district
 			}
+			district = {
+				type = tribal_military_district
+				level = 1
+				buildings = {
+				}
+			}
 		}
 	}
 
@@ -489,6 +495,12 @@
 		districts = {
 			district = {
 				type = honey_district
+			}
+			district = {
+				type = tribal_military_district
+				level = 1
+				buildings = {
+				}
 			}
 		}
 	}
@@ -867,6 +879,12 @@
 			district = {
 				type = honey_district
 			}
+			district = {
+				type = tribal_military_district
+				level = 1
+				buildings = {
+				}
+			}
 		}
 	}
 
@@ -892,6 +910,12 @@
 			district = {
 				type = honey_district
 			}
+			district = {
+				type = tribal_military_district
+				level = 1
+				buildings = {
+				}
+			}
 		}
 
 	}
@@ -901,6 +925,12 @@
 		districts = {
 			district = {
 				type = honey_district
+			}
+			district = {
+				type = tribal_military_district
+				level = 1
+				buildings = {
+				}
 			}
 		}
 	}
@@ -928,7 +958,7 @@
 	1066.1.1 = {
 		culture = pecheneg
 		rite = tengri_pagan
-		holding = nomad_holding # pecheneg rule
+		holding = nomad_holding
 	}
 	1178.1.1 = {
 		culture = vlach

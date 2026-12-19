@@ -1,18 +1,18 @@
-﻿heritage_gaulish = {
+﻿heritage_east_germanic = {
 	type = heritage
 	is_shown = {
 		heritage_is_shown_trigger = {
-			HERITAGE = heritage_gaulish
+			HERITAGE = heritage_east_germanic
 		}
 	}
 	audio_parameter = european
 }
 
-heritage_east_germanic = {
+heritage_gaulish = {
 	type = heritage
 	is_shown = {
 		heritage_is_shown_trigger = {
-			HERITAGE = heritage_east_germanic
+			HERITAGE = heritage_gaulish
 		}
 	}
 	audio_parameter = european
@@ -33,16 +33,6 @@ heritage_thracian = {
 	is_shown = {
 		heritage_is_shown_trigger = {
 			HERITAGE = heritage_thracian
-		}
-	}
-	audio_parameter = european
-}
-
-heritage_caucasian = {
-	type = heritage
-	is_shown = {
-		heritage_is_shown_trigger = {
-			HERITAGE = heritage_caucasian
 		}
 	}
 	audio_parameter = european

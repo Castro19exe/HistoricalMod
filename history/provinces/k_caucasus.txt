@@ -365,6 +365,12 @@
 			district = {
 				type = cattle_district
 			}
+			district = {
+				type = tribal_military_district
+				level = 1
+				buildings = {
+				}
+			}
 		}
 	}
 
@@ -383,6 +389,12 @@
 			district = {
 				type = cattle_district
 			}
+			district = {
+				type = tribal_military_district
+				level = 1
+				buildings = {
+				}
+			}
 		}
 	}
 
@@ -390,6 +402,12 @@
 		districts = {
 			district = {
 				type = cattle_district
+			}
+			district = {
+				type = tribal_military_district
+				level = 1
+				buildings = {
+				}
 			}
 		}
 	}
@@ -486,7 +504,6 @@
 	}
 	1066.1.1 = {
 		culture = durdzuk
-		rite = hanafi
 		rite = hanafi
 
 		province_size = 4

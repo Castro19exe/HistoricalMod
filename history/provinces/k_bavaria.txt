@@ -1002,12 +1002,12 @@
 	holding = none
 
 	1120.1.1 = {
-		holding = castle_holding
+		holding = church_holding
 	}
 	1178.1.1 = {
 		districts = {
 			district = {
-				type = castle_holding_district
+				type = temple_holding_district
 				level = 1
 			}
 			district = {
@@ -1019,7 +1019,7 @@
 }
 ####b_osterhofen
 13472 = { #OSTERHOFEN
-	holding = castle_holding
+	holding = church_holding
 
 	867.1.1 = {
 		districts = {
@@ -1493,7 +1493,7 @@
 2960 = { #PASSAU
 	culture = bavarian
 	rite = carolingian_christianity
-	holding = church_holding
+	holding = castle_holding
 
 	867.1.1 = {
 		districts = {
@@ -1514,10 +1514,10 @@
 	1066.1.1 = {
 		districts = {
 			district = {
-				type = temple_holding_district
+				type = castle_holding_district
 				level = 2
 				buildings = {
-					temple_hostels_2
+					castle_court_2
 				}
 			}
 			district = {
@@ -1540,11 +1540,11 @@
 	1178.1.1 = {
 		districts = {
 			district = {
-				type = temple_holding_district
+				type = castle_holding_district
 				level = 3
 				buildings = {
-					temple_religious_fairs_2
-					temple_hostels_2
+					castle_great_hall_2
+					castle_court_2
 				}
 			}
 			district = {
@@ -1675,7 +1675,7 @@
 2878 = { #EICHTSTAD
 	culture = bavarian
 	rite = carolingian_christianity
-	holding = church_holding
+	holding = castle_holding
 
 	867.1.1 = {
 		districts = {
@@ -1697,7 +1697,7 @@
 	1066.1.1 = {
 		districts = {
 			district = {
-				type = temple_holding_district
+				type = castle_holding_district
 				level = 2
 			}
 			district = {
@@ -1717,11 +1717,11 @@
 	1178.1.1 = {
 		districts = {
 			district = {
-				type = temple_holding_district
+				type = castle_holding_district
 				level = 3
 				buildings = {
-					temple_reliquary_2
-					temple_hostels_2
+					castle_great_hall_2
+					castle_court_2
 				}
 			}
 			district = {
@@ -1745,12 +1745,12 @@
 	holding = none
 
 	1050.1.1 = {
-		holding = castle_holding
+		holding = church_holding
 	}
 	1066.1.1 = {
 		districts = {
 			district = {
-				type = castle_holding_district
+				type = temple_holding_district
 				level = 1
 			}
 			district = {
@@ -1762,7 +1762,7 @@
 	1178.1.1 = {
 		districts = {
 			district = {
-				type = castle_holding_district
+				type = temple_holding_district
 				level = 2
 			}
 			district = {
@@ -3114,7 +3114,7 @@
 2778 = { #AUGSBURG
 	culture = swabian
 	rite = carolingian_christianity
-	holding = church_holding
+	holding = castle_holding
 
 	867.1.1 = {
 		province_size = 3
@@ -3145,7 +3145,7 @@
 		province_size = 3
 		districts = {
 			district = {
-				type = temple_holding_district
+				type = castle_holding_district
 				level = 2
 			}
 			district = {
@@ -3176,11 +3176,11 @@
 		province_size = 4
 		districts = {
 			district = {
-				type = temple_holding_district
+				type = castle_holding_district
 				level = 3
 				buildings = {
-					temple_hospices_2
-					temple_religious_fairs_2
+					castle_citadel_2
+					castle_great_hall_2
 				}
 			}
 			district = {
@@ -3429,12 +3429,12 @@
 	holding = none
 
 	980.1.1 = {
-		holding = castle_holding
+		holding = church_holding
 	}
 	1066.1.1 = {
 		districts = {
 			district = {
-				type = castle_holding_district
+				type = temple_holding_district
 				level = 1
 			}
 			district = {
@@ -3450,7 +3450,7 @@
 	1178.1.1 = {
 		districts = {
 			district = {
-				type = castle_holding_district
+				type = temple_holding_district
 				level = 2
 			}
 			district = {
@@ -3658,12 +3658,12 @@
 	}
 
 	1064.1.1 = {
-		holding = church_holding
+		holding = castle_holding
 	}
 	1066.1.1 = {
 		districts = {
 			district = {
-				type = temple_holding_district
+				type = castle_holding_district
 				level = 2
 			}
 			district = {
@@ -3683,11 +3683,11 @@
 	1178.1.1 = {
 		districts = {
 			district = {
-				type = temple_holding_district
+				type = castle_holding_district
 				level = 3
 				buildings = {
-					temple_reliquary_2
-					temple_hostels_2
+					castle_great_hall_2
+					castle_court_2
 				}
 			}
 			district = {
@@ -3748,12 +3748,12 @@
 	holding = none
 
 	1160.1.1 = {
-		holding = castle_holding
+		holding = church_holding
 	}
 	1178.1.1 = {
 		districts = {
 			district = {
-				type = castle_holding_district
+				type = temple_holding_district
 				level = 1
 			}
 			district = {
@@ -3905,12 +3905,12 @@
 	holding = none
 
 	1150.1.1 = {
-		holding = castle_holding
+		holding = church_holding
 	}
 	1178.1.1 = {
 		districts = {
 			district = {
-				type = castle_holding_district
+				type = temple_holding_district
 				level = 1
 			}
 			district = {
@@ -5009,7 +5009,7 @@
 3089 = { #SANKT_POLTEN
 	culture = bavarian
 	rite = carolingian_christianity
-	holding = church_holding
+	holding = castle_holding
 
 	867.1.1 = {
 		districts = {
@@ -5032,7 +5032,7 @@
 	1066.1.1 = {
 		districts = {
 			district = {
-				type = temple_holding_district
+				type = castle_holding_district
 				level = 2
 			}
 			district = {
@@ -5052,10 +5052,10 @@
 	1178.1.1 = {
 		districts = {
 			district = {
-				type = temple_holding_district
+				type = castle_holding_district
 				level = 3
 				buildings = {
-					temple_religious_fairs_2
+					castle_great_hall_2
 				}
 			}
 			district = {
@@ -5084,7 +5084,7 @@
 }
 ####b_wieselburg
 3094 = { #WIESELBURG
-	holding = castle_holding
+	holding = church_holding
 
 	867.1.1 = {
 		districts = {

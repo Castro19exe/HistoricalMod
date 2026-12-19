@@ -80,7 +80,6 @@
 }
 ####b_zajecar
 3668 = { #ZAJECAR
-	holding = none
 	holding = tribal_holding
 	#Likely settled by slavs in th VIIth
 
@@ -186,7 +185,6 @@
 		#By the early 12th century it was the fortified center of a BYZ doukaton
 	}
 	1054.7.16 = {
-		rite = byzantine_rite
 		rite = slavic_rite	#Great Schism; still valid under orthodox
 	}
 
@@ -259,7 +257,6 @@
 		rite = slavic_rite	#Council of Preslav; Old Church Slavonic liturgy
 	}
 	1054.7.16 = {
-		rite = byzantine_rite
 		rite = slavic_rite	#Great Schism; still valid under orthodox
 	}
 
@@ -467,7 +464,6 @@
 		rite = slavic_rite	#Council of Preslav; Old Church Slavonic liturgy
 	}
 	1054.7.16 = {
-		rite = byzantine_rite
 		rite = slavic_rite	#Great Schism; still valid under orthodox
 	}
 	1066.1.1 = {
@@ -666,7 +662,6 @@
 		rite = slavic_rite	#Council of Preslav; Old Church Slavonic liturgy
 	}
 	1054.7.16 = {
-		rite = byzantine_rite
 		rite = slavic_rite	#Great Schism; still valid under orthodox
 	}
 	1066.1.1 = {
@@ -868,16 +863,16 @@
 				}
 			}
 			district = {
-				type = market_district
-				level = 1
-				buildings = {
-				}
-			}
-			district = {
 				type = urban_housing_district
 				level = 2
 				buildings = {
 					communal_wells_1
+				}
+			}
+			district = {
+				type = market_district
+				level = 1
+				buildings = {
 				}
 			}
 		}
@@ -888,14 +883,14 @@
 		rite = slavic_rite	#Council of Preslav; Old Church Slavonic liturgy
 	}
 	1054.7.16 = {
-		rite = byzantine_rite
 		rite = slavic_rite	#Great Schism; still valid under orthodox
 	}
 	1066.1.1 = {
+		holding = city_holding
 		province_size = 3
 		districts = {
 			district = {
-				type = castle_holding_district
+				type = city_holding_district
 				level = 2
 			}
 			district = {
@@ -927,11 +922,11 @@
 		province_size = 3
 		districts = {
 			district = {
-				type = castle_holding_district
+				type = city_holding_district
 				level = 3
 				buildings = {
-					castle_garrison_2
-					castle_citadel_2
+					city_town_watch_2
+					city_council_hall_2
 				}
 			}
 			district = {
@@ -1148,7 +1143,6 @@
 		rite = slavic_rite	#Council of Preslav; Old Church Slavonic liturgy
 	}
 	1054.7.16 = {
-		rite = byzantine_rite
 		rite = slavic_rite	#Great Schism; still valid under orthodox
 	}
 
@@ -1278,7 +1272,6 @@
 		rite = slavic_rite	#Council of Preslav; Old Church Slavonic liturgy
 	}
 	1054.7.16 = {
-		rite = byzantine_rite
 		rite = slavic_rite	#Great Schism; still valid under orthodox
 	}
 
@@ -1457,7 +1450,6 @@
 		rite = slavic_rite	#Council of Preslav; Old Church Slavonic liturgy
 	}
 	1054.7.16 = {
-		rite = byzantine_rite
 		rite = slavic_rite	#Great Schism; still valid under orthodox
 	}
 	1066.1.1 = {
@@ -1650,7 +1642,6 @@
 		rite = slavic_rite	#Council of Preslav; Old Church Slavonic liturgy
 	}
 	1054.7.16 = {
-		rite = byzantine_rite
 		rite = slavic_rite	#Great Schism; still valid under orthodox
 	}
 
@@ -1828,7 +1819,6 @@
 		rite = slavic_rite	#Council of Preslav; Old Church Slavonic liturgy
 	}
 	1054.7.16 = {
-		rite = byzantine_rite
 		rite = slavic_rite	#Great Schism; still valid under orthodox
 	}
 	1066.1.1 = {
@@ -2067,7 +2057,6 @@
 		rite = slavic_rite	#Council of Preslav; Old Church Slavonic liturgy
 	}
 	1054.7.16 = {
-		rite = byzantine_rite
 		rite = slavic_rite	#Great Schism; still valid under orthodox
 	}
 
@@ -3563,6 +3552,7 @@
 				type = walls_district
 				level = 1
 				buildings = {
+					city_watch_1
 				}
 			}
 			district = {
@@ -3570,6 +3560,14 @@
 				level = 2
 				buildings = {
 					communal_wells_1
+				}
+			}
+			district = {
+				type = military_district
+				level = 2
+				buildings = {
+					heavy_cavalry_compound_1
+					mustering_grounds_2
 				}
 			}
 		}
@@ -3648,7 +3646,6 @@
 	1382.1.1 = {
 		culture = turkish
 		rite = hanafi
-		rite = hanafi
 	}
 }
 ####b_mezeshka
@@ -3664,6 +3661,9 @@
 		districts = {
 			district = {
 				type = villages_district
+				buildings = {
+					village_militia_1
+				}
 			}
 		}
 	}
@@ -3679,6 +3679,7 @@
 				level = 2
 				buildings = {
 					market_fairs_1
+					village_militia_1
 				}
 			}
 		}
@@ -3697,6 +3698,9 @@
 			district = {
 				type = villages_district
 				level = 3
+				buildings = {
+					village_militia_1
+				}
 			}
 		}
 	}

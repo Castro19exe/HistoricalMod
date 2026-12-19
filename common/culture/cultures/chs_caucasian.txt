@@ -66,36 +66,6 @@ georgian = {
 	}
 }
 
-circassian = {
-	color = { 156 35 9 }
-
-	ethos = ethos_communal
-	heritage = heritage_caucasian
-	language = language_circassian
-	martial_custom = martial_custom_male_only
-	head_determination = head_determination_domain
-	traditions = {
-		tradition_tribe_unity
-		tradition_steppe_tolerance
-		tradition_staunch_traditionalists
-	}
-	
-	name_list = name_list_circassian
-	
-	coa_gfx = { byzantine_group_coa_gfx western_coa_gfx }
-	building_gfx = { caucasian_building_gfx }
-	clothing_gfx = { byzantine_clothing_gfx }
-	unit_gfx = { caucasian_unit_gfx }
-	house_coa_frame = house_frame_02
-	house_coa_mask_offset = { 0.0 0.055 }
-	house_coa_mask_scale = { 0.9 0.9 }
-
-	ethnicities = {
-		33 = mediterranean_byzantine
-		67 = turkic_west
-	}
-}
-
 durdzuk = {
 	color = { 160 40 29 }
 
@@ -111,7 +81,6 @@ durdzuk = {
 	}
 	
 	name_list = name_list_alan			                            # Any evidence for naming conventions prior to Russia's invasion?
-	name_list = name_list_circassian
 	
 	coa_gfx = { byzantine_group_coa_gfx western_coa_gfx }
 	building_gfx = { caucasian_building_gfx }

@@ -208,18 +208,9 @@ roman = {
 		tradition_formation_fighting
 	}
 	dlc_tradition = {
-		trait = tradition_ep3_roman_ceremonies
-		requires_dlc_flag = roads_to_power
-		fallback = tradition_byzantine_succession
-	}
-	dlc_tradition = {
 		trait = tradition_ep3_cultivated_sophistication
 		requires_dlc_flag = roads_to_power
 		fallback = tradition_legalistic
-	}
-	dlc_tradition = {
-		trait = tradition_roman_law
-		requires_dlc_flag = silk_and_silver
 	}
 	
 	name_list = name_list_roman

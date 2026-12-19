@@ -1,73 +1,19 @@
-﻿language_gaulish = {
+﻿language_anglic = {
 	type = language
 	is_shown = {
 		language_is_shown_trigger = {
-			LANGUAGE = language_gaulish
+			LANGUAGE = language_anglic
 		}
 	}
 	ai_will_do = {
 		value = 10
 		if = {
-			limit = { has_cultural_pillar = language_gaulish }
+			limit = { has_cultural_pillar = language_anglic }
 			multiply = 10
 		}
 	}
 	
-	color = { 0.4 0.8 0.12 }
-}
-
-language_illyrian = {
-	type = language
-	is_shown = {
-		language_is_shown_trigger = {
-			LANGUAGE = language_illyrian
-		}
-	}
-	ai_will_do = {
-		value = 10
-		if = {
-			limit = { has_cultural_pillar = language_illyrian }
-			multiply = 10
-		}
-	}
-	
-	color = { 0.35 0.35 0.75 }
-}
-
-language_dalmatian = {
-	type = language
-	is_shown = {
-		language_is_shown_trigger = {
-			LANGUAGE = language_dalmatian
-		}
-	}
-	ai_will_do = {
-		value = 10
-		if = {
-			limit = { has_cultural_pillar = language_dalmatian }
-			multiply = 10
-		}
-	}
-	
-	color = { 0.75 0.75 0.65 }
-}
-
-language_thracian = {
-	type = language
-	is_shown = {
-		language_is_shown_trigger = {
-			LANGUAGE = language_thracian
-		}
-	}
-	ai_will_do = {
-		value = 10
-		if = {
-			limit = { has_cultural_pillar = language_thracian }
-			multiply = 10
-		}
-	}
-	
-	color = { 0.55 0.55 0.65 }
+	color = { 0.8 0.3 0.3 }
 }
 
 language_dacian = {
@@ -88,112 +34,22 @@ language_dacian = {
 	color = { 0.55 0.65 0.55 }
 }
 
-language_circassian = {
+language_dalmatian = {
 	type = language
 	is_shown = {
 		language_is_shown_trigger = {
-			LANGUAGE = language_circassian
+			LANGUAGE = language_dalmatian
 		}
 	}
 	ai_will_do = {
 		value = 10
 		if = {
-			limit = { has_cultural_pillar = language_circassian }
+			limit = { has_cultural_pillar = language_dalmatian }
 			multiply = 10
 		}
 	}
 	
-	color = { 156 35 9 }
-}
-
-language_vainakh = {
-	type = language
-	is_shown = {
-		language_is_shown_trigger = {
-			LANGUAGE = language_vainakh
-		}
-	}
-	ai_will_do = {
-		value = 10
-		if = {
-			limit = { has_cultural_pillar = language_vainakh }
-			multiply = 10
-		}
-	}
-	
-	color = { 160 40 29 }
-}
-
-language_gothic = {
-	type = language
-	is_shown = {
-		language_is_shown_trigger = {
-			LANGUAGE = language_gothic
-		}
-	}
-	ai_will_do = {
-		value = 10
-		if = {
-			limit = { has_cultural_pillar = language_gothic }
-			multiply = 10
-		}
-	}
-	
-	color = { 142 139 112 }
-}
-
-language_low_german = {
-	type = language
-	is_shown = {
-		language_is_shown_trigger = {
-			LANGUAGE = language_low_german
-		}
-	}
-	ai_will_do = {
-		value = 10
-		if = {
-			limit = { has_cultural_pillar = language_low_german }
-			multiply = 10
-		}
-	}
-	
-	color = saxon
-}
-
-language_low_franconian = {
-	type = language
-	is_shown = {
-		language_is_shown_trigger = {
-			LANGUAGE = language_low_franconian
-		}
-	}
-	ai_will_do = {
-		value = 10
-		if = {
-			limit = { has_cultural_pillar = language_low_franconian }
-			multiply = 10
-		}
-	}
-	
-	color = dutch
-}
-
-language_frisian = {
-	type = language
-	is_shown = {
-		language_is_shown_trigger = {
-			LANGUAGE = language_frisian
-		}
-	}
-	ai_will_do = {
-		value = 10
-		if = {
-			limit = { has_cultural_pillar = language_frisian }
-			multiply = 10
-		}
-	}
-	
-	color = { 0.7 0.3 0.0 }
+	color = { 0.75 0.75 0.65 }
 }
 
 language_east_germanic = {
@@ -214,6 +70,96 @@ language_east_germanic = {
 	color = { 137 152 154 }
 }
 
+language_english = {
+	type = language
+	is_shown = {
+		language_is_shown_trigger = {
+			LANGUAGE = language_english
+		}
+	}
+	ai_will_do = {
+		value = 10
+		if = {
+			limit = { has_cultural_pillar = language_english }
+			multiply = 10
+		}
+	}
+	
+	color = english
+}
+
+language_frisian = {
+	type = language
+	is_shown = {
+		language_is_shown_trigger = {
+			LANGUAGE = language_frisian
+		}
+	}
+	ai_will_do = {
+		value = 10
+		if = {
+			limit = { has_cultural_pillar = language_frisian }
+			multiply = 10
+		}
+	}
+	
+	color = { 0.7 0.3 0.0 }
+}
+
+language_gaulish = {
+	type = language
+	is_shown = {
+		language_is_shown_trigger = {
+			LANGUAGE = language_gaulish
+		}
+	}
+	ai_will_do = {
+		value = 10
+		if = {
+			limit = { has_cultural_pillar = language_gaulish }
+			multiply = 10
+		}
+	}
+	
+	color = { 0.4 0.8 0.12 }
+}
+
+language_gothic = {
+	type = language
+	is_shown = {
+		language_is_shown_trigger = {
+			LANGUAGE = language_gothic
+		}
+	}
+	ai_will_do = {
+		value = 10
+		if = {
+			limit = { has_cultural_pillar = language_gothic }
+			multiply = 10
+		}
+	}
+	
+	color = { 142 139 112 }
+}
+
+language_illyrian = {
+	type = language
+	is_shown = {
+		language_is_shown_trigger = {
+			LANGUAGE = language_illyrian
+		}
+	}
+	ai_will_do = {
+		value = 10
+		if = {
+			limit = { has_cultural_pillar = language_illyrian }
+			multiply = 10
+		}
+	}
+	
+	color = { 0.35 0.35 0.75 }
+}
+
 language_lechitic = {
 	type = language
 	is_shown = {
@@ -230,4 +176,76 @@ language_lechitic = {
 	}
 	
 	color = { 0.35 0.6 0.36 }
+}
+
+language_low_franconian = {
+	type = language
+	is_shown = {
+		language_is_shown_trigger = {
+			LANGUAGE = language_low_franconian
+		}
+	}
+	ai_will_do = {
+		value = 10
+		if = {
+			limit = { has_cultural_pillar = language_low_franconian }
+			multiply = 10
+		}
+	}
+	
+	color = dutch
+}
+
+language_low_german = {
+	type = language
+	is_shown = {
+		language_is_shown_trigger = {
+			LANGUAGE = language_low_german
+		}
+	}
+	ai_will_do = {
+		value = 10
+		if = {
+			limit = { has_cultural_pillar = language_low_german }
+			multiply = 10
+		}
+	}
+	
+	color = saxon
+}
+
+language_thracian = {
+	type = language
+	is_shown = {
+		language_is_shown_trigger = {
+			LANGUAGE = language_thracian
+		}
+	}
+	ai_will_do = {
+		value = 10
+		if = {
+			limit = { has_cultural_pillar = language_thracian }
+			multiply = 10
+		}
+	}
+	
+	color = { 0.55 0.55 0.65 }
+}
+
+language_vainakh = {
+	type = language
+	is_shown = {
+		language_is_shown_trigger = {
+			LANGUAGE = language_vainakh
+		}
+	}
+	ai_will_do = {
+		value = 10
+		if = {
+			limit = { has_cultural_pillar = language_vainakh }
+			multiply = 10
+		}
+	}
+	
+	color = { 160 40 29 }
 }

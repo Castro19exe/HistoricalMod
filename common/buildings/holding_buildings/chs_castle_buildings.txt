@@ -28,9 +28,9 @@
 @holding_illustration_steppe_mediterranean = "gfx/interface/illustrations/holding_types/castle_steppe_mediterranean.dds"
 #
 @holding_illustration_constantinople = "gfx/interface/illustrations/holding_types/ep3_castle_constantinople.dds"
-@holding_illustration_gdp_venice = "gfx/interface/illustrations/holding_types/gdp_venice_holding.dds"
 @holding_illustration_trosky = "gfx/interface/illustrations/holding_types/kcd_castle_trosky.dds"
-@holding_illustration_roma = "gfx/interface/illustrations/holding_types/castle_roma.dds"
+@holding_illustration_venice = "gfx/interface/illustrations/holding_types/gdp_venice_holding.dds"
+@holding_illustration_rome = "gfx/interface/illustrations/holding_types/castle_roma.dds"
 
 castle_01 = {
 	construction_time = slow_construction_time
@@ -576,7 +576,7 @@ castle_01 = {
 		}
 
 		### exception ###
-		# Constantinople
+		## Constantinople ##
 		asset = {
 			type = pdxmesh
 			name = "ep3_byzantine_castle_01_a_mesh"
@@ -586,19 +586,7 @@ castle_01 = {
 			graphical_cultures = { byzantine_building_gfx steppe_building_gfx }
 			provinces = { 496 } 
 		}
-		# Székesfehérvár
-		asset = {
-			type = pdxmesh
-			names = {
-				"building_western_castle_01_mediterranean_mesh"
-				"building_western_castle_01_b_mediterranean_mesh"
-			}
-			illustration = @holding_illustration_magyar
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Castle/western_castle" soundparameter = { "Tier" = 0 } }
-			graphical_cultures = { eastern_building_gfx }
-			provinces = { 3805 }
-		}
-		# Trosky
+		## Trosky ##
 		asset = {
 			type = pdxmesh
 			names = {
@@ -609,13 +597,26 @@ castle_01 = {
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Castle/western_castle" soundparameter = { "Tier" = 0 } }
 			provinces = { 4134 }
 		}
-		# Roma
+		## GDP Venice ##
 		asset = {
 			type = pdxmesh
 			name = "building_mediterranean_castle_01_western_mesh"
-			illustration = @holding_illustration_roma
+			requires_dlc_flag = silk_and_silver
+			illustration = @holding_illustration_venice
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Castle/mediterranean_castle" soundparameter = { "Tier" = 0 } }
+			graphical_cultures = { mediterranean_building_gfx }
+			provinces = { 2517 }
+			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia graphical_siberia }
+		}
+		## Rome ##
+		asset = {
+			type = pdxmesh
+			name = "building_mediterranean_castle_01_western_mesh"
+			illustration = @holding_illustration_rome
+			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Castle/mediterranean_castle" soundparameter = { "Tier" = 0 } }
+			graphical_cultures = { mediterranean_building_gfx }
 			provinces = { 2575 }
+			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia graphical_siberia }
 		}
 	}	
 
@@ -2313,7 +2314,7 @@ castle_02 = {
 		}
 
 		### exception ###
-		# Constantinople
+		## Constantinople ##
 		asset = {
 			type = pdxmesh
 			name = "ep3_byzantine_castle_02_a_mesh"
@@ -2323,24 +2324,34 @@ castle_02 = {
 			graphical_cultures = { byzantine_building_gfx steppe_building_gfx }
 			provinces = { 496 } 
 		}
-		# Székesfehérvár
-		asset = {
-			type = pdxmesh
-			names = {
-				"building_western_castle_02_mediterranean_mesh"
-			}
-			illustration = @holding_illustration_magyar
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Castle/western_castle" soundparameter = { "Tier" = 1 } }
-			graphical_cultures = { eastern_building_gfx }
-			provinces = { 3805 }
-		}
-		# Trosky
+		## Trosky ##
 		asset = {
 			type = pdxmesh
 			name = "building_western_castle_02_mesh"
 			illustration = @holding_illustration_trosky
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Castle/western_castle" soundparameter = { "Tier" = 1 } }
 			provinces = { 4134 }
+		}
+		## GDP Venice ##
+		asset = {
+			type = pdxmesh
+			name = "building_mediterranean_castle_02_western_mesh"
+			requires_dlc_flag = silk_and_silver
+			illustration = @holding_illustration_venice
+			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Castle/mediterranean_castle" soundparameter = { "Tier" = 1 } }
+			graphical_cultures = { mediterranean_building_gfx }
+			provinces = { 2517 }
+			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia graphical_siberia }
+		}
+		## Rome ##
+		asset = {
+			type = pdxmesh
+			name = "building_mediterranean_castle_02_western_mesh"
+			illustration = @holding_illustration_rome
+			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Castle/mediterranean_castle" soundparameter = { "Tier" = 1 } }
+			graphical_cultures = { mediterranean_building_gfx }
+			provinces = { 2575 }
+			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia graphical_siberia }
 		}
 	}
 
@@ -4003,7 +4014,7 @@ castle_03 = {
 		}
 
 		### exception ###
-		# Constantinople
+		## Constantinople ##
 		asset = {
 			type = pdxmesh
 			name = "ep3_byzantine_castle_03_a_mesh"
@@ -4013,24 +4024,34 @@ castle_03 = {
 			graphical_cultures = { byzantine_building_gfx steppe_building_gfx }
 			provinces = { 496 } 
 		}
-		# Székesfehérvár
-		asset = {
-			type = pdxmesh
-			names = {
-				"building_western_castle_03_mediterranean_mesh"
-			}
-			illustration = @holding_illustration_magyar
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Castle/western_castle" soundparameter = { "Tier" = 2 } }
-			graphical_cultures = { eastern_building_gfx }
-			provinces = { 3805 }
-		}
-		# Trosky
+		## Trosky ##
 		asset = {
 			type = pdxmesh
 			name = "building_western_castle_03_mesh"
 			illustration = @holding_illustration_trosky
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Castle/western_castle" soundparameter = { "Tier" = 2 } }
 			provinces = { 4134 }
+		}
+		## GDP Venice ##
+		asset = {
+			type = pdxmesh
+			name = "building_mediterranean_castle_03_western_mesh"
+			requires_dlc_flag = silk_and_silver
+			illustration = @holding_illustration_venice
+			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Castle/mediterranean_castle" soundparameter = { "Tier" = 2 } }
+			graphical_cultures = { mediterranean_building_gfx }
+			provinces = { 2517 }
+			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia graphical_siberia }
+		}
+		## Rome ##
+		asset = {
+			type = pdxmesh
+			name = "building_mediterranean_castle_03_western_mesh"
+			illustration = @holding_illustration_rome
+			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Castle/mediterranean_castle" soundparameter = { "Tier" = 2 } }
+			graphical_cultures = { mediterranean_building_gfx }
+			provinces = { 2575 }
+			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia graphical_siberia }
 		}
 	}
 
@@ -5691,7 +5712,7 @@ castle_04 = {
 		}
 
 		### exception ###
-		# Constantinople
+		## Constantinople ##
 		asset = {
 			type = pdxmesh
 			name = "ep3_byzantine_castle_04_a_mesh"
@@ -5701,24 +5722,34 @@ castle_04 = {
 			graphical_cultures = { byzantine_building_gfx steppe_building_gfx }
 			provinces = { 496 } 
 		}
-		# Székesfehérvár
-		asset = {
-			type = pdxmesh
-			names = {
-				"building_western_castle_04_mediterranean_mesh"
-			}
-			illustration = @holding_illustration_magyar
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Castle/western_castle" soundparameter = { "Tier" = 3 } }
-			graphical_cultures = { eastern_building_gfx }
-			provinces = { 3805 }
-		}
-		# Trosky
+		## Trosky ##
 		asset = {
 			type = pdxmesh
 			name = "building_western_castle_04_mesh"
 			illustration = @holding_illustration_trosky
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Castle/western_castle" soundparameter = { "Tier" = 3 } }
 			provinces = { 4134 }
+		}
+		## GDP Venice ##
+		asset = {
+			type = pdxmesh
+			name = "building_mediterranean_castle_04_western_mesh"
+			requires_dlc_flag = silk_and_silver
+			illustration = @holding_illustration_venice
+			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Castle/mediterranean_castle" soundparameter = { "Tier" = 3 } }
+			graphical_cultures = { mediterranean_building_gfx }
+			provinces = { 2517 }
+			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia graphical_siberia }
+		}
+		## Rome ##
+		asset = {
+			type = pdxmesh
+			name = "building_mediterranean_castle_04_western_mesh"
+			illustration = @holding_illustration_rome
+			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Castle/mediterranean_castle" soundparameter = { "Tier" = 3 } }
+			graphical_cultures = { mediterranean_building_gfx }
+			provinces = { 2575 }
+			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia graphical_siberia }
 		}
 	}
 	

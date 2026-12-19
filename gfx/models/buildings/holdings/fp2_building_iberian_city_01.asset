@@ -1,0 +1,83 @@
+pdxmesh = {
+	name = "fp2_building_iberian_city_01_mesh"
+	file = "fp2_building_iberian_city_01.mesh"
+
+	cull_distance = 5000.0
+
+	lod_percentages = {
+		lod = { index = 1 percent = 13.0 }
+		lod = { index = 2 percent = 10.0 }
+	}
+
+	meshsettings = {
+		name = "decal_plane_LOD0"
+		index = 0
+		texture_diffuse = ""
+		texture_normal = ""
+		texture_specular = ""
+		shader = "decal_local"
+		shader_file = "gfx/FX/pdxmesh_decal.shader"
+		subpass = "LocalDecals"
+	}
+
+	meshsettings = {
+		name = "decal_plane_LOD1"
+		index = 0
+		texture_diffuse = ""
+		texture_normal = ""
+		texture_specular = ""
+		shader = "decal_local"
+		shader_file = "gfx/FX/pdxmesh_decal.shader"
+		subpass = "LocalDecals"
+	}
+
+	meshsettings = {
+		name = "decal_plane_LOD2"
+		index = 0
+		texture_diffuse = ""
+		texture_normal = ""
+		texture_specular = ""
+		shader = "decal_local"
+		shader_file = "gfx/FX/pdxmesh_decal.shader"
+		subpass = "LocalDecals"
+	}
+
+	meshsettings = {
+		name = "fp2_building_iberian_city_01_LOD0"
+		index = 0
+		texture_diffuse = "building_mediterranean_atlas_diffuse.dds"
+		texture_normal = "building_mediterranean_atlas_normal.dds"
+		texture_specular = "building_mediterranean_atlas_properties.dds"
+		texture = { file = "fp2_building_iberian_city_01_unique.dds" index = 5 }
+		shader = "snap_to_terrain_atlas"
+		shader_file = "gfx/FX/pdxmesh.shader"
+	}
+
+	meshsettings = {
+		name = "fp2_building_iberian_city_01_LOD1"
+		index = 0
+		texture_diffuse = "building_mediterranean_atlas_diffuse.dds"
+		texture_normal = "building_mediterranean_atlas_normal.dds"
+		texture_specular = "building_mediterranean_atlas_properties.dds"
+		texture = { file = "fp2_building_iberian_city_01_unique.dds" index = 5 }
+		shader = "snap_to_terrain_atlas"
+		shader_file = "gfx/FX/pdxmesh.shader"
+	}
+
+	meshsettings = {
+		name = "fp2_building_iberian_city_01_LOD2"
+		index = 0
+		texture_diffuse = "building_mediterranean_atlas_diffuse.dds"
+		texture_normal = "building_mediterranean_atlas_normal.dds"
+		texture_specular = "building_mediterranean_atlas_properties.dds"
+		texture = { file = "fp2_building_iberian_city_01_unique.dds" index = 5 }
+		shader = "snap_to_terrain_atlas"
+		shader_file = "gfx/FX/pdxmesh.shader"
+	}
+
+}
+
+entity = {
+	name = "fp2_building_iberian_city_01_entity"
+	pdxmesh = "fp2_building_iberian_city_01_mesh"
+}

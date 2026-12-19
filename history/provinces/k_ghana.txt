@@ -1390,10 +1390,10 @@
 
 	}
 	1178.1.1 = {
-		holding = tribal_holding
+		holding = castle_holding
 		districts = {
 			district = {
-				type = tribal_holding_district
+				type = castle_holding_district
 				level = 2
 			}
 			district = {

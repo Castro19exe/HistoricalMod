@@ -38,9 +38,10 @@
 		province_size = 3
 		districts = {
 			district = {
-				type = household_district
-				level = 1
+				type = urban_housing_district
+				level = 2
 				buildings = {
+					burgage_plots_2
 				}
 			}
 			district = {
@@ -65,10 +66,9 @@
 				}
 			}
 			district = {
-				type = urban_housing_district
-				level = 2
+				type = household_district
+				level = 1
 				buildings = {
-					burgage_plots_2
 				}
 			}
 		}
@@ -78,9 +78,10 @@
 		province_size = 3
 		districts = {
 			district = {
-				type = household_district
-				level = 1
+				type = urban_housing_district
+				level = 3
 				buildings = {
+					communal_wells_2
 				}
 			}
 			district = {
@@ -106,10 +107,9 @@
 				}
 			}
 			district = {
-				type = urban_housing_district
-				level = 3
+				type = household_district
+				level = 1
 				buildings = {
-					communal_wells_2
 				}
 			}
 		}
@@ -924,6 +924,12 @@
 			district = {
 				type = flax_district
 			}
+			district = {
+				type = tribal_military_district
+				level = 1
+				buildings = {
+				}
+			}
 		}
 	}
 
@@ -1157,7 +1163,6 @@
 226 = { #DJURSLAND
 	holding = none
 }
-
 ###c_viborg
 ####b_viborg
 56 = { #VIBORG
@@ -1383,6 +1388,12 @@
 		districts = {
 			district = {
 				type = fish_district
+			}
+			district = {
+				type = tribal_military_district
+				level = 1
+				buildings = {
+				}
 			}
 		}
 	}
@@ -1820,6 +1831,12 @@
 		districts = {
 			district = {
 				type = cattle_district
+			}
+			district = {
+				type = tribal_military_district
+				level = 1
+				buildings = {
+				}
 			}
 		}
 

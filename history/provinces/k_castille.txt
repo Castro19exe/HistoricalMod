@@ -14,7 +14,7 @@
 	# History
 
 	800.1.1 = {
-		culture = asturleonese 
+		culture = asturleonese
 	}
 
 	867.1.1 = {
@@ -34,6 +34,7 @@
 			}
 		}
 	}
+
 	1037.1.1 = {
 		culture = castilian 
 	}
@@ -211,7 +212,6 @@
 1897 = { #VALLADOLID
 	# Misc
 	culture = visigothic
-	rite = roman_rite
 	rite = mozarabic_church
 	
 	holding = castle_holding
@@ -219,7 +219,7 @@
 	# History
 
 	800.1.1 = { 
-		culture = asturleonese 
+		culture = asturleonese
 	}
 
 	867.1.1 = {
@@ -345,7 +345,6 @@
 ####b_arandadeduero
 1898 = { #ARANDADEDUERO
 	holding = church_holding
-
 	
 	867.1.1 = {
 		districts = {
@@ -411,7 +410,6 @@
 1901 = { #SORIA
 	#Misc
 	culture = visigothic
-	rite = roman_rite
 	rite = mozarabic_church
 	
 	holding = castle_holding
@@ -636,7 +634,6 @@
 1924 = { #SEGOVIA
 	# Misc
 	culture = visigothic
-	rite = roman_rite
 	rite = mozarabic_church
 	
 	holding = castle_holding
@@ -700,7 +697,6 @@
 
 	# Council of Burgos, 1080: Alfonso VI abolishes the Hispanic rite in Leon-Castile
 	1080.1.1 = {
-		rite = roman_rite
 		rite = roman_rite
 	}
 	1120.1.1 = {
@@ -851,7 +847,6 @@
 1915 = { #OLMEDO
 	# Misc
 	culture = visigothic
-	rite = roman_rite
 	rite = mozarabic_church
 	
 	holding = castle_holding
@@ -900,7 +895,6 @@
 
 	# Council of Burgos, 1080: Alfonso VI abolishes the Hispanic rite in Leon-Castile
 	1080.1.1 = {
-		rite = roman_rite
 		rite = roman_rite
 	}
 	1178.1.1 = {
@@ -988,7 +982,6 @@
 1801 = { #SANTIALLANA
 	# Misc
 	culture = visigothic
-	rite = roman_rite
 	rite = mozarabic_church
 
 	holding = castle_holding
@@ -996,7 +989,7 @@
 	# History
 
 	800.1.1 = { 
-		culture = asturleonese 
+		culture = asturleonese
 	}
 	867.1.1 = {
 		districts = {
@@ -1018,7 +1011,6 @@
 	}
 
 	1054.7.16 = {
-		rite = roman_rite
 		rite = mozarabic_church
 	}
 	# Council of Burgos, 1080: Alfonso VI abolishes the Hispanic rite in Leon-Castile
@@ -1046,7 +1038,6 @@
 	}
 
 	1080.1.1 = {
-		rite = roman_rite
 		rite = roman_rite
 	}
 	1178.1.1 = {
@@ -1216,7 +1207,7 @@
 	# History
 
 	800.1.1 = { 
-		culture = asturleonese 
+		culture = asturleonese
 	}
 
 	867.1.1 = {
