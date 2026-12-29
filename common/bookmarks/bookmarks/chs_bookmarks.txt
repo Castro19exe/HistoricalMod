@@ -2699,6 +2699,11 @@ bm_1178_swords_of_faith = {
 	start_date = 1178.10.1
 	is_playable = yes
 	group = bm_group_1178
+	recommended = yes
+
+	weight = {
+		value = 150
+	}
 
 	# Sultan Saladin of Egypt #226000
 	character = {
@@ -3724,15 +3729,11 @@ bm_1066_japan = {
 bm_1178_genpei = {
 	start_date = 1178.10.1
 	is_playable = yes
-	recommended = yes
 	group = bm_group_1178
 	requires_dlc_flag = all_under_heaven
 
 	weight = {
-		if = {
-			limit = { has_dlc_feature = all_under_heaven }
-			add = 110
-		}
+		value = 0
 	}
 
 	# Yoritomo Minamoto #japanese_minamoto_seiwa_10
@@ -3953,10 +3954,6 @@ bm_1066_merchants = {
 
 	weight = {
 		value = 100
-		if = {
-			limit = { has_dlc_feature = silk_and_silver }
-			add = 1000
-		}
 	}
 
 	# Custom Silk Road merchant
@@ -4080,13 +4077,6 @@ bm_1178_merchants = {
 	is_playable = yes
 	group = bm_group_1178
 	requires_dlc_flag = silk_and_silver
-
-	weight = {
-		if = {
-			limit = { has_dlc_feature = silk_and_silver }
-			add = 120
-		}
-	}
 
 	# Marco Sanudo, Venetian patrician ID: 31421
 	character = {

@@ -886,11 +886,11 @@
 		rite = slavic_rite	#Great Schism; still valid under orthodox
 	}
 	1066.1.1 = {
-		holding = city_holding
+		holding = castle_holding
 		province_size = 3
 		districts = {
 			district = {
-				type = city_holding_district
+				type = castle_holding_district
 				level = 2
 			}
 			district = {
@@ -922,7 +922,7 @@
 		province_size = 3
 		districts = {
 			district = {
-				type = city_holding_district
+				type = castle_holding_district
 				level = 3
 				buildings = {
 					city_town_watch_2
@@ -3829,6 +3829,7 @@
 	}
 
 	1066.1.1 = {
+		holding = city_holding
 		districts = {
 			district = {
 				type = city_holding_district

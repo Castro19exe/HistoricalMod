@@ -464,6 +464,7 @@
 	}
 
 	1066.1.1 = {
+		culture = svear
 		holding = castle_holding
 		districts = {
 			district = {

@@ -3,9 +3,9 @@
 	1066.1.1 = { change_prosperity_level = 8 }
 	1178.1.1 = { change_prosperity_level = 24 }
 
-	1065.12.26 = {
-		insert_title_history = k_leon
-	}
+	#1065.12.26 = {
+	#	insert_title_history = k_leon
+	#}
 
 	# Suebi
 	409.1.1 = {

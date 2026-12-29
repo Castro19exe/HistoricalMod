@@ -6,9 +6,9 @@ k_castille = {
 	1037.09.04 = {
 		holder = 107510 # Fernando I 'el Magno'
 	}
-	1065.12.26 = {
-		insert_title_history = k_leon
-	}
+	#1065.12.26 = {
+	#	insert_title_history = k_leon
+	#}
 	1065.12.27 = {
 		holder = 107500 # Sancho II Fern�ndez
 	}
@@ -457,9 +457,12 @@ c_burgos = {
 	1130.10.16 = {
 		holder = 207545 # Nu�o P�rez de Lara
 	}
-	1177.6.1 = {
-		holder = 72377 # Rodrigo Gutierrez de Giron
+	1158.8.31 = {
+		holder = 207510 # Alfonso VIII de Borgo�a
 	}
+	#1177.6.1 = {
+	#	holder = 72377 # Rodrigo Gutierrez de Giron
+	#}
 	1217.1.1 = {
 		holder = 72516 # Fernando Fern�ndez de Lara
 	}

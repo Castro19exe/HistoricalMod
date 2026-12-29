@@ -545,7 +545,7 @@
 ###c_mansfeld
 ####b_mansfeld
 2936 = { #MANSFELD
-	culture = saxon
+	culture = thuringian
 	rite = carolingian_christianity
 	holding = castle_holding
 
@@ -4364,7 +4364,7 @@
 }
 ####b_kiel
 2801 = { #KIEL
-	culture = saxon
+	culture = polabian
 	rite = carolingian_christianity
 	holding = castle_holding
 	#1200
@@ -4397,6 +4397,7 @@
 	}
 
 	1178.1.1 = {
+		culture = saxon
 		districts = {
 			district = {
 				type = castle_holding_district
@@ -4604,7 +4605,7 @@
 ###c_gottingen
 ####b_goslar
 2918 = { #GOSLAR
-	culture = thuringian
+	culture = saxon
 	rite = carolingian_christianity
 	holding = castle_holding
 

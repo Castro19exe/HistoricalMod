@@ -121,9 +121,9 @@ castilian = {
 }
 
 catalan = {
-	color = { 154 202 217 }
+	color = { 154 202 232 }
 	created = 800.1.1
-	parents = { south_gallo_roman visigothic }
+	parents = { gallo_roman visigothic }
 
 	ethos = ethos_courtly
 	heritage = heritage_iberian

@@ -50,7 +50,7 @@
 }
 
 norwegian = {
-	color = { 0.42 0.486 0.85 }	
+	color = { 0.3 0.5 0.88 }
 	created = 1030.1.1
 	parents = { norse }
 	
@@ -91,7 +91,7 @@ norwegian = {
 }
 
 icelandic = {
-	color = { 140 200 240 }
+	color = { 184 221 245 }
 	created = 1090.1.1
 	parents = { norse }
 	
@@ -266,7 +266,7 @@ swedish = {
 }
 
 dane = {
-	color = { 0.286 0.573 0.741 }
+	color = { 0.224 0.5 0.66 }
 	
 	ethos = ethos_bellicose
 	heritage = heritage_north_germanic
@@ -353,7 +353,7 @@ danish = {
 }
 
 gute = {
-	color = { 0.576 0.737 0.871 }
+	color = { 0.576 0.808 1 }
 	created = 550.1.1
 	parents = { geat }
 	
@@ -401,7 +401,7 @@ gute = {
 }
 
 gutish = {
-	color = { 0.71 0.83 0.94 }
+	color = { 0.576 0.808 1 }
 	created = 1000.1.1
 	parents = { gute }
 	

@@ -6842,6 +6842,11 @@ e_germany = {
 					province = 2802
 
 					color = { 220 170 125 }
+
+					cultural_names = {
+						name_list_frankish = Hammaburg
+						name_list_old_saxon = Hammaburg
+					}
 				}
 				b_ahrensburg = {
 					province = 2805
@@ -7159,12 +7164,23 @@ e_germany = {
 					province = 2112
 
 					color = { 200 100 30 }
+
+					cultural_names = {
+						name_list_dutch = Middelburch
+						name_list_frisian = Middelburch
+						name_list_anglo_saxon = Middelburh
+					}
 				}
 
 				b_bergen_op_zoom = {
 					province = 2113
 
 					color = { 200 100 30 }
+
+					cultural_names = {
+						name_list_dutch = "Bergen op Soom"
+						name_list_frisian = "Bergen op Soom"
+					}
 				}
 
 				b_brielle = {
@@ -20127,11 +20143,19 @@ e_scandinavia = {
 					province = 341
 
 					color = { 30 90 210 }
+
+					cultural_names = {
+						name_list_norse = Sigtún
+					}
 				}
 				b_uppsala = {
 					province = 342
 
 					color = { 30 90 210 }
+
+					cultural_names = {
+						name_list_norse = 
+					}
 				}
 				b_enescopinge = { #(Enköping)
 					province = 343
@@ -21966,10 +21990,18 @@ e_scandinavia = {
 			c_vorbasse = {
 				color = { 160 43 17 }
 
+				cultural_names = {
+					name_list_norse = Vørbassi
+				}
+
 				b_vorbasse = {
 					province = 59
 
 					color = { 160 43 17 }
+
+					cultural_names = {
+						name_list_norse = Vørbassi
+					}
 				}
 				b_taulov = {
 					province = 227
@@ -24009,7 +24041,14 @@ e_wendish_empire = {
 				color = { 183 189 132 }
 
 				cultural_names = {
-					name_list_polabian = cn_racisburg
+					name_list_polabian = Racibórz
+					name_list_polish = Racinów
+					name_list_pommeranian = Racinów
+					name_list_norse = Ratsborg
+					name_list_swedish = Ratsborg
+					name_list_norwegian = Ratsborg
+					name_list_danish = Ratsborg
+					name_list_roman = cn_racisburg
 				}
 
 				b_ratzeburg = {
@@ -24018,13 +24057,14 @@ e_wendish_empire = {
 					color = { 187 194 135 }
 
 					cultural_names = {
-						name_list_polabian = cn_racisburg
+						name_list_polabian = Racibórz
 						name_list_polish = Racinów
 						name_list_pommeranian = Racinów
 						name_list_norse = Ratsborg
 						name_list_swedish = Ratsborg
 						name_list_norwegian = Ratsborg
 						name_list_danish = Ratsborg
+						name_list_roman = cn_racisburg
 					}
 				}
 				b_schonberg = {
@@ -31323,7 +31363,7 @@ e_russia = {	#Kievan Rus
 				name_list_danish = cn_holmgardr
 				name_list_norwegian = cn_holmgardr
 				name_list_lithuanian = cn_naugardas
-				name_list_crimean_gothic = Ilminbaurgos
+				name_list_crimean_gothic = Ilminbaurgs
 			}
 
 			c_novgorod = {
@@ -31336,7 +31376,7 @@ e_russia = {	#Kievan Rus
 					name_list_danish = cn_holmgardr
 					name_list_norwegian = cn_holmgardr
 					name_list_lithuanian = cn_naugardas
-					name_list_crimean_gothic = Ilminbaurgos
+					name_list_crimean_gothic = Ilminbaurgs
 				}
 
 				b_novgorod = {
@@ -31351,7 +31391,7 @@ e_russia = {	#Kievan Rus
 						name_list_danish = cn_holmgardr
 						name_list_norwegian = cn_holmgardr
 						name_list_lithuanian = cn_naugardas
-						name_list_crimean_gothic = Ilminbaurgos
+						name_list_crimean_gothic = Ilminbaurgs
 					}
 				}
 				b_ladoga = {
@@ -31367,7 +31407,7 @@ e_russia = {	#Kievan Rus
 						name_list_norwegian = cn_aldeigjuborg
 						name_list_finnish = cn_laatokka
 						name_list_karelian = cn_laatokka
-						name_list_crimean_gothic = Aldeigabaurgos
+						name_list_crimean_gothic = Aldeigabaurgs
 					}
 				}
 				b_lyuban = {
@@ -32376,7 +32416,7 @@ e_russia = {	#Kievan Rus
 						name_list_muroma = cn_sarskoye_gorodishche
 						name_list_mordvin = cn_sarskoye_gorodishche
 						name_list_mari = cn_sarskoye_gorodishche
-						name_list_crimean_gothic = Rastobaurgos
+						name_list_crimean_gothic = Rastobaurgs
 					}
 				}
 				b_uglich = {
@@ -33279,7 +33319,7 @@ e_caspian-pontic_steppe = {
 						name_list_cuman = Tirasbolu
 						name_list_khazar = Tirasbolu
 						name_list_kipchak = Tirasbolu
-						name_list_crimean_gothic = Tyrasbaurgos
+						name_list_crimean_gothic = Tyrasbaurgs
 						name_list_anglo_saxon = Tyrāsburh
 					}
 				}
@@ -33704,7 +33744,7 @@ e_caspian-pontic_steppe = {
 						name_list_cuman = Inkerman
 						name_list_khazar = Inkerman
 						name_list_kipchak = Inkerman
-						name_list_crimean_gothic = Jvanbaurgos
+						name_list_crimean_gothic = Jvanbaurgs
 					}
 				}
 			}
@@ -34328,7 +34368,7 @@ e_caspian-pontic_steppe = {
 				color = { 202 125 19 }
 
 				cultural_names = {
-					name_list_crimean_gothic = Volgabaurgos
+					name_list_crimean_gothic = Volgabaurgs
 				}
 
 				b_saqsin = {
@@ -34337,7 +34377,7 @@ e_caspian-pontic_steppe = {
 					color = { 202 125 19 }
 
 					cultural_names = {
-						name_list_crimean_gothic = Volgabaurgos
+						name_list_crimean_gothic = Volgabaurgs
 					}
 				}
 				b_saraychiq = {
@@ -51932,6 +51972,8 @@ e_france = {
 					cultural_names = {
 						name_list_french = cn_oudenbourg
 						name_list_norman = cn_oudenbourg
+						name_list_dutch = Oudenburch
+						name_list_frisian = Oudenburch
 					}
 				}
 				b_roeselare = {
@@ -52115,6 +52157,17 @@ e_france = {
 					province = 2130
 
 					color = { 80 90 170 }
+
+					cultural_names = {
+						name_list_bavarian = Kalen
+						name_list_franconian = Kalen
+						name_list_thuringian = Kalen
+						name_list_saxon = Kalen
+						name_list_swabian = Kalen
+						name_list_dutch = Kales
+						name_list_frisian = Kales
+						name_list_anglo_saxon = Calæs
+					}
 				}
 				b_grevelines = {
 					province = 2129
@@ -52186,6 +52239,9 @@ e_france = {
 				color = { 81 30 243 }
 
 				cultural_names = {
+					name_list_occitan = Bordel
+					name_list_catalan = Bordeus
+					name_list_basque = Bordele
 					name_list_roman = cn_burdigala
 					name_list_greek = cn_burdigala
 				}
@@ -52194,6 +52250,12 @@ e_france = {
 					province = 2142
 
 					color = { 81 30 243 }
+
+					cultural_names = {
+						name_list_occitan = Bordel
+						name_list_catalan = Bordeus
+						name_list_basque = Bordele
+					}
 				}
 				b_medoc = {
 					province = 2141
@@ -52707,6 +52769,11 @@ e_france = {
 					province = 2006
 
 					color = { 110 100 155 }
+
+					cultural_names = {
+						name_list_roman = cn_carcaso
+						name_list_greek = cn_carcaso
+					}
 				}
 				b_limoux = {
 					province = 2447
@@ -56183,6 +56250,16 @@ e_spain = {
 					province = 2001
 
 					color = { 20 222 84 }
+
+					cultural_names = {
+						name_list_bedouin = "Al-Kudya"
+						name_list_maghrebi = "Al-Kudya"
+						name_list_levantine = "Al-Kudya"
+						name_list_egyptian = "Al-Kudya"
+						name_list_andalusian = "Al-Kudya"
+						name_list_yemeni = "Al-Kudya"
+						name_list_baranis = "Al-Kudya"
+					}
 				}
 			}
 			c_menorca = {
@@ -56205,6 +56282,18 @@ e_spain = {
 					province = 2002
 
 					color = { 40 250 80 }
+
+					cultural_names = {
+						name_list_bedouin = cn_manurqa
+						name_list_baranis = cn_manurqa
+						name_list_butr = cn_manurqa
+						name_list_zaghawa = cn_manurqa
+						name_list_levantine = cn_manurqa
+						name_list_egyptian = cn_manurqa
+						name_list_maghrebi = cn_manurqa
+						name_list_andalusian = cn_manurqa
+						name_list_yemeni = cn_manurqa
+					}
 				}
 			}
 			c_iviza = {
@@ -56227,6 +56316,18 @@ e_spain = {
 					province = 2000
 
 					color = { 60 205 50 }
+
+					cultural_names = {
+						name_list_bedouin = cn_yabisa
+						name_list_baranis = cn_yabisa
+						name_list_butr = cn_yabisa
+						name_list_zaghawa = cn_yabisa
+						name_list_levantine = cn_yabisa
+						name_list_egyptian = cn_yabisa
+						name_list_maghrebi = cn_yabisa
+						name_list_andalusian = cn_yabisa
+						name_list_yemeni = cn_yabisa
+					}
 				}
 			}
 		}
@@ -71595,7 +71696,7 @@ e_guinea = {
 					color = { 18 43 103 }
 
 					cultural_names = {
-						name_list_crimean_gothic = Nigerbaurgos
+						name_list_crimean_gothic = Nigerbaurgs
 					}
 				}
 			}

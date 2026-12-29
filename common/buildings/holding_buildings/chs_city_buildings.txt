@@ -24,8 +24,6 @@
 @holding_illustration_mena_mediterranean = "gfx/interface/illustrations/holding_types/city_mena_mediterranean.dds"
 @holding_illustration_mediterranean_indian = "gfx/interface/illustrations/holding_types/city_mediterranean_india.dds"
 @holding_illustration_steppe_mediterranean = "gfx/interface/illustrations/holding_types/city_steppe_mediterranean.dds"
-#
-@holding_illustration_roma = "gfx/interface/illustrations/holding_types/castle_roma.dds"
 
 city_01 = {
 	construction_time = slow_construction_time
@@ -378,16 +376,25 @@ city_01 = {
 			}
 			requires_dlc_flag = roads_to_power
 			illustration = @holding_illustration_steppe_mediterranean
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/City/mena_city" soundparameter = { "Tier" = 0 } }
+			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/City/mediterranean_city" soundparameter = { "Tier" = 0 } }
 			graphical_cultures = { steppe_building_gfx }
 			graphical_regions = { graphical_mediterranean }
+		}
+		asset = {
+			type = pdxmesh
+			name = "tgp_building_chinese_city_01_mesh"
+			requires_dlc_flag = all_under_heaven
+			illustration = @holding_illustration_china
+			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/City/chinese_city" soundparameter = { "Tier" = 0 } }
+			graphical_cultures = { steppe_building_gfx }
+			graphical_regions = { graphical_east_asia }
 		}
 
 		# TGP China
 		asset = {
 			type = pdxmesh
 			name = "tgp_building_chinese_city_01_mesh"
-			#requires_dlc_flag = all_under_heaven
+			requires_dlc_flag = all_under_heaven
 			illustration = @holding_illustration_china
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/City/chinese_city" soundparameter = { "Tier" = 0 } }
 			graphical_cultures = { chinese_building_gfx }
@@ -397,7 +404,7 @@ city_01 = {
 		asset = {
 			type = pdxmesh
 			name = "tgp_building_se_asia_city_01_a_mesh"
-			#requires_dlc_flag = all_under_heaven
+			requires_dlc_flag = all_under_heaven
 			illustration = @holding_illustration_seasia
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/City/sea_city" soundparameter = { "Tier" = 0 } }
 			graphical_cultures = { southeast_asian_building_gfx }
@@ -407,7 +414,7 @@ city_01 = {
 		asset = {
 			type = pdxmesh
 			name = "tgp_building_japanese_city_01_mesh"
-			#requires_dlc_flag = all_under_heaven
+			requires_dlc_flag = all_under_heaven
 			illustration = @holding_illustration_japan
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/City/japanese_city" soundparameter = { "Tier" = 0 } }
 			graphical_cultures = { japanese_building_gfx }
@@ -568,16 +575,6 @@ city_01 = {
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/City/nordic_city" soundparameter = { "Tier" = 0 } }
 			graphical_cultures = { crimean_gothic_building_gfx }
 			graphical_regions = { graphical_mediterranean graphical_mena graphical_india graphical_steppe }
-		}
-
-		### exception ###
-		# Roma
-		asset = {
-			type = pdxmesh
-			name = "building_mediterranean_city_01_mesh"
-			illustration = @holding_illustration_roma
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/City/mediterranean_city" soundparameter = { "Tier" = 0 } }
-			provinces = { 2575 }
 		}
 	}
 	
@@ -2023,7 +2020,7 @@ city_02 = {
 			}
 			requires_dlc_flag = roads_to_power
 			illustration = @holding_illustration_steppe_mediterranean
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/City/mena_city" soundparameter = { "Tier" = 1 } }
+			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/City/mediterranean_city" soundparameter = { "Tier" = 1 } }
 			graphical_cultures = { steppe_building_gfx }
 			graphical_regions = { graphical_mediterranean }
 		}
@@ -2222,16 +2219,6 @@ city_02 = {
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/City/nordic_city" soundparameter = { "Tier" = 1 } }
 			graphical_cultures = { crimean_gothic_building_gfx }
 			graphical_regions = { graphical_mediterranean graphical_mena graphical_india graphical_steppe }
-		}
-		
-		### exception ###
-		# Roma
-		asset = {
-			type = pdxmesh
-			name = "building_mediterranean_city_01_mesh"
-			illustration = @holding_illustration_roma
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/City/mediterranean_city" soundparameter = { "Tier" = 0 } }
-			provinces = { 2575 }
 		}
 	}
 	
@@ -3664,7 +3651,7 @@ city_03 = {
 			}
 			requires_dlc_flag = roads_to_power
 			illustration = @holding_illustration_steppe_mediterranean
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/City/mena_city" soundparameter = { "Tier" = 2 } }
+			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/City/mediterranean_city" soundparameter = { "Tier" = 2 } }
 			graphical_cultures = { steppe_building_gfx }
 			graphical_regions = { graphical_mediterranean }
 		}
@@ -3860,16 +3847,6 @@ city_03 = {
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/City/nordic_city" soundparameter = { "Tier" = 2 } }
 			graphical_cultures = { crimean_gothic_building_gfx }
 			graphical_regions = { graphical_mediterranean graphical_mena graphical_india graphical_steppe }
-		}
-
-		### exception ###
-		# Roma
-		asset = {
-			type = pdxmesh
-			name = "building_mediterranean_city_01_mesh"
-			illustration = @holding_illustration_roma
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/City/mediterranean_city" soundparameter = { "Tier" = 0 } }
-			provinces = { 2575 }
 		}
 	}
 	
@@ -5296,7 +5273,7 @@ city_04 = {
 			}
 			requires_dlc_flag = roads_to_power
 			illustration = @holding_illustration_steppe_mediterranean
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/City/mena_city" soundparameter = { "Tier" = 2 } }
+			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/City/mediterranean_city" soundparameter = { "Tier" = 2 } }
 			graphical_cultures = { steppe_building_gfx }
 			graphical_regions = { graphical_mediterranean }
 		}
@@ -5448,16 +5425,6 @@ city_04 = {
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/City/nordic_city" soundparameter = { "Tier" = 2 } }
 			graphical_cultures = { crimean_gothic_building_gfx }
 			graphical_regions = { graphical_mediterranean graphical_mena graphical_india graphical_steppe }
-		}
-
-		### exception ###
-		# Roma
-		asset = {
-			type = pdxmesh
-			name = "building_mediterranean_city_01_mesh"
-			illustration = @holding_illustration_roma
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/City/mediterranean_city" soundparameter = { "Tier" = 0 } }
-			provinces = { 2575 }
 		}
 	}
 

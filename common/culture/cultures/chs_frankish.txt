@@ -1,38 +1,7 @@
-﻿gaulish = {
-	color = { 0.4 0.8 0.12 }
-	
-	ethos = ethos_spiritual
-	heritage = heritage_gaulish
-	language = language_gaulish
-	martial_custom = martial_custom_male_only
-	head_determination = head_determination_domain
-	traditions = {
-		tradition_sacred_groves
-		tradition_martial_admiration
-	}
-	
-	name_list = name_list_gaulish
-	
-	coa_gfx = { frankish_group_coa_gfx western_coa_gfx }
-	building_gfx = { western_building_gfx }
-	clothing_gfx = { western_clothing_gfx }
-	unit_gfx = { western_unit_gfx }
-	house_coa_frame = house_frame_22
-	house_coa_mask_offset = { 0.0 0.11 }
-	house_coa_mask_scale = { 0.85 0.85 }
-	
-	ethnicities = {
-		10 = caucasian_blond
-		5 = caucasian_ginger
-		45 = caucasian_brown_hair
-		35 = caucasian_dark_hair
-	}
-}
-
-french = {
+﻿french = {
 	color = french
 	created = 862.1.1
-	parents = { north_gallo_roman frankish }
+	parents = { gallo_roman frankish }
 	
 	ethos = ethos_courtly
 	heritage = heritage_frankish
@@ -66,7 +35,7 @@ french = {
 occitan = {
 	color = occitan
 	created = 862.1.1
-	parents = { south_gallo_roman frankish }
+	parents = { gallo_roman frankish }
 	
 	ethos = ethos_egalitarian
 	heritage = heritage_frankish
@@ -97,7 +66,6 @@ occitan = {
 		30 = caucasian_dark_hair
 	}	
 }
-
 
 norman = {
 	color = { 0.1 0.2 0.4 }
@@ -142,7 +110,7 @@ norman = {
 arpitan = {
 	color = { 106 120 227 }
 	created = 862.1.1
-	parents = { south_gallo_roman burgundian }
+	parents = { gallo_roman }
 	
 	ethos = ethos_communal
 	heritage = heritage_frankish
