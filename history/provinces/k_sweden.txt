@@ -264,7 +264,7 @@
 ###c_sodermannaland
 ####b_strigines
 339 = { #STRIGINES
-	culture = geat
+	culture = svear
 	rite = norse_pagan
 	holding = tribal_holding
 

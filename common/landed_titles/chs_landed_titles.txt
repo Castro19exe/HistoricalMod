@@ -2976,8 +2976,8 @@ e_britannia = {
 					color = { 232 195 74 }
 
 					cultural_names = {
-						name_list_anglo_saxon = cn_lindsey
-						name_list_old_saxon = cn_lindsey
+						name_list_anglo_saxon = Lincylene
+						name_list_old_saxon = Lincylene
 					}
 				}
 				b_stamford = {
@@ -20359,8 +20359,20 @@ e_scandinavia = {
 
 			capital = c_vastergotland # Skara
 
+			cultural_names = {
+				name_list_norse = Vestrgautland
+				name_list_norwegian = Væstergøtland
+				name_list_danish = Væstergøtland		
+			}
+
 			c_vastergotland = {
 				color = { 20 70 215 }
+
+				cultural_names = {
+					name_list_norse = Vestrgautland
+					name_list_norwegian = Væstergøtland
+					name_list_danish = Væstergøtland		
+				}
 
 				b_lodose = {
 					province = 317
@@ -20455,10 +20467,22 @@ e_scandinavia = {
 		d_ostergotland = { #Östergötland
 			color = { 44 110 225 }
 
+			cultural_names = {
+				name_list_norse = Austrgautland
+				name_list_norwegian = Østergøtland
+				name_list_danish = Østergøtland    
+			}
+
 			capital = c_ostergotland # Östergötland
 
 			c_ostergotland = {
 				color = { 34 80 161 }
+
+				cultural_names = {
+					name_list_norse = Austrgautland
+                    name_list_norwegian = Østergøtland
+                    name_list_danish = Østergøtland    
+				}
 
 				b_sudherkopung = { #Sudherköpung
 					province = 330

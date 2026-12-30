@@ -27,7 +27,7 @@
 }
 
 pictish = {
-	color = hsv { 0.58 1.00 0.72 }
+	color = { 0.2 0.3 0.6 }
 	
 	ethos = ethos_bellicose
 	heritage = heritage_brythonic

@@ -353,7 +353,7 @@ danish = {
 }
 
 gute = {
-	color = { 0.576 0.808 1 }
+	color = { 46 118 184 }
 	created = 550.1.1
 	parents = { geat }
 	
@@ -401,7 +401,7 @@ gute = {
 }
 
 gutish = {
-	color = { 0.576 0.808 1 }
+	color = { 0 95 184 }
 	created = 1000.1.1
 	parents = { gute }
 	
